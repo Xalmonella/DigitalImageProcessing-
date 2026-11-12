@@ -620,10 +620,17 @@ def rasterize_labels_from_geojson(
         geom_utm = transform_geom("EPSG:4326", crs, geom)
         props = feat["properties"]
 
-        lbl = props.get("consensus_label", props.get("review_2", "X"))
-        code = label_mapping.get(lbl, UNOBSERVED_OR_AMBIGUOUS)
+        if "class_id" in props and isinstance(props["class_id"], int):
+            code = props["class_id"]
+        else:
+            lbl = props.get("consensus_label", props.get("review_2", "X"))
+            if isinstance(lbl, int):
+                code = lbl
+            else:
+                lbl_str = str(lbl).strip()
+                code = label_mapping.get(lbl_str.lower(), label_mapping.get(lbl_str, UNOBSERVED_OR_AMBIGUOUS))
 
-        blk_str = props.get("spatial_block_id", "B00")
+        blk_str = props.get("spatial_block_id", props.get("block_id", f"B{len(block_id_to_int)+1:02d}"))
         if blk_str not in block_id_to_int:
             block_id_to_int[blk_str] = len(block_id_to_int) + 1
         blk_num = block_id_to_int[blk_str]

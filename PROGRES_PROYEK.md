@@ -70,6 +70,19 @@ Seluruh tahapan teknis pada [coba.py](coba.py) bersumber langsung dari teori Pen
 
 ---
 
+## Status Eksekusi Terkini (Dimutakhirkan: 12 November 2026)
+
+* [x] **Langkah 1 (Water Masking Cirata 2025):** SELESAI. Berhasil mengunci 520.421 piksel air waduk dan mengekspor `cirata_20250505_water_mask.tif` serta tampilan komposit `cirata_20250505_water_mask_tampilan.png`.
+* [x] **Langkah 2 (Dataset 32 Petak Sampel Terverifikasi 100% Danau):** SELESAI & DIVERIFIKASI.
+  - 8 Petak Air Bersih (`W01`–`W08`), 8 Petak Air Keruh (`T01`–`T08`), 8 Petak Gulma (`G01`–`G08`), dan 8 Petak Keramba KJA (`K01`–`K08`).
+  - Telah diekspor ke GeoJSON (`data/annotations/cirata_20250505_petak_kandidat.geojson` & `hasil_analisis/02_penelitian_utama_cirata_2025/dataset_sampel_32petak/`), peta sebaran, dan lembar inspeksi resolusi tinggi.
+  - Pengujian awal di `coba.py`: Model C (Spektral + GLCM) mencapai **F1-Score Alga = 0,980** dengan tingkat False Positive 0,0%.
+* [ ] **Langkah 3 (Peta Klasifikasi Tematik 4 Warna Seluruh Danau):** Siap dieksekusi.
+* [ ] **Langkah 4 (Laporan Evaluasi & Estimasi Luas Tutupan Hektar):** Siap dieksekusi.
+* [ ] **Langkah 5 (Uji Inferensi Waduk Saguling & Jatiluhur):** Tahap akhir evaluasi generalisasi spasial.
+
+---
+
 ## Rencana Operasional Berikutnya
 
 1. **Langkah 1 (Water Masking 2025) [FAKTA/KODE]:**
