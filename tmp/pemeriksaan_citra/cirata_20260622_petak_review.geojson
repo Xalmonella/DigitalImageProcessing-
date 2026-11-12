@@ -1,0 +1,677 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.2769336045163,
+              -6.742222645913984
+            ],
+            [
+              107.27738569046006,
+              -6.742220535994151
+            ],
+            [
+              107.27738357973878,
+              -6.741768592504829
+            ],
+            [
+              107.27693149421316,
+              -6.7417707022819675
+            ],
+            [
+              107.2769336045163,
+              -6.742222645913984
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "P01",
+        "scene_id": "S2B_48MYT_20260622_0_L2A",
+        "acquisition_date": "2026-06-22",
+        "center_row": 179,
+        "center_col": 337,
+        "spatial_block_id": "R01C03",
+        "review_2": "A",
+        "note_2": "Reviewer 2 (User) label: A",
+        "consensus_label": "A",
+        "consensus_note": "Air relatif jernih/terbuka"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.28899105961598,
+              -6.768198524325359
+            ],
+            [
+              107.2894431658598,
+              -6.768196395107698
+            ],
+            [
+              107.28944103571831,
+              -6.767744455915803
+            ],
+            [
+              107.28898892989426,
+              -6.76774658499001
+            ],
+            [
+              107.28899105961598,
+              -6.768198524325359
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "P02",
+        "scene_id": "S2B_48MYT_20260622_0_L2A",
+        "acquisition_date": "2026-06-22",
+        "center_row": 467,
+        "center_col": 469,
+        "spatial_block_id": "R04C04",
+        "review_2": "G",
+        "note_2": "Reviewer 2 (User) label: G",
+        "consensus_label": "G",
+        "consensus_note": "Hamparan alga/gulma jelas"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.27841831333025,
+              -6.7503508683137925
+            ],
+            [
+              107.27887040634171,
+              -6.75034875448617
+            ],
+            [
+              107.27886829167527,
+              -6.749896811615867
+            ],
+            [
+              107.27841619908244,
+              -6.749898925300702
+            ],
+            [
+              107.27841831333025,
+              -6.7503508683137925
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "P03",
+        "scene_id": "S2B_48MYT_20260622_0_L2A",
+        "acquisition_date": "2026-06-22",
+        "center_row": 269,
+        "center_col": 353,
+        "spatial_block_id": "R02C03",
+        "review_2": "A",
+        "note_2": "Reviewer 2 (User) label: A",
+        "consensus_label": "A",
+        "consensus_note": "Air terbuka"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.31601980491827,
+              -6.72857082484289
+            ],
+            [
+              107.31647186577472,
+              -6.7285686830509315
+            ],
+            [
+              107.31646972323404,
+              -6.728116751757362
+            ],
+            [
+              107.3160176627948,
+              -6.728118893404188
+            ],
+            [
+              107.31601980491827,
+              -6.72857082484289
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "P04",
+        "scene_id": "S2B_48MYT_20260622_0_L2A",
+        "acquisition_date": "2026-06-22",
+        "center_row": 30,
+        "center_col": 770,
+        "spatial_block_id": "R00C07",
+        "review_2": "G",
+        "note_2": "Reviewer 2 (User) label: G",
+        "consensus_label": "G",
+        "consensus_note": "Kanopi gulma dominan di dalam petak 5x5"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.28867549115184,
+              -6.739546400527142
+            ],
+            [
+              107.28912757089824,
+              -6.739544280571141
+            ],
+            [
+              107.28912545014997,
+              -6.739092340749523
+            ],
+            [
+              107.2886733708215,
+              -6.739094460562095
+            ],
+            [
+              107.28867549115184,
+              -6.739546400527142
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "P05",
+        "scene_id": "S2B_48MYT_20260622_0_L2A",
+        "acquisition_date": "2026-06-22",
+        "center_row": 150,
+        "center_col": 467,
+        "spatial_block_id": "R01C04",
+        "review_2": "X",
+        "note_2": "Reviewer 2 (User) label: X",
+        "consensus_label": "X",
+        "consensus_note": "Struktur garis keramba/KJA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.30372632079136,
+              -6.74833372252018
+            ],
+            [
+              107.30417840388908,
+              -6.748331585862983
+            ],
+            [
+              107.30417626639537,
+              -6.747879650996048
+            ],
+            [
+              107.30372418371611,
+              -6.747881787508875
+            ],
+            [
+              107.30372632079136,
+              -6.74833372252018
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "P06",
+        "scene_id": "S2B_48MYT_20260622_0_L2A",
+        "acquisition_date": "2026-06-22",
+        "center_row": 248,
+        "center_col": 633,
+        "spatial_block_id": "R02C06",
+        "review_2": "X",
+        "note_2": "Reviewer 2 (User) label: X",
+        "consensus_label": "X",
+        "consensus_note": "Bercak/struktur ambigu keramba"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.28731095954711,
+              -6.77625113987939
+            ],
+            [
+              107.28776307382017,
+              -6.77624900970467
+            ],
+            [
+              107.28776094268493,
+              -6.7757970701289
+            ],
+            [
+              107.28730882883214,
+              -6.775799200160269
+            ],
+            [
+              107.28731095954711,
+              -6.77625113987939
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "P07",
+        "scene_id": "S2B_48MYT_20260622_0_L2A",
+        "acquisition_date": "2026-06-22",
+        "center_row": 556,
+        "center_col": 450,
+        "spatial_block_id": "R05C04",
+        "review_2": "G",
+        "note_2": "Reviewer 2 (User) label: G",
+        "consensus_label": "G",
+        "consensus_note": "Hamparan hijau alga/gulma pekat"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.30693168614988,
+              -6.794959158967219
+            ],
+            [
+              107.30738381162082,
+              -6.794957004629149
+            ],
+            [
+              107.3073816562281,
+              -6.794505071650881
+            ],
+            [
+              107.30692953117861,
+              -6.7945072258443675
+            ],
+            [
+              107.30693168614988,
+              -6.794959158967219
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "P08",
+        "scene_id": "S2B_48MYT_20260622_0_L2A",
+        "acquisition_date": "2026-06-22",
+        "center_row": 764,
+        "center_col": 666,
+        "spatial_block_id": "R07C06",
+        "review_2": "X",
+        "note_2": "Reviewer 2 (User) label: A",
+        "consensus_label": "X",
+        "consensus_note": "Piksel campuran batas: setengah daratan dan setengah perairan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.31415412800183,
+              -6.735539568214832
+            ],
+            [
+              107.3146061959049,
+              -6.735537425941474
+            ],
+            [
+              107.31460405285125,
+              -6.735085494177336
+            ],
+            [
+              107.31415198536584,
+              -6.735087636305674
+            ],
+            [
+              107.31415412800183,
+              -6.735539568214832
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "P09",
+        "scene_id": "S2B_48MYT_20260622_0_L2A",
+        "acquisition_date": "2026-06-22",
+        "center_row": 107,
+        "center_col": 749,
+        "spatial_block_id": "R01C07",
+        "review_2": "G",
+        "note_2": "Reviewer 2 (User) label: G",
+        "consensus_label": "G",
+        "consensus_note": "Kanopi gulma dominan di dalam petak 5x5"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.27519281183035,
+              -6.756693291135854
+            ],
+            [
+              107.27564491174783,
+              -6.756691178325351
+            ],
+            [
+              107.27564279807045,
+              -6.7562392345538695
+            ],
+            [
+              107.27519069857202,
+              -6.756241347221783
+            ],
+            [
+              107.27519281183035,
+              -6.756693291135854
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "P10",
+        "scene_id": "S2B_48MYT_20260622_0_L2A",
+        "acquisition_date": "2026-06-22",
+        "center_row": 339,
+        "center_col": 317,
+        "spatial_block_id": "R03C03",
+        "review_2": "A",
+        "note_2": "Reviewer 2 (User) label: A",
+        "consensus_label": "A",
+        "consensus_note": "Air terbuka"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.28967482804464,
+              -6.759789048527494
+            ],
+            [
+              107.29012692625288,
+              -6.759786921307498
+            ],
+            [
+              107.29012479814763,
+              -6.7593349821770214
+            ],
+            [
+              107.2896727003586,
+              -6.759337109253521
+            ],
+            [
+              107.28967482804464,
+              -6.759789048527494
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "P11",
+        "scene_id": "S2B_48MYT_20260622_0_L2A",
+        "acquisition_date": "2026-06-22",
+        "center_row": 374,
+        "center_col": 477,
+        "spatial_block_id": "R03C04",
+        "review_2": "X",
+        "note_2": "Reviewer 2 (User) label: X",
+        "consensus_label": "X",
+        "consensus_note": "Struktur jalur keramba/KJA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.26999486347653,
+              -6.766660569292516
+            ],
+            [
+              107.27044697429615,
+              -6.7666584582116975
+            ],
+            [
+              107.27044486230446,
+              -6.7662065129865185
+            ],
+            [
+              107.26999275190451,
+              -6.766208623925069
+            ],
+            [
+              107.26999486347653,
+              -6.766660569292516
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "P12",
+        "scene_id": "S2B_48MYT_20260622_0_L2A",
+        "acquisition_date": "2026-06-22",
+        "center_row": 449,
+        "center_col": 259,
+        "spatial_block_id": "R04C02",
+        "review_2": "A",
+        "note_2": "Reviewer 2 (User) label: A",
+        "consensus_label": "A",
+        "consensus_note": "Air terbuka"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.31784005541951,
+              -6.731093067810635
+            ],
+            [
+              107.31829211802382,
+              -6.731090923536846
+            ],
+            [
+              107.3182899729893,
+              -6.730638992874566
+            ],
+            [
+              107.31783791080237,
+              -6.730641137003105
+            ],
+            [
+              107.31784005541951,
+              -6.731093067810635
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "P13",
+        "scene_id": "S2B_48MYT_20260622_0_L2A",
+        "acquisition_date": "2026-06-22",
+        "center_row": 58,
+        "center_col": 790,
+        "spatial_block_id": "R00C07",
+        "review_2": "G",
+        "note_2": "Reviewer 2 (User) label: G",
+        "consensus_label": "G",
+        "consensus_note": "Hamparan alga/gulma luas"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.29985205781935,
+              -6.751244472299313
+            ],
+            [
+              107.30030414485435,
+              -6.7512423383176285
+            ],
+            [
+              107.30030201002383,
+              -6.75079040226781
+            ],
+            [
+              107.29984992340748,
+              -6.750792536105366
+            ],
+            [
+              107.29985205781935,
+              -6.751244472299313
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "P14",
+        "scene_id": "S2B_48MYT_20260622_0_L2A",
+        "acquisition_date": "2026-06-22",
+        "center_row": 280,
+        "center_col": 590,
+        "spatial_block_id": "R02C05",
+        "review_2": "X",
+        "note_2": "Reviewer 2 (User) label: A",
+        "consensus_label": "X",
+        "consensus_note": "Ambigu campuran gulma/alga dengan air di zona tepian"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.28375129174763,
+              -6.769217462746456
+            ],
+            [
+              107.28420340060123,
+              -6.769215338081566
+            ],
+            [
+              107.28420127500945,
+              -6.768763397247231
+            ],
+            [
+              107.28374916657569,
+              -6.768765521768992
+            ],
+            [
+              107.28375129174763,
+              -6.769217462746456
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "P15",
+        "scene_id": "S2B_48MYT_20260622_0_L2A",
+        "acquisition_date": "2026-06-22",
+        "center_row": 478,
+        "center_col": 411,
+        "spatial_block_id": "R04C04",
+        "review_2": "G",
+        "note_2": "Reviewer 2 (User) label: G",
+        "consensus_label": "G",
+        "consensus_note": "Hamparan alga/gulma kontinu"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.27868299783272,
+              -6.768246956634949
+            ],
+            [
+              107.27913510738712,
+              -6.768244836984828
+            ],
+            [
+              107.27913298681617,
+              -6.76779289452919
+            ],
+            [
+              107.27868087768152,
+              -6.7677950140364995
+            ],
+            [
+              107.27868299783272,
+              -6.768246956634949
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "sample_id": "P16",
+        "scene_id": "S2B_48MYT_20260622_0_L2A",
+        "acquisition_date": "2026-06-22",
+        "center_row": 467,
+        "center_col": 355,
+        "spatial_block_id": "R04C03",
+        "review_2": "X",
+        "note_2": "Reviewer 2 (User) label: X",
+        "consensus_label": "X",
+        "consensus_note": "Keramba/struktur garis berdampingan air"
+      }
+    }
+  ]
+}

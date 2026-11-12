@@ -1,0 +1,671 @@
+[
+  {
+    "reservoir": "saguling",
+    "bbox_approx_search": [
+      107.32,
+      -6.97,
+      107.46,
+      -6.83
+    ],
+    "item_id": "S2B_48MYT_20230718_0_L2A",
+    "datetime": "2023-07-18T03:20:00.018000Z",
+    "crs": "EPSG:32748",
+    "transform": [
+      10.0,
+      0.0,
+      756330.0,
+      0.0,
+      -10.0,
+      9244430.0
+    ],
+    "shape": [
+      3,
+      1557,
+      1556
+    ],
+    "visual_asset": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/M/YT/2023/7/S2B_48MYT_20230718_0_L2A/TCI.tif",
+    "purpose": "visual inspection only; bbox includes land; no verified class labels"
+  },
+  {
+    "reservoir": "cirata",
+    "bbox_approx_search": [
+      107.25,
+      -6.83,
+      107.38,
+      -6.68
+    ],
+    "item_id": "S2B_48MYT_20230718_0_L2A",
+    "datetime": "2023-07-18T03:20:00.018000Z",
+    "crs": "EPSG:32748",
+    "transform": [
+      10.0,
+      0.0,
+      748660.0,
+      0.0,
+      -10.0,
+      9261060.0
+    ],
+    "shape": [
+      3,
+      1666,
+      1446
+    ],
+    "visual_asset": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/M/YT/2023/7/S2B_48MYT_20230718_0_L2A/TCI.tif",
+    "purpose": "visual inspection only; bbox includes land; no verified class labels"
+  },
+  {
+    "reservoir": "jatiluhur",
+    "bbox_approx_search": [
+      107.3,
+      -6.68,
+      107.43,
+      -6.49
+    ],
+    "item_id": "S2B_48MYT_20230718_0_L2A",
+    "datetime": "2023-07-18T03:20:00.018000Z",
+    "crs": "EPSG:32748",
+    "transform": [
+      10.0,
+      0.0,
+      754270.0,
+      0.0,
+      -10.0,
+      9282060.0
+    ],
+    "shape": [
+      3,
+      2109,
+      1448
+    ],
+    "visual_asset": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/M/YT/2023/7/S2B_48MYT_20230718_0_L2A/TCI.tif",
+    "purpose": "visual inspection only; bbox includes land; no verified class labels"
+  },
+  {
+    "reservoir": "cirata",
+    "bbox_approx_search": [
+      107.25,
+      -6.83,
+      107.38,
+      -6.68
+    ],
+    "item_id": "S2A_48MYT_20230703_0_L2A",
+    "datetime": "2023-07-03T03:19:59.268000Z",
+    "crs": "EPSG:32748",
+    "transform": [
+      10.0,
+      0.0,
+      748660.0,
+      0.0,
+      -10.0,
+      9261060.0
+    ],
+    "shape": [
+      3,
+      1666,
+      1446
+    ],
+    "visual_asset": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/M/YT/2023/7/S2A_48MYT_20230703_0_L2A/TCI.tif",
+    "tile_cloud_percent": 41.187546,
+    "purpose": "visual cloud inspection only; bbox includes land; no verified class labels"
+  },
+  {
+    "reservoir": "saguling",
+    "bbox_approx_search": [
+      107.32,
+      -6.97,
+      107.46,
+      -6.83
+    ],
+    "item_id": "S2A_48MYT_20260709_1_L2A",
+    "datetime": "2026-07-09T03:20:09.539000Z",
+    "crs": "EPSG:32748",
+    "transform": [
+      10.0,
+      0.0,
+      756330.0,
+      0.0,
+      -10.0,
+      9244430.0
+    ],
+    "shape": [
+      3,
+      1557,
+      1556
+    ],
+    "visual_asset": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/M/YT/2026/7/S2A_48MYT_20260709_1_L2A/TCI.tif",
+    "tile_cloud_percent": 0.375045,
+    "purpose": "2026 priority visual candidate; bbox includes land; no verified class labels"
+  },
+  {
+    "reservoir": "cirata",
+    "bbox_approx_search": [
+      107.25,
+      -6.83,
+      107.38,
+      -6.68
+    ],
+    "item_id": "S2A_48MYT_20260709_1_L2A",
+    "datetime": "2026-07-09T03:20:09.539000Z",
+    "crs": "EPSG:32748",
+    "transform": [
+      10.0,
+      0.0,
+      748660.0,
+      0.0,
+      -10.0,
+      9261060.0
+    ],
+    "shape": [
+      3,
+      1666,
+      1446
+    ],
+    "visual_asset": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/M/YT/2026/7/S2A_48MYT_20260709_1_L2A/TCI.tif",
+    "tile_cloud_percent": 0.375045,
+    "purpose": "2026 priority visual candidate; bbox includes land; no verified class labels"
+  },
+  {
+    "reservoir": "jatiluhur",
+    "bbox_approx_search": [
+      107.3,
+      -6.68,
+      107.43,
+      -6.49
+    ],
+    "item_id": "S2A_48MYT_20260709_1_L2A",
+    "datetime": "2026-07-09T03:20:09.539000Z",
+    "crs": "EPSG:32748",
+    "transform": [
+      10.0,
+      0.0,
+      754270.0,
+      0.0,
+      -10.0,
+      9282060.0
+    ],
+    "shape": [
+      3,
+      2109,
+      1448
+    ],
+    "visual_asset": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/M/YT/2026/7/S2A_48MYT_20260709_1_L2A/TCI.tif",
+    "tile_cloud_percent": 0.375045,
+    "purpose": "2026 priority visual candidate; bbox includes land; no verified class labels"
+  },
+  {
+    "reservoir": "jatiluhur",
+    "bbox_approx_search": [
+      107.3,
+      -6.68,
+      107.43,
+      -6.49
+    ],
+    "item_id": "S2C_48MYT_20260717_0_L2A",
+    "datetime": "2026-07-17T03:19:55.603000Z",
+    "crs": "EPSG:32748",
+    "transform": [
+      10.0,
+      0.0,
+      754270.0,
+      0.0,
+      -10.0,
+      9282060.0
+    ],
+    "shape": [
+      3,
+      2109,
+      1448
+    ],
+    "visual_asset": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/M/YT/2026/7/S2C_48MYT_20260717_0_L2A/TCI.tif",
+    "tile_cloud_percent": 9.489948,
+    "purpose": "candidate near Google Earth timeline date; per-point reference date and label consistency not yet validated"
+  },
+  {
+    "reservoir": "saguling",
+    "bbox_approx_search": [
+      107.32,
+      -6.97,
+      107.46,
+      -6.83
+    ],
+    "item_id": "S2C_48MYT_20260627_0_L2A",
+    "datetime": "2026-06-27T03:19:53.500000Z",
+    "crs": "EPSG:32748",
+    "transform": [
+      10.0,
+      0.0,
+      756330.0,
+      0.0,
+      -10.0,
+      9244430.0
+    ],
+    "shape": [
+      3,
+      1557,
+      1556
+    ],
+    "visual_asset": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/M/YT/2026/6/S2C_48MYT_20260627_0_L2A/TCI.tif",
+    "tile_cloud_percent": 72.725677,
+    "purpose": "candidate near Google Earth timeline date; per-point reference date and label consistency not yet validated"
+  },
+  {
+    "reservoir": "cirata",
+    "bbox_approx_search": [
+      107.25,
+      -6.83,
+      107.38,
+      -6.68
+    ],
+    "item_id": "S2A_48MYT_20250505_1_L2A",
+    "datetime": "2025-05-05T03:20:07.546000Z",
+    "crs": "EPSG:32748",
+    "transform": [
+      10.0,
+      0.0,
+      748660.0,
+      0.0,
+      -10.0,
+      9261060.0
+    ],
+    "shape": [
+      3,
+      1666,
+      1446
+    ],
+    "visual_asset": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/M/YT/2025/5/S2A_48MYT_20250505_1_L2A/TCI.tif",
+    "tile_cloud_percent": 29.304609,
+    "purpose": "comparison of years; visual screening only, no verified labels"
+  },
+  {
+    "reservoir": "saguling",
+    "bbox_approx_search": [
+      107.32,
+      -6.97,
+      107.46,
+      -6.83
+    ],
+    "item_id": "S2A_48MYT_20250505_1_L2A",
+    "datetime": "2025-05-05T03:20:07.546000Z",
+    "crs": "EPSG:32748",
+    "transform": [
+      10.0,
+      0.0,
+      756330.0,
+      0.0,
+      -10.0,
+      9244430.0
+    ],
+    "shape": [
+      3,
+      1557,
+      1556
+    ],
+    "visual_asset": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/M/YT/2025/5/S2A_48MYT_20250505_1_L2A/TCI.tif",
+    "tile_cloud_percent": 29.304609,
+    "purpose": "comparison of years; visual screening only, no verified labels"
+  },
+  {
+    "reservoir": "jatiluhur",
+    "bbox_approx_search": [
+      107.3,
+      -6.68,
+      107.43,
+      -6.49
+    ],
+    "item_id": "S2A_48MYT_20250505_1_L2A",
+    "datetime": "2025-05-05T03:20:07.546000Z",
+    "crs": "EPSG:32748",
+    "transform": [
+      10.0,
+      0.0,
+      754270.0,
+      0.0,
+      -10.0,
+      9282060.0
+    ],
+    "shape": [
+      3,
+      2109,
+      1448
+    ],
+    "visual_asset": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/M/YT/2025/5/S2A_48MYT_20250505_1_L2A/TCI.tif",
+    "tile_cloud_percent": 29.304609,
+    "purpose": "comparison of years; visual screening only, no verified labels"
+  },
+  {
+    "reservoir": "cirata",
+    "bbox_approx_search": [
+      107.25,
+      -6.83,
+      107.38,
+      -6.68
+    ],
+    "item_id": "S2C_48MYT_20250513_0_L2A",
+    "datetime": "2025-05-13T03:20:11.942000Z",
+    "crs": "EPSG:32748",
+    "transform": [
+      10.0,
+      0.0,
+      748660.0,
+      0.0,
+      -10.0,
+      9261060.0
+    ],
+    "shape": [
+      3,
+      1666,
+      1446
+    ],
+    "visual_asset": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/M/YT/2025/5/S2C_48MYT_20250513_0_L2A/TCI.tif",
+    "tile_cloud_percent": 90.83764,
+    "purpose": "comparison of years; visual screening only, no verified labels"
+  },
+  {
+    "reservoir": "cirata",
+    "bbox_approx_search": [
+      107.25,
+      -6.83,
+      107.38,
+      -6.68
+    ],
+    "item_id": "S2B_48MYT_20250826_0_L2A",
+    "datetime": "2025-08-26T03:19:56.202000Z",
+    "crs": "EPSG:32748",
+    "transform": [
+      10.0,
+      0.0,
+      748660.0,
+      0.0,
+      -10.0,
+      9261060.0
+    ],
+    "shape": [
+      3,
+      1666,
+      1446
+    ],
+    "visual_asset": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/M/YT/2025/8/S2B_48MYT_20250826_0_L2A/TCI.tif",
+    "tile_cloud_percent": 1.436423,
+    "purpose": "comparison of years; visual screening only, no verified labels"
+  },
+  {
+    "reservoir": "cirata",
+    "bbox_approx_search": [
+      107.25,
+      -6.83,
+      107.38,
+      -6.68
+    ],
+    "item_id": "S2B_48MYT_20240821_0_L2A",
+    "datetime": "2024-08-21T03:19:54.775000Z",
+    "crs": "EPSG:32748",
+    "transform": [
+      10.0,
+      0.0,
+      748660.0,
+      0.0,
+      -10.0,
+      9261060.0
+    ],
+    "shape": [
+      3,
+      1666,
+      1446
+    ],
+    "visual_asset": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/M/YT/2024/8/S2B_48MYT_20240821_0_L2A/TCI.tif",
+    "tile_cloud_percent": 3.166945,
+    "purpose": "comparison of years; visual screening only, no verified labels"
+  },
+  {
+    "reservoir": "saguling",
+    "bbox_approx_search": [
+      107.32,
+      -6.97,
+      107.46,
+      -6.83
+    ],
+    "item_id": "S2B_48MYT_20240821_0_L2A",
+    "datetime": "2024-08-21T03:19:54.775000Z",
+    "crs": "EPSG:32748",
+    "transform": [
+      10.0,
+      0.0,
+      756330.0,
+      0.0,
+      -10.0,
+      9244430.0
+    ],
+    "shape": [
+      3,
+      1557,
+      1556
+    ],
+    "visual_asset": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/M/YT/2024/8/S2B_48MYT_20240821_0_L2A/TCI.tif",
+    "tile_cloud_percent": 3.166945,
+    "purpose": "comparison of years; visual screening only, no verified labels"
+  },
+  {
+    "reservoir": "jatiluhur",
+    "bbox_approx_search": [
+      107.3,
+      -6.68,
+      107.43,
+      -6.49
+    ],
+    "item_id": "S2B_48MYT_20240821_0_L2A",
+    "datetime": "2024-08-21T03:19:54.775000Z",
+    "crs": "EPSG:32748",
+    "transform": [
+      10.0,
+      0.0,
+      754270.0,
+      0.0,
+      -10.0,
+      9282060.0
+    ],
+    "shape": [
+      3,
+      2109,
+      1448
+    ],
+    "visual_asset": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/M/YT/2024/8/S2B_48MYT_20240821_0_L2A/TCI.tif",
+    "tile_cloud_percent": 3.166945,
+    "purpose": "comparison of years; visual screening only, no verified labels"
+  },
+  {
+    "reservoir": "cirata",
+    "bbox_approx_search": [
+      107.25,
+      -6.83,
+      107.38,
+      -6.68
+    ],
+    "item_id": "S2B_48MYT_20250508_0_L2A",
+    "datetime": "2025-05-08T03:19:56.149000Z",
+    "crs": "EPSG:32748",
+    "transform": [
+      10.0,
+      0.0,
+      748660.0,
+      0.0,
+      -10.0,
+      9261060.0
+    ],
+    "shape": [
+      3,
+      1666,
+      1446
+    ],
+    "visual_asset": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/M/YT/2025/5/S2B_48MYT_20250508_0_L2A/TCI.tif",
+    "tile_cloud_percent": 65.487897,
+    "purpose": "temporal-neighbour screening around Google Earth cutoff 2025-05-14; exact reference dates unverified"
+  },
+  {
+    "reservoir": "cirata",
+    "bbox_approx_search": [
+      107.25,
+      -6.83,
+      107.38,
+      -6.68
+    ],
+    "item_id": "S2B_48MYT_20250518_0_L2A",
+    "datetime": "2025-05-18T03:19:55.052000Z",
+    "crs": "EPSG:32748",
+    "transform": [
+      10.0,
+      0.0,
+      748660.0,
+      0.0,
+      -10.0,
+      9261060.0
+    ],
+    "shape": [
+      3,
+      1666,
+      1446
+    ],
+    "visual_asset": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/M/YT/2025/5/S2B_48MYT_20250518_0_L2A/TCI.tif",
+    "tile_cloud_percent": 40.910336,
+    "purpose": "temporal-neighbour screening around Google Earth cutoff 2025-05-14; exact reference dates unverified"
+  },
+  {
+    "reservoir": "cirata",
+    "bbox_approx_search": [
+      107.25,
+      -6.83,
+      107.38,
+      -6.68
+    ],
+    "item_id": "S2A_48MYT_20240319_0_L2A",
+    "datetime": "2024-03-19T03:19:55.187000Z",
+    "crs": "EPSG:32748",
+    "transform": [
+      10.0,
+      0.0,
+      748660.0,
+      0.0,
+      -10.0,
+      9261060.0
+    ],
+    "shape": [
+      3,
+      1666,
+      1446
+    ],
+    "visual_asset": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/M/YT/2024/3/S2A_48MYT_20240319_0_L2A/TCI.tif",
+    "tile_cloud_percent": 6.739065,
+    "purpose": "candidate matching Google Earth Cirata historical cutoff 2024-03-19; exact per-sample reference date and provider independence unverified"
+  },
+  {
+    "reservoir": "saguling",
+    "bbox_approx_search": [
+      107.32,
+      -6.97,
+      107.46,
+      -6.83
+    ],
+    "item_id": "S2A_48MYT_20240319_0_L2A",
+    "datetime": "2024-03-19T03:19:55.187000Z",
+    "crs": "EPSG:32748",
+    "transform": [
+      10.0,
+      0.0,
+      756330.0,
+      0.0,
+      -10.0,
+      9244430.0
+    ],
+    "shape": [
+      3,
+      1557,
+      1556
+    ],
+    "visual_asset": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/M/YT/2024/3/S2A_48MYT_20240319_0_L2A/TCI.tif",
+    "tile_cloud_percent": 6.739065,
+    "purpose": "candidate matching Google Earth Cirata historical cutoff 2024-03-19; exact per-sample reference date and provider independence unverified"
+  },
+  {
+    "reservoir": "jatiluhur",
+    "bbox_approx_search": [
+      107.3,
+      -6.68,
+      107.43,
+      -6.49
+    ],
+    "item_id": "S2A_48MYT_20240319_0_L2A",
+    "datetime": "2024-03-19T03:19:55.187000Z",
+    "crs": "EPSG:32748",
+    "transform": [
+      10.0,
+      0.0,
+      754270.0,
+      0.0,
+      -10.0,
+      9282060.0
+    ],
+    "shape": [
+      3,
+      2109,
+      1448
+    ],
+    "visual_asset": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/M/YT/2024/3/S2A_48MYT_20240319_0_L2A/TCI.tif",
+    "tile_cloud_percent": 6.739065,
+    "purpose": "candidate matching Google Earth Cirata historical cutoff 2024-03-19; exact per-sample reference date and provider independence unverified"
+  },
+  {
+    "reservoir": "saguling",
+    "bbox_approx_search": [
+      107.32,
+      -6.97,
+      107.46,
+      -6.83
+    ],
+    "item_id": "S2A_48MYT_20250724_1_L2A",
+    "datetime": "2025-07-24T03:20:13.503000Z",
+    "crs": "EPSG:32748",
+    "transform": [
+      10.0,
+      0.0,
+      756330.0,
+      0.0,
+      -10.0,
+      9244430.0
+    ],
+    "shape": [
+      3,
+      1557,
+      1556
+    ],
+    "visual_asset": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/M/YT/2025/7/S2A_48MYT_20250724_1_L2A/TCI.tif",
+    "tile_cloud_percent": 10.389974,
+    "purpose": "2025 reference-date candidate; not yet accepted as ground-truth pair"
+  },
+  {
+    "reservoir": "jatiluhur",
+    "bbox_approx_search": [
+      107.3,
+      -6.68,
+      107.43,
+      -6.49
+    ],
+    "item_id": "S2B_48MYT_20250905_0_L2A",
+    "datetime": "2025-09-05T03:19:53.486000Z",
+    "crs": "EPSG:32748",
+    "transform": [
+      10.0,
+      0.0,
+      754270.0,
+      0.0,
+      -10.0,
+      9282060.0
+    ],
+    "shape": [
+      3,
+      2109,
+      1448
+    ],
+    "visual_asset": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/M/YT/2025/9/S2B_48MYT_20250905_0_L2A/TCI.tif",
+    "tile_cloud_percent": 27.560639,
+    "purpose": "2025 reference-date candidate; not yet accepted as ground-truth pair"
+  }
+]

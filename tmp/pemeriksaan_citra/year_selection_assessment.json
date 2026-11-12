@@ -1,0 +1,53 @@
+{
+  "date": "2026-11-05",
+  "compared_years": [
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "2026_search_end": "2026-11-05",
+  "catalog_items": 310,
+  "catalog_note": "One small search bbox on tile 48MYT; screening metadata only; not 310 accepted reservoir observations. Different processing versions are retained. Cloud percentages concern whole tiles.",
+  "visual_crops": 24,
+  "recommended_primary_year": 2025,
+  "recommendation_reason": "Historical Google Earth options in 2025 observed at sample areas in all three selected reservoirs, with nearby Sentinel candidates already inspected; Cirata has additional 2025 dated technical-report context.",
+  "scope_limit": "No exact per-sample independent reference acquisition dates or final four-class labels have been accepted. No year has been proved optimal; recommendation is conditional on label feasibility.",
+  "main_candidates": {
+    "Cirata": [
+      "2025-05-05",
+      "2025-05-08",
+      "2025-05-18"
+    ],
+    "Saguling": [
+      "2025-07-24"
+    ],
+    "Jatiluhur": [
+      "2025-09-05"
+    ]
+  },
+  "excluded_from_surface_label_priority": [
+    {
+      "reservoir": "Cirata",
+      "date": "2025-05-13",
+      "reason": "Nearly full cloud coverage in inspected crop; closest to slider date but not a good surface-label candidate."
+    }
+  ],
+  "additional_2024_candidate": {
+    "date": "2024-03-19",
+    "reservoirs": [
+      "Cirata",
+      "Saguling",
+      "Jatiluhur"
+    ],
+    "observation": "Extensive bright patterns over water. A possible observation-condition case; sun glint has not been confirmed."
+  },
+  "report": {
+    "path": "ETP_Phase4_Floating_PV_2025.pdf",
+    "pdf_page": 45,
+    "printed_page": 43,
+    "figure": 17,
+    "figure_date": "2025-05-05",
+    "limitations": "Figure is based on Sentinel-2 itself and is not independent high-resolution ground truth. Body discusses maximum extent 2022-2024; do not treat the report as a complete dated 2025 label dataset."
+  }
+}
