@@ -1,0 +1,12 @@
+{
+  "title": "PJT II — Dokumen Program dan Kegiatan Tahun 2025",
+  "url": "https://www.jasatirta2.co.id/download/informasi-publik/361?download=1",
+  "listing_url": "https://www.jasatirta2.co.id/informasi-publik/detail/daftar-informasi-publik",
+  "checked_date": "2026-11-19",
+  "accepted_as_pixel_reference": false,
+  "content_type": "application/octet-stream",
+  "resolved_url": "https://www.jasatirta2.co.id/download/informasi-publik/361?download=1",
+  "status": "access_or_parse_failed",
+  "error_type": "ValueError",
+  "error": "PDF exceeds 20MB inspection limit"
+}

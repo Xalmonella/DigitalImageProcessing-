@@ -1,0 +1,58 @@
+{
+  "domain_integrity": [
+    {
+      "prefix": "cirata_20250505",
+      "status": "pass",
+      "shape": [
+        1683,
+        1578
+      ],
+      "cartographic_polygon_fully_in_roi": true,
+      "mask_and_edge_consistent": true,
+      "overlap_original_10m_SCL": "pass"
+    },
+    {
+      "prefix": "cirata_20260622",
+      "status": "pass",
+      "shape": [
+        1683,
+        1578
+      ],
+      "cartographic_polygon_fully_in_roi": true,
+      "mask_and_edge_consistent": true,
+      "overlap_original_10m_SCL": "pass"
+    },
+    {
+      "prefix": "jatiluhur_20250905",
+      "status": "pass",
+      "shape": [
+        2185,
+        2036
+      ],
+      "cartographic_polygon_fully_in_roi": true,
+      "mask_and_edge_consistent": true,
+      "overlap_original_10m_SCL": "pass"
+    },
+    {
+      "prefix": "saguling_20250724",
+      "status": "pass",
+      "shape": [
+        1449,
+        2252
+      ],
+      "cartographic_polygon_fully_in_roi": true,
+      "mask_and_edge_consistent": true,
+      "overlap_original_10m_SCL": "pass"
+    }
+  ],
+  "proposed_label_geometry_and_confirmation": "preserved",
+  "pixel_review_applied": 75,
+  "effective_label_counts_before_domain_quality": {
+    "0": 200,
+    "1": 200,
+    "2": 150,
+    "3": 175,
+    "99": 75
+  },
+  "scope": "integrity and ambiguity handling; not four-class accuracy or final ground truth"
+}

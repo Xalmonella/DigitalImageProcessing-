@@ -1,0 +1,558 @@
+{
+  "source": "dataset/batas_waduk/batas_waduk.geojson",
+  "geometry_source_sha256": "839da37ff79fb75575fa04ae0ccc6305136edc1e73222b6d2e9a75743cb9b828",
+  "edge_band_m": 20,
+  "edge_band_status": "operational_choice_not_measured_error",
+  "observations": [
+    {
+      "prefix": "cirata_20250505",
+      "reservoir": "Cirata",
+      "date": "2025-05-05",
+      "shape": [
+        1683,
+        1578
+      ],
+      "osm_roi_coverage_pct": 100.0,
+      "inside_pixels": 564883,
+      "interior_pixels": 525799,
+      "boundary_band_pixels_both_sides": 78157,
+      "rasterized_osm_domain_area_km2": 56.4883,
+      "strict_inside_pixels": 561852,
+      "diagnostic_inside_pixels": 564743,
+      "strict_inside_pct": 99.46342871001606,
+      "scl_distribution_inside": {
+        "2": 4562,
+        "3": 120,
+        "4": 127773,
+        "5": 13327,
+        "6": 403657,
+        "7": 13022,
+        "10": 2422
+      },
+      "status": "candidate_with_boundary_flags_not_final_shoreline",
+      "sample_coverage": [
+        {
+          "plot_id": "W01",
+          "proposed_class_id": 0,
+          "n_pixels": 25,
+          "inside_osm": 25,
+          "interior_osm": 25,
+          "boundary_band": 0,
+          "strict_inside": 25
+        },
+        {
+          "plot_id": "W02",
+          "proposed_class_id": 0,
+          "n_pixels": 25,
+          "inside_osm": 25,
+          "interior_osm": 25,
+          "boundary_band": 0,
+          "strict_inside": 25
+        },
+        {
+          "plot_id": "W03",
+          "proposed_class_id": 0,
+          "n_pixels": 25,
+          "inside_osm": 25,
+          "interior_osm": 25,
+          "boundary_band": 0,
+          "strict_inside": 25
+        },
+        {
+          "plot_id": "W04",
+          "proposed_class_id": 0,
+          "n_pixels": 25,
+          "inside_osm": 25,
+          "interior_osm": 25,
+          "boundary_band": 0,
+          "strict_inside": 25
+        },
+        {
+          "plot_id": "W05",
+          "proposed_class_id": 0,
+          "n_pixels": 25,
+          "inside_osm": 25,
+          "interior_osm": 25,
+          "boundary_band": 0,
+          "strict_inside": 25
+        },
+        {
+          "plot_id": "W06",
+          "proposed_class_id": 0,
+          "n_pixels": 25,
+          "inside_osm": 25,
+          "interior_osm": 25,
+          "boundary_band": 0,
+          "strict_inside": 25
+        },
+        {
+          "plot_id": "W07",
+          "proposed_class_id": 0,
+          "n_pixels": 25,
+          "inside_osm": 25,
+          "interior_osm": 25,
+          "boundary_band": 0,
+          "strict_inside": 25
+        },
+        {
+          "plot_id": "W08",
+          "proposed_class_id": 0,
+          "n_pixels": 25,
+          "inside_osm": 25,
+          "interior_osm": 25,
+          "boundary_band": 0,
+          "strict_inside": 25
+        },
+        {
+          "plot_id": "T01",
+          "proposed_class_id": 1,
+          "n_pixels": 25,
+          "inside_osm": 18,
+          "interior_osm": 2,
+          "boundary_band": 23,
+          "strict_inside": 18
+        },
+        {
+          "plot_id": "T02",
+          "proposed_class_id": 1,
+          "n_pixels": 25,
+          "inside_osm": 14,
+          "interior_osm": 2,
+          "boundary_band": 22,
+          "strict_inside": 14
+        },
+        {
+          "plot_id": "T03",
+          "proposed_class_id": 1,
+          "n_pixels": 25,
+          "inside_osm": 0,
+          "interior_osm": 0,
+          "boundary_band": 0,
+          "strict_inside": 0
+        },
+        {
+          "plot_id": "T04",
+          "proposed_class_id": 1,
+          "n_pixels": 25,
+          "inside_osm": 23,
+          "interior_osm": 4,
+          "boundary_band": 21,
+          "strict_inside": 23
+        },
+        {
+          "plot_id": "T05",
+          "proposed_class_id": 1,
+          "n_pixels": 25,
+          "inside_osm": 0,
+          "interior_osm": 0,
+          "boundary_band": 0,
+          "strict_inside": 0
+        },
+        {
+          "plot_id": "T06",
+          "proposed_class_id": 1,
+          "n_pixels": 25,
+          "inside_osm": 0,
+          "interior_osm": 0,
+          "boundary_band": 0,
+          "strict_inside": 0
+        },
+        {
+          "plot_id": "T07",
+          "proposed_class_id": 1,
+          "n_pixels": 25,
+          "inside_osm": 3,
+          "interior_osm": 0,
+          "boundary_band": 14,
+          "strict_inside": 3
+        },
+        {
+          "plot_id": "T08",
+          "proposed_class_id": 1,
+          "n_pixels": 25,
+          "inside_osm": 0,
+          "interior_osm": 0,
+          "boundary_band": 0,
+          "strict_inside": 0
+        },
+        {
+          "plot_id": "G01",
+          "proposed_class_id": 2,
+          "n_pixels": 25,
+          "inside_osm": 25,
+          "interior_osm": 25,
+          "boundary_band": 0,
+          "strict_inside": 25
+        },
+        {
+          "plot_id": "G02",
+          "proposed_class_id": 2,
+          "n_pixels": 25,
+          "inside_osm": 13,
+          "interior_osm": 2,
+          "boundary_band": 23,
+          "strict_inside": 13
+        },
+        {
+          "plot_id": "G03",
+          "proposed_class_id": 2,
+          "n_pixels": 25,
+          "inside_osm": 25,
+          "interior_osm": 25,
+          "boundary_band": 0,
+          "strict_inside": 25
+        },
+        {
+          "plot_id": "G04",
+          "proposed_class_id": 2,
+          "n_pixels": 25,
+          "inside_osm": 0,
+          "interior_osm": 0,
+          "boundary_band": 0,
+          "strict_inside": 0
+        },
+        {
+          "plot_id": "G05",
+          "proposed_class_id": 2,
+          "n_pixels": 25,
+          "inside_osm": 25,
+          "interior_osm": 25,
+          "boundary_band": 0,
+          "strict_inside": 25
+        },
+        {
+          "plot_id": "G06",
+          "proposed_class_id": 2,
+          "n_pixels": 25,
+          "inside_osm": 25,
+          "interior_osm": 20,
+          "boundary_band": 5,
+          "strict_inside": 25
+        },
+        {
+          "plot_id": "G07",
+          "proposed_class_id": 2,
+          "n_pixels": 25,
+          "inside_osm": 25,
+          "interior_osm": 25,
+          "boundary_band": 0,
+          "strict_inside": 25
+        },
+        {
+          "plot_id": "G08",
+          "proposed_class_id": 2,
+          "n_pixels": 25,
+          "inside_osm": 25,
+          "interior_osm": 25,
+          "boundary_band": 0,
+          "strict_inside": 25
+        },
+        {
+          "plot_id": "K01",
+          "proposed_class_id": 3,
+          "n_pixels": 25,
+          "inside_osm": 25,
+          "interior_osm": 24,
+          "boundary_band": 1,
+          "strict_inside": 25
+        },
+        {
+          "plot_id": "K02",
+          "proposed_class_id": 3,
+          "n_pixels": 25,
+          "inside_osm": 25,
+          "interior_osm": 25,
+          "boundary_band": 0,
+          "strict_inside": 25
+        },
+        {
+          "plot_id": "K03",
+          "proposed_class_id": 3,
+          "n_pixels": 25,
+          "inside_osm": 25,
+          "interior_osm": 25,
+          "boundary_band": 0,
+          "strict_inside": 25
+        },
+        {
+          "plot_id": "K04",
+          "proposed_class_id": 3,
+          "n_pixels": 25,
+          "inside_osm": 25,
+          "interior_osm": 25,
+          "boundary_band": 0,
+          "strict_inside": 25
+        },
+        {
+          "plot_id": "K05",
+          "proposed_class_id": 3,
+          "n_pixels": 25,
+          "inside_osm": 25,
+          "interior_osm": 25,
+          "boundary_band": 0,
+          "strict_inside": 25
+        },
+        {
+          "plot_id": "K06",
+          "proposed_class_id": 3,
+          "n_pixels": 25,
+          "inside_osm": 25,
+          "interior_osm": 25,
+          "boundary_band": 0,
+          "strict_inside": 25
+        },
+        {
+          "plot_id": "K07",
+          "proposed_class_id": 3,
+          "n_pixels": 25,
+          "inside_osm": 25,
+          "interior_osm": 25,
+          "boundary_band": 0,
+          "strict_inside": 25
+        },
+        {
+          "plot_id": "K08",
+          "proposed_class_id": 3,
+          "n_pixels": 25,
+          "inside_osm": 25,
+          "interior_osm": 25,
+          "boundary_band": 0,
+          "strict_inside": 25
+        }
+      ],
+      "sample_pixels_total": 800,
+      "sample_pixels_inside": 621,
+      "sample_pixels_outside": 179
+    },
+    {
+      "prefix": "cirata_20260622",
+      "reservoir": "Cirata",
+      "date": "2026-06-22",
+      "shape": [
+        1683,
+        1578
+      ],
+      "osm_roi_coverage_pct": 100.0,
+      "inside_pixels": 564883,
+      "interior_pixels": 525799,
+      "boundary_band_pixels_both_sides": 78157,
+      "rasterized_osm_domain_area_km2": 56.4883,
+      "strict_inside_pixels": 552355,
+      "diagnostic_inside_pixels": 564763,
+      "strict_inside_pct": 97.7821956051076,
+      "scl_distribution_inside": {
+        "2": 3666,
+        "3": 10180,
+        "4": 72791,
+        "5": 4660,
+        "6": 459840,
+        "7": 13626,
+        "8": 65,
+        "9": 55
+      },
+      "status": "candidate_with_boundary_flags_not_final_shoreline",
+      "sample_coverage": [
+        {
+          "plot_id": "P01",
+          "proposed_class_id": "A",
+          "n_pixels": 25,
+          "inside_osm": 25,
+          "interior_osm": 25,
+          "boundary_band": 0,
+          "strict_inside": 25
+        },
+        {
+          "plot_id": "P02",
+          "proposed_class_id": "G",
+          "n_pixels": 25,
+          "inside_osm": 25,
+          "interior_osm": 25,
+          "boundary_band": 0,
+          "strict_inside": 25
+        },
+        {
+          "plot_id": "P03",
+          "proposed_class_id": "A",
+          "n_pixels": 25,
+          "inside_osm": 25,
+          "interior_osm": 25,
+          "boundary_band": 0,
+          "strict_inside": 25
+        },
+        {
+          "plot_id": "P04",
+          "proposed_class_id": "G",
+          "n_pixels": 25,
+          "inside_osm": 25,
+          "interior_osm": 25,
+          "boundary_band": 0,
+          "strict_inside": 25
+        },
+        {
+          "plot_id": "P05",
+          "proposed_class_id": "X",
+          "n_pixels": 25,
+          "inside_osm": 25,
+          "interior_osm": 25,
+          "boundary_band": 0,
+          "strict_inside": 25
+        },
+        {
+          "plot_id": "P06",
+          "proposed_class_id": "X",
+          "n_pixels": 25,
+          "inside_osm": 25,
+          "interior_osm": 25,
+          "boundary_band": 0,
+          "strict_inside": 25
+        },
+        {
+          "plot_id": "P07",
+          "proposed_class_id": "G",
+          "n_pixels": 25,
+          "inside_osm": 25,
+          "interior_osm": 25,
+          "boundary_band": 0,
+          "strict_inside": 25
+        },
+        {
+          "plot_id": "P08",
+          "proposed_class_id": "X",
+          "n_pixels": 25,
+          "inside_osm": 21,
+          "interior_osm": 11,
+          "boundary_band": 14,
+          "strict_inside": 21
+        },
+        {
+          "plot_id": "P09",
+          "proposed_class_id": "G",
+          "n_pixels": 25,
+          "inside_osm": 25,
+          "interior_osm": 25,
+          "boundary_band": 0,
+          "strict_inside": 25
+        },
+        {
+          "plot_id": "P10",
+          "proposed_class_id": "A",
+          "n_pixels": 25,
+          "inside_osm": 25,
+          "interior_osm": 25,
+          "boundary_band": 0,
+          "strict_inside": 25
+        },
+        {
+          "plot_id": "P11",
+          "proposed_class_id": "X",
+          "n_pixels": 25,
+          "inside_osm": 25,
+          "interior_osm": 25,
+          "boundary_band": 0,
+          "strict_inside": 25
+        },
+        {
+          "plot_id": "P12",
+          "proposed_class_id": "A",
+          "n_pixels": 25,
+          "inside_osm": 25,
+          "interior_osm": 25,
+          "boundary_band": 0,
+          "strict_inside": 25
+        },
+        {
+          "plot_id": "P13",
+          "proposed_class_id": "G",
+          "n_pixels": 25,
+          "inside_osm": 25,
+          "interior_osm": 25,
+          "boundary_band": 0,
+          "strict_inside": 25
+        },
+        {
+          "plot_id": "P14",
+          "proposed_class_id": "X",
+          "n_pixels": 25,
+          "inside_osm": 25,
+          "interior_osm": 25,
+          "boundary_band": 0,
+          "strict_inside": 25
+        },
+        {
+          "plot_id": "P15",
+          "proposed_class_id": "G",
+          "n_pixels": 25,
+          "inside_osm": 25,
+          "interior_osm": 25,
+          "boundary_band": 0,
+          "strict_inside": 25
+        },
+        {
+          "plot_id": "P16",
+          "proposed_class_id": "X",
+          "n_pixels": 25,
+          "inside_osm": 25,
+          "interior_osm": 25,
+          "boundary_band": 0,
+          "strict_inside": 25
+        }
+      ],
+      "sample_pixels_total": 400,
+      "sample_pixels_inside": 396,
+      "sample_pixels_outside": 4
+    },
+    {
+      "prefix": "jatiluhur_20250905",
+      "reservoir": "Jatiluhur",
+      "date": "2025-09-05",
+      "shape": [
+        2185,
+        2036
+      ],
+      "osm_roi_coverage_pct": 99.99999999999912,
+      "inside_pixels": 713061,
+      "interior_pixels": 669448,
+      "boundary_band_pixels_both_sides": 86506,
+      "rasterized_osm_domain_area_km2": 71.3061,
+      "strict_inside_pixels": 711638,
+      "diagnostic_inside_pixels": 712722,
+      "strict_inside_pct": 99.80043783070452,
+      "scl_distribution_inside": {
+        "2": 1748,
+        "3": 755,
+        "4": 29182,
+        "5": 918,
+        "6": 665808,
+        "7": 14311,
+        "8": 266,
+        "9": 73
+      },
+      "status": "candidate_with_boundary_flags_not_final_shoreline"
+    },
+    {
+      "prefix": "saguling_20250724",
+      "reservoir": "Saguling",
+      "date": "2025-07-24",
+      "shape": [
+        1449,
+        2252
+      ],
+      "osm_roi_coverage_pct": 100.0,
+      "inside_pixels": 357080,
+      "interior_pixels": 277630,
+      "boundary_band_pixels_both_sides": 159245,
+      "rasterized_osm_domain_area_km2": 35.708,
+      "strict_inside_pixels": 357072,
+      "diagnostic_inside_pixels": 357072,
+      "strict_inside_pct": 99.9977596056906,
+      "scl_distribution_inside": {
+        "2": 12368,
+        "4": 29514,
+        "5": 13646,
+        "6": 285880,
+        "7": 15672
+      },
+      "status": "candidate_with_boundary_flags_not_final_shoreline"
+    }
+  ]
+}

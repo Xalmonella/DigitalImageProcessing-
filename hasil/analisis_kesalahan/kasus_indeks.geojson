@@ -1,0 +1,3191 @@
+{
+  "type": "FeatureCollection",
+  "name": "development_index_disagreements_not_ground_truth",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.29535434991986,
+              -6.736984130493016
+            ],
+            [
+              107.29544476498158,
+              -6.736983705459575
+            ],
+            [
+              107.29544519015555,
+              -6.737074093030719
+            ],
+            [
+              107.29535477507713,
+              -6.737074518069913
+            ],
+            [
+              107.29535434991986,
+              -6.736984130493016
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "case_id": "G03_r1c1",
+        "kind": "index_FN_weed",
+        "plot_id": "G03",
+        "sample_index": 247,
+        "spatial_group": 19,
+        "outer_fold": 1,
+        "source_date": "2025-05-05",
+        "source_product_id": "S2A_48MYT_20250505_1_L2A",
+        "row_0based": 641,
+        "col_0based": 629,
+        "row_in_plot_1based": 1,
+        "col_in_plot_1based": 1,
+        "x_utm": 753735.0,
+        "y_utm": 9254725.0,
+        "utm_crs": "EPSG:32748",
+        "longitude": 107.29539977003353,
+        "latitude": -6.737029111765438,
+        "proposed_label": 2,
+        "proposed_label_status": "not_independent_final_ground_truth",
+        "B_oof_predicted": 3,
+        "C_oof_predicted": 2,
+        "B_oof_review_output": 99,
+        "C_oof_review_output": 99,
+        "B_review_bits": 8,
+        "C_review_bits": 8,
+        "B_uncalibrated_scores": [
+          9.020756686583907e-05,
+          6.251723121758777e-05,
+          0.21887177060593835,
+          0.7809755045959783
+        ],
+        "C_uncalibrated_scores": [
+          2.773403463670422e-07,
+          3.3090307597732675e-05,
+          0.9926170722336973,
+          0.007349560118358593
+        ],
+        "NDVI": 0.47528518699071287,
+        "FAI": 0.019099472341911186,
+        "MNDWI": -0.3889716565608978,
+        "NDVI_threshold_oof": 0.4,
+        "FAI_threshold_oof": 0.02,
+        "NDVI_margin_oof": 0.07528518699071285,
+        "FAI_margin_oof": -0.0009005276580888143,
+        "failed_index_tests": [
+          "FAI"
+        ],
+        "old_rule_positive": true,
+        "learned_oof_rule_positive": false,
+        "full_development_rule_positive": true,
+        "strict_quality_pass": true,
+        "SCL": 6,
+        "inside_OSM_candidate": true,
+        "in_20m_OSM_edge_zone": false,
+        "optical_bands_sr": {
+          "B2": 0.018300000578165054,
+          "B3": 0.020500000566244125,
+          "B4": 0.013799999840557575,
+          "B8": 0.03880000114440918,
+          "B11": 0.04659999907016754,
+          "B12": 0.026100000366568565
+        },
+        "fact": "Tes yang tidak lolos: FAI pada threshold fold 1.",
+        "assumptions": [
+          "weaker or mixed vegetation signal",
+          "provisional label may need revision"
+        ],
+        "requires_verification": "Independent finer-resolution reference, acquisition date, pixel alignment and mixed-cover decision.",
+        "reference_source": null,
+        "reference_acquisition_date": null,
+        "review_label": null,
+        "review_status": "needs_independent_reference",
+        "permitted_use": "development diagnosis, not a random independent evaluation sample",
+        "location_link": "https://www.google.com/maps/search/?api=1&query=-6.7370291,107.2953998",
+        "location_link_caution": "Position only; imagery shown by the map is not guaranteed to be acquired on 2025-05-05."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.29535477507713,
+              -6.737074518069913
+            ],
+            [
+              107.29544519015555,
+              -6.737074093030719
+            ],
+            [
+              107.29544561533535,
+              -6.7371644806015025
+            ],
+            [
+              107.29535520024021,
+              -6.73716490564645
+            ],
+            [
+              107.29535477507713,
+              -6.737074518069913
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "case_id": "G03_r2c1",
+        "kind": "index_FN_weed",
+        "plot_id": "G03",
+        "sample_index": 252,
+        "spatial_group": 19,
+        "outer_fold": 1,
+        "source_date": "2025-05-05",
+        "source_product_id": "S2A_48MYT_20250505_1_L2A",
+        "row_0based": 642,
+        "col_0based": 629,
+        "row_in_plot_1based": 2,
+        "col_in_plot_1based": 1,
+        "x_utm": 753735.0,
+        "y_utm": 9254715.0,
+        "utm_crs": "EPSG:32748",
+        "longitude": 107.29540019520206,
+        "latitude": -6.737119499339279,
+        "proposed_label": 2,
+        "proposed_label_status": "not_independent_final_ground_truth",
+        "B_oof_predicted": 3,
+        "C_oof_predicted": 2,
+        "B_oof_review_output": 99,
+        "C_oof_review_output": 99,
+        "B_review_bits": 12,
+        "C_review_bits": 12,
+        "B_uncalibrated_scores": [
+          0.0001292711087767997,
+          4.3198201565015196e-05,
+          0.18500696872050781,
+          0.8148205619691503
+        ],
+        "C_uncalibrated_scores": [
+          2.9685151311380994e-07,
+          2.1698796664007385e-05,
+          0.9936695372684563,
+          0.006308467083366718
+        ],
+        "NDVI": 0.4872979433343782,
+        "FAI": 0.014659789652026519,
+        "MNDWI": -0.4190620183944702,
+        "NDVI_threshold_oof": 0.4,
+        "FAI_threshold_oof": 0.02,
+        "NDVI_margin_oof": 0.08729794333437818,
+        "FAI_margin_oof": -0.005340210347973481,
+        "failed_index_tests": [
+          "FAI"
+        ],
+        "old_rule_positive": true,
+        "learned_oof_rule_positive": false,
+        "full_development_rule_positive": true,
+        "strict_quality_pass": true,
+        "SCL": 6,
+        "inside_OSM_candidate": true,
+        "in_20m_OSM_edge_zone": false,
+        "optical_bands_sr": {
+          "B2": 0.015399999916553497,
+          "B3": 0.019200000911951065,
+          "B4": 0.011099999770522118,
+          "B8": 0.03220000118017197,
+          "B11": 0.04690000042319298,
+          "B12": 0.025800000876188278
+        },
+        "fact": "Tes yang tidak lolos: FAI pada threshold fold 1.",
+        "assumptions": [
+          "weaker or mixed vegetation signal",
+          "provisional label may need revision"
+        ],
+        "requires_verification": "Independent finer-resolution reference, acquisition date, pixel alignment and mixed-cover decision.",
+        "reference_source": null,
+        "reference_acquisition_date": null,
+        "review_label": null,
+        "review_status": "needs_independent_reference",
+        "permitted_use": "development diagnosis, not a random independent evaluation sample",
+        "location_link": "https://www.google.com/maps/search/?api=1&query=-6.7371195,107.2954002",
+        "location_link_caution": "Position only; imagery shown by the map is not guaranteed to be acquired on 2025-05-05."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.28198192694953,
+              -6.758288545297699
+            ],
+            [
+              107.28207234681182,
+              -6.758288121409411
+            ],
+            [
+              107.28207277085919,
+              -6.7583785097505595
+            ],
+            [
+              107.28198235098014,
+              -6.7583789336445665
+            ],
+            [
+              107.28198192694953,
+              -6.758288545297699
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "case_id": "G07_r4c5",
+        "kind": "index_FN_weed",
+        "plot_id": "G07",
+        "sample_index": 491,
+        "spatial_group": 22,
+        "outer_fold": 2,
+        "source_date": "2025-05-05",
+        "source_product_id": "S2A_48MYT_20250505_1_L2A",
+        "row_0based": 876,
+        "col_0based": 480,
+        "row_in_plot_1based": 4,
+        "col_in_plot_1based": 5,
+        "x_utm": 752245.0,
+        "y_utm": 9252375.0,
+        "utm_crs": "EPSG:32748",
+        "longitude": 107.28202734890016,
+        "latitude": -6.7583335275277,
+        "proposed_label": 2,
+        "proposed_label_status": "not_independent_final_ground_truth",
+        "B_oof_predicted": 3,
+        "C_oof_predicted": 2,
+        "B_oof_review_output": 99,
+        "C_oof_review_output": 99,
+        "B_review_bits": 11,
+        "C_review_bits": 8,
+        "B_uncalibrated_scores": [
+          1.0628843473180493e-07,
+          0.00012878675122411694,
+          0.47289364898414693,
+          0.5269774579761943
+        ],
+        "C_uncalibrated_scores": [
+          3.672567598402243e-09,
+          5.60522785782719e-05,
+          0.8869150062746485,
+          0.11302893777420565
+        ],
+        "NDVI": 0.33573356937345844,
+        "FAI": 0.033396293995557005,
+        "MNDWI": -0.1720000058412552,
+        "NDVI_threshold_oof": 0.4,
+        "FAI_threshold_oof": 0.003,
+        "NDVI_margin_oof": -0.06426643062654158,
+        "FAI_margin_oof": 0.030396293995557006,
+        "failed_index_tests": [
+          "NDVI"
+        ],
+        "old_rule_positive": true,
+        "learned_oof_rule_positive": false,
+        "full_development_rule_positive": false,
+        "strict_quality_pass": true,
+        "SCL": 6,
+        "inside_OSM_candidate": true,
+        "in_20m_OSM_edge_zone": false,
+        "optical_bands_sr": {
+          "B2": 0.0348999984562397,
+          "B3": 0.0414000004529953,
+          "B4": 0.03689999878406525,
+          "B8": 0.07419999688863754,
+          "B11": 0.05860000103712082,
+          "B12": 0.03629999980330467
+        },
+        "fact": "Tes yang tidak lolos: NDVI pada threshold fold 2.",
+        "assumptions": [
+          "weaker or mixed vegetation signal",
+          "provisional label may need revision"
+        ],
+        "requires_verification": "Independent finer-resolution reference, acquisition date, pixel alignment and mixed-cover decision.",
+        "reference_source": null,
+        "reference_acquisition_date": null,
+        "review_label": null,
+        "review_status": "needs_independent_reference",
+        "permitted_use": "development diagnosis, not a random independent evaluation sample",
+        "location_link": "https://www.google.com/maps/search/?api=1&query=-6.7583335,107.2820273",
+        "location_link_caution": "Position only; imagery shown by the map is not guaranteed to be acquired on 2025-05-05."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.28162067140592,
+              -6.758380629052993
+            ],
+            [
+              107.28171109130818,
+              -6.758380205226028
+            ],
+            [
+              107.2817115152943,
+              -6.758470593589696
+            ],
+            [
+              107.28162109537527,
+              -6.758471017422382
+            ],
+            [
+              107.28162067140592,
+              -6.758380629052993
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "case_id": "G07_r5c1",
+        "kind": "index_FN_weed",
+        "plot_id": "G07",
+        "sample_index": 492,
+        "spatial_group": 22,
+        "outer_fold": 2,
+        "source_date": "2025-05-05",
+        "source_product_id": "S2A_48MYT_20250505_1_L2A",
+        "row_0based": 877,
+        "col_0based": 476,
+        "row_in_plot_1based": 5,
+        "col_in_plot_1based": 1,
+        "x_utm": 752205.0,
+        "y_utm": 9252365.0,
+        "utm_crs": "EPSG:32748",
+        "longitude": 107.28166609334592,
+        "latitude": -6.758425611324914,
+        "proposed_label": 2,
+        "proposed_label_status": "not_independent_final_ground_truth",
+        "B_oof_predicted": 3,
+        "C_oof_predicted": 2,
+        "B_oof_review_output": 99,
+        "C_oof_review_output": 99,
+        "B_review_bits": 8,
+        "C_review_bits": 8,
+        "B_uncalibrated_scores": [
+          0.0031024767207514007,
+          0.003490846816398882,
+          0.2204316796452993,
+          0.7729749968175504
+        ],
+        "C_uncalibrated_scores": [
+          1.9907127573815015e-05,
+          0.0009906799790897832,
+          0.8970072156507041,
+          0.10198219724263254
+        ],
+        "NDVI": 0.3739424840411343,
+        "FAI": 0.019275662720834138,
+        "MNDWI": -0.058823540806770325,
+        "NDVI_threshold_oof": 0.4,
+        "FAI_threshold_oof": 0.003,
+        "NDVI_margin_oof": -0.02605751595886574,
+        "FAI_margin_oof": 0.01627566272083414,
+        "failed_index_tests": [
+          "NDVI"
+        ],
+        "old_rule_positive": true,
+        "learned_oof_rule_positive": false,
+        "full_development_rule_positive": false,
+        "strict_quality_pass": true,
+        "SCL": 4,
+        "inside_OSM_candidate": true,
+        "in_20m_OSM_edge_zone": false,
+        "optical_bands_sr": {
+          "B2": 0.023000000044703484,
+          "B3": 0.030400000512599945,
+          "B4": 0.01850000023841858,
+          "B8": 0.0406000018119812,
+          "B11": 0.03420000150799751,
+          "B12": 0.016599999740719795
+        },
+        "fact": "Tes yang tidak lolos: NDVI pada threshold fold 2.",
+        "assumptions": [
+          "weaker or mixed vegetation signal",
+          "provisional label may need revision"
+        ],
+        "requires_verification": "Independent finer-resolution reference, acquisition date, pixel alignment and mixed-cover decision.",
+        "reference_source": null,
+        "reference_acquisition_date": null,
+        "review_label": null,
+        "review_status": "needs_independent_reference",
+        "permitted_use": "development diagnosis, not a random independent evaluation sample",
+        "location_link": "https://www.google.com/maps/search/?api=1&query=-6.7584256,107.2816661",
+        "location_link_caution": "Position only; imagery shown by the map is not guaranteed to be acquired on 2025-05-05."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.28198235098014,
+              -6.7583789336445665
+            ],
+            [
+              107.28207277085919,
+              -6.7583785097505595
+            ],
+            [
+              107.28207319491237,
+              -6.758468898091349
+            ],
+            [
+              107.28198277501656,
+              -6.758469321991077
+            ],
+            [
+              107.28198235098014,
+              -6.7583789336445665
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "case_id": "G07_r5c5",
+        "kind": "index_FN_weed",
+        "plot_id": "G07",
+        "sample_index": 496,
+        "spatial_group": 22,
+        "outer_fold": 2,
+        "source_date": "2025-05-05",
+        "source_product_id": "S2A_48MYT_20250505_1_L2A",
+        "row_0based": 877,
+        "col_0based": 480,
+        "row_in_plot_1based": 5,
+        "col_in_plot_1based": 5,
+        "x_utm": 752245.0,
+        "y_utm": 9252365.0,
+        "utm_crs": "EPSG:32748",
+        "longitude": 107.28202777294207,
+        "latitude": -6.758423915871528,
+        "proposed_label": 2,
+        "proposed_label_status": "not_independent_final_ground_truth",
+        "B_oof_predicted": 3,
+        "C_oof_predicted": 3,
+        "B_oof_review_output": 99,
+        "C_oof_review_output": 99,
+        "B_review_bits": 4,
+        "C_review_bits": 7,
+        "B_uncalibrated_scores": [
+          5.369604329409793e-06,
+          0.0006863835216627509,
+          0.17587616432277275,
+          0.8234320825512351
+        ],
+        "C_uncalibrated_scores": [
+          3.855721213248046e-07,
+          0.0005691733126385926,
+          0.49761080767292876,
+          0.5018196334423113
+        ],
+        "NDVI": 0.23478260547638966,
+        "FAI": 0.015697883235083684,
+        "MNDWI": -0.15714286267757416,
+        "NDVI_threshold_oof": 0.4,
+        "FAI_threshold_oof": 0.003,
+        "NDVI_margin_oof": -0.16521739452361037,
+        "FAI_margin_oof": 0.012697883235083685,
+        "failed_index_tests": [
+          "NDVI"
+        ],
+        "old_rule_positive": true,
+        "learned_oof_rule_positive": false,
+        "full_development_rule_positive": false,
+        "strict_quality_pass": true,
+        "SCL": 6,
+        "inside_OSM_candidate": true,
+        "in_20m_OSM_edge_zone": false,
+        "optical_bands_sr": {
+          "B2": 0.03350000083446503,
+          "B3": 0.03539999946951866,
+          "B4": 0.030799999833106995,
+          "B8": 0.04969999939203262,
+          "B11": 0.04859999939799309,
+          "B12": 0.03009999915957451
+        },
+        "fact": "Tes yang tidak lolos: NDVI pada threshold fold 2.",
+        "assumptions": [
+          "weaker or mixed vegetation signal",
+          "provisional label may need revision"
+        ],
+        "requires_verification": "Independent finer-resolution reference, acquisition date, pixel alignment and mixed-cover decision.",
+        "reference_source": null,
+        "reference_acquisition_date": null,
+        "review_label": null,
+        "review_status": "needs_independent_reference",
+        "permitted_use": "development diagnosis, not a random independent evaluation sample",
+        "location_link": "https://www.google.com/maps/search/?api=1&query=-6.7584239,107.2820278",
+        "location_link_caution": "Position only; imagery shown by the map is not guaranteed to be acquired on 2025-05-05."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.30931988997318,
+              -6.726613966760643
+            ],
+            [
+              107.30941030222417,
+              -6.726613539797623
+            ],
+            [
+              107.30941072931907,
+              -6.726703926515353
+            ],
+            [
+              107.30932031705139,
+              -6.72670435348416
+            ],
+            [
+              107.30931988997318,
+              -6.726613966760643
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "case_id": "K02_r1c1",
+        "kind": "index_FP_cage",
+        "plot_id": "K02",
+        "sample_index": 207,
+        "spatial_group": 26,
+        "outer_fold": 2,
+        "source_date": "2025-05-05",
+        "source_product_id": "S2A_48MYT_20250505_1_L2A",
+        "row_0based": 527,
+        "col_0based": 784,
+        "row_in_plot_1based": 1,
+        "col_in_plot_1based": 1,
+        "x_utm": 755285.0,
+        "y_utm": 9255865.0,
+        "utm_crs": "EPSG:32748",
+        "longitude": 107.30936530964195,
+        "latitude": -6.726658946641574,
+        "proposed_label": 3,
+        "proposed_label_status": "not_independent_final_ground_truth",
+        "B_oof_predicted": 3,
+        "C_oof_predicted": 3,
+        "B_oof_review_output": 3,
+        "C_oof_review_output": 3,
+        "B_review_bits": 0,
+        "C_review_bits": 0,
+        "B_uncalibrated_scores": [
+          4.1284028945797256e-05,
+          0.00019151762858702443,
+          0.1623394148579735,
+          0.8374277834844938
+        ],
+        "C_uncalibrated_scores": [
+          7.375315287872491e-06,
+          0.00013733410397173874,
+          0.04101222865003216,
+          0.9588430619307081
+        ],
+        "NDVI": 0.4079601946251012,
+        "FAI": 0.02999365103071329,
+        "MNDWI": -0.16740739345550537,
+        "NDVI_threshold_oof": 0.4,
+        "FAI_threshold_oof": 0.003,
+        "NDVI_margin_oof": 0.007960194625101169,
+        "FAI_margin_oof": 0.02699365103071329,
+        "failed_index_tests": [],
+        "old_rule_positive": true,
+        "learned_oof_rule_positive": true,
+        "full_development_rule_positive": true,
+        "strict_quality_pass": true,
+        "SCL": 6,
+        "inside_OSM_candidate": true,
+        "in_20m_OSM_edge_zone": false,
+        "optical_bands_sr": {
+          "B2": 0.022600000724196434,
+          "B3": 0.02810000069439411,
+          "B4": 0.023800000548362732,
+          "B8": 0.05660000070929527,
+          "B11": 0.039400000125169754,
+          "B12": 0.026100000366568565
+        },
+        "fact": "NDVI dan FAI melampaui threshold fold 2; label petak sementara keramba.",
+        "assumptions": [
+          "vegetation adjacent to/mixed with cages",
+          "structure response to indices",
+          "provisional label may need revision"
+        ],
+        "requires_verification": "Independent finer-resolution reference, acquisition date, pixel alignment and mixed-cover decision.",
+        "reference_source": null,
+        "reference_acquisition_date": null,
+        "review_label": null,
+        "review_status": "needs_independent_reference",
+        "permitted_use": "development diagnosis, not a random independent evaluation sample",
+        "location_link": "https://www.google.com/maps/search/?api=1&query=-6.7266589,107.3093653",
+        "location_link_caution": "Position only; imagery shown by the map is not guaranteed to be acquired on 2025-05-05."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.30950114158087,
+              -6.726703499529864
+            ],
+            [
+              107.30959155383681,
+              -6.726703072527696
+            ],
+            [
+              107.30959198097095,
+              -6.726793459233493
+            ],
+            [
+              107.30950156869832,
+              -6.72679388624145
+            ],
+            [
+              107.30950114158087,
+              -6.726703499529864
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "case_id": "K02_r2c3",
+        "kind": "index_FP_cage",
+        "plot_id": "K02",
+        "sample_index": 219,
+        "spatial_group": 26,
+        "outer_fold": 2,
+        "source_date": "2025-05-05",
+        "source_product_id": "S2A_48MYT_20250505_1_L2A",
+        "row_0based": 528,
+        "col_0based": 786,
+        "row_in_plot_1based": 2,
+        "col_in_plot_1based": 3,
+        "x_utm": 755305.0,
+        "y_utm": 9255855.0,
+        "utm_crs": "EPSG:32748",
+        "longitude": 107.30954656127173,
+        "latitude": -6.726748479385256,
+        "proposed_label": 3,
+        "proposed_label_status": "not_independent_final_ground_truth",
+        "B_oof_predicted": 3,
+        "C_oof_predicted": 3,
+        "B_oof_review_output": 3,
+        "C_oof_review_output": 3,
+        "B_review_bits": 0,
+        "C_review_bits": 0,
+        "B_uncalibrated_scores": [
+          0.00025575368245675815,
+          8.450410176650567e-05,
+          0.06492628254791784,
+          0.9347334596678589
+        ],
+        "C_uncalibrated_scores": [
+          0.00015122308206109094,
+          5.369504527815156e-05,
+          0.001458314158418386,
+          0.9983367677142423
+        ],
+        "NDVI": 0.4188034068974029,
+        "FAI": 0.016217988600372952,
+        "MNDWI": -0.20222634077072144,
+        "NDVI_threshold_oof": 0.4,
+        "FAI_threshold_oof": 0.003,
+        "NDVI_margin_oof": 0.018803406897402897,
+        "FAI_margin_oof": 0.013217988600372953,
+        "failed_index_tests": [],
+        "old_rule_positive": true,
+        "learned_oof_rule_positive": true,
+        "full_development_rule_positive": true,
+        "strict_quality_pass": true,
+        "SCL": 6,
+        "inside_OSM_candidate": true,
+        "in_20m_OSM_edge_zone": false,
+        "optical_bands_sr": {
+          "B2": 0.016100000590085983,
+          "B3": 0.0215000007301569,
+          "B4": 0.01360000018030405,
+          "B8": 0.03319999948143959,
+          "B11": 0.03240000084042549,
+          "B12": 0.024399999529123306
+        },
+        "fact": "NDVI dan FAI melampaui threshold fold 2; label petak sementara keramba.",
+        "assumptions": [
+          "vegetation adjacent to/mixed with cages",
+          "structure response to indices",
+          "provisional label may need revision"
+        ],
+        "requires_verification": "Independent finer-resolution reference, acquisition date, pixel alignment and mixed-cover decision.",
+        "reference_source": null,
+        "reference_acquisition_date": null,
+        "review_label": null,
+        "review_status": "needs_independent_reference",
+        "permitted_use": "development diagnosis, not a random independent evaluation sample",
+        "location_link": "https://www.google.com/maps/search/?api=1&query=-6.7267485,107.3095466",
+        "location_link_caution": "Position only; imagery shown by the map is not guaranteed to be acquired on 2025-05-05."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.30950156869832,
+              -6.72679388624145
+            ],
+            [
+              107.30959198097095,
+              -6.726793459233493
+            ],
+            [
+              107.30959240811094,
+              -6.726883845938927
+            ],
+            [
+              107.30950199582165,
+              -6.726884272952672
+            ],
+            [
+              107.30950156869832,
+              -6.72679388624145
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "case_id": "K02_r3c3",
+        "kind": "index_FP_cage",
+        "plot_id": "K02",
+        "sample_index": 229,
+        "spatial_group": 26,
+        "outer_fold": 2,
+        "source_date": "2025-05-05",
+        "source_product_id": "S2A_48MYT_20250505_1_L2A",
+        "row_0based": 529,
+        "col_0based": 786,
+        "row_in_plot_1based": 3,
+        "col_in_plot_1based": 3,
+        "x_utm": 755305.0,
+        "y_utm": 9255845.0,
+        "utm_crs": "EPSG:32748",
+        "longitude": 107.30954698840047,
+        "latitude": -6.7268388660937655,
+        "proposed_label": 3,
+        "proposed_label_status": "not_independent_final_ground_truth",
+        "B_oof_predicted": 3,
+        "C_oof_predicted": 3,
+        "B_oof_review_output": 3,
+        "C_oof_review_output": 3,
+        "B_review_bits": 0,
+        "C_review_bits": 0,
+        "B_uncalibrated_scores": [
+          0.00020655953591490844,
+          0.00021650043047267484,
+          0.05197491214912398,
+          0.9476020278844884
+        ],
+        "C_uncalibrated_scores": [
+          0.00021498374251188658,
+          0.00013496403009073503,
+          0.0007930364124060662,
+          0.9988570158149913
+        ],
+        "NDVI": 0.4191522841906345,
+        "FAI": 0.024559260419909915,
+        "MNDWI": -0.06108201667666435,
+        "NDVI_threshold_oof": 0.4,
+        "FAI_threshold_oof": 0.003,
+        "NDVI_margin_oof": 0.019152284190634472,
+        "FAI_margin_oof": 0.021559260419909916,
+        "failed_index_tests": [],
+        "old_rule_positive": true,
+        "learned_oof_rule_positive": true,
+        "full_development_rule_positive": true,
+        "strict_quality_pass": true,
+        "SCL": 6,
+        "inside_OSM_candidate": true,
+        "in_20m_OSM_edge_zone": false,
+        "optical_bands_sr": {
+          "B2": 0.01979999989271164,
+          "B3": 0.026900000870227814,
+          "B4": 0.01850000023841858,
+          "B8": 0.04520000144839287,
+          "B11": 0.030400000512599945,
+          "B12": 0.02370000071823597
+        },
+        "fact": "NDVI dan FAI melampaui threshold fold 2; label petak sementara keramba.",
+        "assumptions": [
+          "vegetation adjacent to/mixed with cages",
+          "structure response to indices",
+          "provisional label may need revision"
+        ],
+        "requires_verification": "Independent finer-resolution reference, acquisition date, pixel alignment and mixed-cover decision.",
+        "reference_source": null,
+        "reference_acquisition_date": null,
+        "review_label": null,
+        "review_status": "needs_independent_reference",
+        "permitted_use": "development diagnosis, not a random independent evaluation sample",
+        "location_link": "https://www.google.com/maps/search/?api=1&query=-6.7268389,107.3095470",
+        "location_link_caution": "Position only; imagery shown by the map is not guaranteed to be acquired on 2025-05-05."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.28877226922732,
+              -6.740901796324402
+            ],
+            [
+              107.28886268543322,
+              -6.7409013722638615
+            ],
+            [
+              107.28886310963746,
+              -6.740991760238911
+            ],
+            [
+              107.28877269341484,
+              -6.740992184305189
+            ],
+            [
+              107.28877226922732,
+              -6.740901796324402
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "case_id": "K04_r1c3",
+        "kind": "index_FP_cage",
+        "plot_id": "K04",
+        "sample_index": 274,
+        "spatial_group": 19,
+        "outer_fold": 1,
+        "source_date": "2025-05-05",
+        "source_product_id": "S2A_48MYT_20250505_1_L2A",
+        "row_0based": 684,
+        "col_0based": 556,
+        "row_in_plot_1based": 1,
+        "col_in_plot_1based": 3,
+        "x_utm": 753005.0,
+        "y_utm": 9254295.0,
+        "utm_crs": "EPSG:32748",
+        "longitude": 107.28881768942821,
+        "latitude": -6.740946778285225,
+        "proposed_label": 3,
+        "proposed_label_status": "not_independent_final_ground_truth",
+        "B_oof_predicted": 3,
+        "C_oof_predicted": 3,
+        "B_oof_review_output": 3,
+        "C_oof_review_output": 3,
+        "B_review_bits": 0,
+        "C_review_bits": 0,
+        "B_uncalibrated_scores": [
+          9.068187218663855e-05,
+          0.00017424982701174123,
+          0.13549738116755902,
+          0.8642376871332427
+        ],
+        "C_uncalibrated_scores": [
+          2.6693480469321206e-05,
+          0.00017117583783587953,
+          0.02075419571968691,
+          0.9790479349620078
+        ],
+        "NDVI": 0.5072815408885414,
+        "FAI": 0.0388677245961926,
+        "MNDWI": -0.10574019700288773,
+        "NDVI_threshold_oof": 0.4,
+        "FAI_threshold_oof": 0.02,
+        "NDVI_margin_oof": 0.10728154088854136,
+        "FAI_margin_oof": 0.0188677245961926,
+        "failed_index_tests": [],
+        "old_rule_positive": true,
+        "learned_oof_rule_positive": true,
+        "full_development_rule_positive": true,
+        "strict_quality_pass": true,
+        "SCL": 6,
+        "inside_OSM_candidate": true,
+        "in_20m_OSM_edge_zone": false,
+        "optical_bands_sr": {
+          "B2": 0.019600000232458115,
+          "B3": 0.029600000008940697,
+          "B4": 0.0203000009059906,
+          "B8": 0.06210000067949295,
+          "B11": 0.03660000115633011,
+          "B12": 0.02500000037252903
+        },
+        "fact": "NDVI dan FAI melampaui threshold fold 1; label petak sementara keramba.",
+        "assumptions": [
+          "vegetation adjacent to/mixed with cages",
+          "structure response to indices",
+          "provisional label may need revision"
+        ],
+        "requires_verification": "Independent finer-resolution reference, acquisition date, pixel alignment and mixed-cover decision.",
+        "reference_source": null,
+        "reference_acquisition_date": null,
+        "review_label": null,
+        "review_status": "needs_independent_reference",
+        "permitted_use": "development diagnosis, not a random independent evaluation sample",
+        "location_link": "https://www.google.com/maps/search/?api=1&query=-6.7409468,107.2888177",
+        "location_link_caution": "Position only; imagery shown by the map is not guaranteed to be acquired on 2025-05-05."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.28886268543322,
+              -6.7409013722638615
+            ],
+            [
+              107.2889531016333,
+              -6.7409009481866065
+            ],
+            [
+              107.28895352585425,
+              -6.7409913361559175
+            ],
+            [
+              107.28886310963746,
+              -6.740991760238911
+            ],
+            [
+              107.28886268543322,
+              -6.7409013722638615
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "case_id": "K04_r1c4",
+        "kind": "index_FP_cage",
+        "plot_id": "K04",
+        "sample_index": 275,
+        "spatial_group": 19,
+        "outer_fold": 1,
+        "source_date": "2025-05-05",
+        "source_product_id": "S2A_48MYT_20250505_1_L2A",
+        "row_0based": 684,
+        "col_0based": 557,
+        "row_in_plot_1based": 1,
+        "col_in_plot_1based": 4,
+        "x_utm": 753015.0,
+        "y_utm": 9254295.0,
+        "utm_crs": "EPSG:32748",
+        "longitude": 107.28890810563956,
+        "latitude": -6.74094635421346,
+        "proposed_label": 3,
+        "proposed_label_status": "not_independent_final_ground_truth",
+        "B_oof_predicted": 2,
+        "C_oof_predicted": 3,
+        "B_oof_review_output": 99,
+        "C_oof_review_output": 99,
+        "B_review_bits": 11,
+        "C_review_bits": 8,
+        "B_uncalibrated_scores": [
+          1.575047351545657e-05,
+          0.0007996015365564878,
+          0.5569685650147036,
+          0.4422160829752245
+        ],
+        "C_uncalibrated_scores": [
+          9.754139768691667e-06,
+          0.0009956202175851242,
+          0.061953458344716536,
+          0.9370411672979295
+        ],
+        "NDVI": 0.5475410008263885,
+        "FAI": 0.0650730196623102,
+        "MNDWI": 0.1036144569516182,
+        "NDVI_threshold_oof": 0.4,
+        "FAI_threshold_oof": 0.02,
+        "NDVI_margin_oof": 0.14754100082638844,
+        "FAI_margin_oof": 0.0450730196623102,
+        "failed_index_tests": [],
+        "old_rule_positive": true,
+        "learned_oof_rule_positive": true,
+        "full_development_rule_positive": true,
+        "strict_quality_pass": true,
+        "SCL": 6,
+        "inside_OSM_candidate": true,
+        "in_20m_OSM_edge_zone": false,
+        "optical_bands_sr": {
+          "B2": 0.02759999968111515,
+          "B3": 0.04580000042915344,
+          "B4": 0.02759999968111515,
+          "B8": 0.09440000355243683,
+          "B11": 0.03720000013709068,
+          "B12": 0.02590000070631504
+        },
+        "fact": "NDVI dan FAI melampaui threshold fold 1; label petak sementara keramba.",
+        "assumptions": [
+          "vegetation adjacent to/mixed with cages",
+          "structure response to indices",
+          "provisional label may need revision"
+        ],
+        "requires_verification": "Independent finer-resolution reference, acquisition date, pixel alignment and mixed-cover decision.",
+        "reference_source": null,
+        "reference_acquisition_date": null,
+        "review_label": null,
+        "review_status": "needs_independent_reference",
+        "permitted_use": "development diagnosis, not a random independent evaluation sample",
+        "location_link": "https://www.google.com/maps/search/?api=1&query=-6.7409464,107.2889081",
+        "location_link_caution": "Position only; imagery shown by the map is not guaranteed to be acquired on 2025-05-05."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.28877269341484,
+              -6.740992184305189
+            ],
+            [
+              107.28886310963746,
+              -6.740991760238911
+            ],
+            [
+              107.28886353384753,
+              -6.741082148213601
+            ],
+            [
+              107.28877311760819,
+              -6.741082572285615
+            ],
+            [
+              107.28877269341484,
+              -6.740992184305189
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "case_id": "K04_r2c3",
+        "kind": "index_FP_cage",
+        "plot_id": "K04",
+        "sample_index": 279,
+        "spatial_group": 19,
+        "outer_fold": 1,
+        "source_date": "2025-05-05",
+        "source_product_id": "S2A_48MYT_20250505_1_L2A",
+        "row_0based": 685,
+        "col_0based": 556,
+        "row_in_plot_1based": 2,
+        "col_in_plot_1based": 3,
+        "x_utm": 753005.0,
+        "y_utm": 9254285.0,
+        "utm_crs": "EPSG:32748",
+        "longitude": 107.288818113627,
+        "latitude": -6.741037166262964,
+        "proposed_label": 3,
+        "proposed_label_status": "not_independent_final_ground_truth",
+        "B_oof_predicted": 3,
+        "C_oof_predicted": 3,
+        "B_oof_review_output": 3,
+        "C_oof_review_output": 3,
+        "B_review_bits": 0,
+        "C_review_bits": 0,
+        "B_uncalibrated_scores": [
+          0.00017729029403691266,
+          0.0001845028997840657,
+          0.06713700736197731,
+          0.9325011994442016
+        ],
+        "C_uncalibrated_scores": [
+          7.87429563042107e-05,
+          0.00014423715848131658,
+          0.004365953035548698,
+          0.9954110668496657
+        ],
+        "NDVI": 0.4439462015752298,
+        "FAI": 0.026749737136972644,
+        "MNDWI": -0.16861434280872345,
+        "NDVI_threshold_oof": 0.4,
+        "FAI_threshold_oof": 0.02,
+        "NDVI_margin_oof": 0.04394620157522977,
+        "FAI_margin_oof": 0.006749737136972644,
+        "failed_index_tests": [],
+        "old_rule_positive": true,
+        "learned_oof_rule_positive": true,
+        "full_development_rule_positive": true,
+        "strict_quality_pass": true,
+        "SCL": 6,
+        "inside_OSM_candidate": true,
+        "in_20m_OSM_edge_zone": false,
+        "optical_bands_sr": {
+          "B2": 0.020999999716877937,
+          "B3": 0.024900000542402267,
+          "B4": 0.01860000006854534,
+          "B8": 0.04830000177025795,
+          "B11": 0.03500000014901161,
+          "B12": 0.024299999698996544
+        },
+        "fact": "NDVI dan FAI melampaui threshold fold 1; label petak sementara keramba.",
+        "assumptions": [
+          "vegetation adjacent to/mixed with cages",
+          "structure response to indices",
+          "provisional label may need revision"
+        ],
+        "requires_verification": "Independent finer-resolution reference, acquisition date, pixel alignment and mixed-cover decision.",
+        "reference_source": null,
+        "reference_acquisition_date": null,
+        "review_label": null,
+        "review_status": "needs_independent_reference",
+        "permitted_use": "development diagnosis, not a random independent evaluation sample",
+        "location_link": "https://www.google.com/maps/search/?api=1&query=-6.7410372,107.2888181",
+        "location_link_caution": "Position only; imagery shown by the map is not guaranteed to be acquired on 2025-05-05."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.28886310963746,
+              -6.740991760238911
+            ],
+            [
+              107.28895352585425,
+              -6.7409913361559175
+            ],
+            [
+              107.28895395008105,
+              -6.74108172412487
+            ],
+            [
+              107.28886353384753,
+              -6.741082148213601
+            ],
+            [
+              107.28886310963746,
+              -6.740991760238911
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "case_id": "K04_r2c4",
+        "kind": "index_FP_cage",
+        "plot_id": "K04",
+        "sample_index": 280,
+        "spatial_group": 19,
+        "outer_fold": 1,
+        "source_date": "2025-05-05",
+        "source_product_id": "S2A_48MYT_20250505_1_L2A",
+        "row_0based": 685,
+        "col_0based": 557,
+        "row_in_plot_1based": 2,
+        "col_in_plot_1based": 4,
+        "x_utm": 753015.0,
+        "y_utm": 9254285.0,
+        "utm_crs": "EPSG:32748",
+        "longitude": 107.28890852985508,
+        "latitude": -6.741036742185461,
+        "proposed_label": 3,
+        "proposed_label_status": "not_independent_final_ground_truth",
+        "B_oof_predicted": 3,
+        "C_oof_predicted": 3,
+        "B_oof_review_output": 3,
+        "C_oof_review_output": 3,
+        "B_review_bits": 0,
+        "C_review_bits": 0,
+        "B_uncalibrated_scores": [
+          3.9665782071426385e-05,
+          0.0007973521076233472,
+          0.24477556998693364,
+          0.7543874121233716
+        ],
+        "C_uncalibrated_scores": [
+          1.8930496939034824e-05,
+          0.0007885675487477828,
+          0.023487222717629035,
+          0.9757052792366843
+        ],
+        "NDVI": 0.44783983214603607,
+        "FAI": 0.04052116447892139,
+        "MNDWI": 0.001342304516583681,
+        "NDVI_threshold_oof": 0.4,
+        "FAI_threshold_oof": 0.02,
+        "NDVI_margin_oof": 0.04783983214603604,
+        "FAI_margin_oof": 0.020521164478921387,
+        "failed_index_tests": [],
+        "old_rule_positive": true,
+        "learned_oof_rule_positive": true,
+        "full_development_rule_positive": true,
+        "strict_quality_pass": true,
+        "SCL": 6,
+        "inside_OSM_candidate": true,
+        "in_20m_OSM_edge_zone": false,
+        "optical_bands_sr": {
+          "B2": 0.028200000524520874,
+          "B3": 0.037300001829862595,
+          "B4": 0.026200000196695328,
+          "B8": 0.06870000064373016,
+          "B11": 0.03720000013709068,
+          "B12": 0.02590000070631504
+        },
+        "fact": "NDVI dan FAI melampaui threshold fold 1; label petak sementara keramba.",
+        "assumptions": [
+          "vegetation adjacent to/mixed with cages",
+          "structure response to indices",
+          "provisional label may need revision"
+        ],
+        "requires_verification": "Independent finer-resolution reference, acquisition date, pixel alignment and mixed-cover decision.",
+        "reference_source": null,
+        "reference_acquisition_date": null,
+        "review_label": null,
+        "review_status": "needs_independent_reference",
+        "permitted_use": "development diagnosis, not a random independent evaluation sample",
+        "location_link": "https://www.google.com/maps/search/?api=1&query=-6.7410367,107.2889085",
+        "location_link_caution": "Position only; imagery shown by the map is not guaranteed to be acquired on 2025-05-05."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.28877311760819,
+              -6.741082572285615
+            ],
+            [
+              107.28886353384753,
+              -6.741082148213601
+            ],
+            [
+              107.28886395806342,
+              -6.741172536187928
+            ],
+            [
+              107.28877354180734,
+              -6.74117296026568
+            ],
+            [
+              107.28877311760819,
+              -6.741082572285615
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "case_id": "K04_r3c3",
+        "kind": "index_FP_cage",
+        "plot_id": "K04",
+        "sample_index": 284,
+        "spatial_group": 19,
+        "outer_fold": 1,
+        "source_date": "2025-05-05",
+        "source_product_id": "S2A_48MYT_20250505_1_L2A",
+        "row_0based": 686,
+        "col_0based": 556,
+        "row_in_plot_1based": 3,
+        "col_in_plot_1based": 3,
+        "x_utm": 753005.0,
+        "y_utm": 9254275.0,
+        "utm_crs": "EPSG:32748",
+        "longitude": 107.28881853783162,
+        "latitude": -6.741127554240341,
+        "proposed_label": 3,
+        "proposed_label_status": "not_independent_final_ground_truth",
+        "B_oof_predicted": 3,
+        "C_oof_predicted": 3,
+        "B_oof_review_output": 3,
+        "C_oof_review_output": 3,
+        "B_review_bits": 0,
+        "C_review_bits": 0,
+        "B_uncalibrated_scores": [
+          0.0003743396520275823,
+          0.0005529389997702625,
+          0.06539830019302181,
+          0.9336744211551804
+        ],
+        "C_uncalibrated_scores": [
+          0.00017419535272479494,
+          0.00039723874982941504,
+          0.003746004818151345,
+          0.9956825610792945
+        ],
+        "NDVI": 0.4019746193182787,
+        "FAI": 0.02653915343421792,
+        "MNDWI": -0.07718120515346527,
+        "NDVI_threshold_oof": 0.4,
+        "FAI_threshold_oof": 0.02,
+        "NDVI_margin_oof": 0.001974619318278692,
+        "FAI_margin_oof": 0.006539153434217921,
+        "failed_index_tests": [],
+        "old_rule_positive": true,
+        "learned_oof_rule_positive": true,
+        "full_development_rule_positive": true,
+        "strict_quality_pass": true,
+        "SCL": 6,
+        "inside_OSM_candidate": true,
+        "in_20m_OSM_edge_zone": false,
+        "optical_bands_sr": {
+          "B2": 0.02329999953508377,
+          "B3": 0.027499999850988388,
+          "B4": 0.021199999377131462,
+          "B8": 0.04969999939203262,
+          "B11": 0.032099999487400055,
+          "B12": 0.022199999541044235
+        },
+        "fact": "NDVI dan FAI melampaui threshold fold 1; label petak sementara keramba.",
+        "assumptions": [
+          "vegetation adjacent to/mixed with cages",
+          "structure response to indices",
+          "provisional label may need revision"
+        ],
+        "requires_verification": "Independent finer-resolution reference, acquisition date, pixel alignment and mixed-cover decision.",
+        "reference_source": null,
+        "reference_acquisition_date": null,
+        "review_label": null,
+        "review_status": "needs_independent_reference",
+        "permitted_use": "development diagnosis, not a random independent evaluation sample",
+        "location_link": "https://www.google.com/maps/search/?api=1&query=-6.7411276,107.2888185",
+        "location_link_caution": "Position only; imagery shown by the map is not guaranteed to be acquired on 2025-05-05."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.28895479855207,
+              -6.741262500061692
+            ],
+            [
+              107.28904521481321,
+              -6.741262075944768
+            ],
+            [
+              107.28904563907417,
+              -6.741352463906901
+            ],
+            [
+              107.28895522279632,
+              -6.741352888029562
+            ],
+            [
+              107.28895479855207,
+              -6.741262500061692
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "case_id": "K04_r5c5",
+        "kind": "index_FP_cage",
+        "plot_id": "K04",
+        "sample_index": 296,
+        "spatial_group": 19,
+        "outer_fold": 1,
+        "source_date": "2025-05-05",
+        "source_product_id": "S2A_48MYT_20250505_1_L2A",
+        "row_0based": 688,
+        "col_0based": 558,
+        "row_in_plot_1based": 5,
+        "col_in_plot_1based": 5,
+        "x_utm": 753025.0,
+        "y_utm": 9254255.0,
+        "utm_crs": "EPSG:32748",
+        "longitude": 107.28900021880895,
+        "latitude": -6.741307481987865,
+        "proposed_label": 3,
+        "proposed_label_status": "not_independent_final_ground_truth",
+        "B_oof_predicted": 3,
+        "C_oof_predicted": 3,
+        "B_oof_review_output": 3,
+        "C_oof_review_output": 3,
+        "B_review_bits": 0,
+        "C_review_bits": 0,
+        "B_uncalibrated_scores": [
+          0.0017894049546021851,
+          0.00047349186820899215,
+          0.08902665826577359,
+          0.9087104449114152
+        ],
+        "C_uncalibrated_scores": [
+          0.00036134606750727816,
+          0.0010330262623179105,
+          0.09912818655797558,
+          0.8994774411121992
+        ],
+        "NDVI": 0.48288973666783874,
+        "FAI": 0.021982011148735645,
+        "MNDWI": -0.11262798309326172,
+        "NDVI_threshold_oof": 0.4,
+        "FAI_threshold_oof": 0.02,
+        "NDVI_margin_oof": 0.08288973666783872,
+        "FAI_margin_oof": 0.001982011148735644,
+        "failed_index_tests": [],
+        "old_rule_positive": true,
+        "learned_oof_rule_positive": true,
+        "full_development_rule_positive": true,
+        "strict_quality_pass": true,
+        "SCL": 6,
+        "inside_OSM_candidate": true,
+        "in_20m_OSM_edge_zone": false,
+        "optical_bands_sr": {
+          "B2": 0.017799999564886093,
+          "B3": 0.026000000536441803,
+          "B4": 0.01360000018030405,
+          "B8": 0.039000000804662704,
+          "B11": 0.032600000500679016,
+          "B12": 0.01899999938905239
+        },
+        "fact": "NDVI dan FAI melampaui threshold fold 1; label petak sementara keramba.",
+        "assumptions": [
+          "vegetation adjacent to/mixed with cages",
+          "structure response to indices",
+          "provisional label may need revision"
+        ],
+        "requires_verification": "Independent finer-resolution reference, acquisition date, pixel alignment and mixed-cover decision.",
+        "reference_source": null,
+        "reference_acquisition_date": null,
+        "review_label": null,
+        "review_status": "needs_independent_reference",
+        "permitted_use": "development diagnosis, not a random independent evaluation sample",
+        "location_link": "https://www.google.com/maps/search/?api=1&query=-6.7413075,107.2890002",
+        "location_link_caution": "Position only; imagery shown by the map is not guaranteed to be acquired on 2025-05-05."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.28736548303785,
+              -6.749405056262967
+            ],
+            [
+              107.28745590090965,
+              -6.749404631930957
+            ],
+            [
+              107.28745632539301,
+              -6.74949501996387
+            ],
+            [
+              107.28736590750447,
+              -6.7494954443016155
+            ],
+            [
+              107.28736548303785,
+              -6.749405056262967
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "case_id": "K05_r1c5",
+        "kind": "index_FP_cage",
+        "plot_id": "K05",
+        "sample_index": 351,
+        "spatial_group": 29,
+        "outer_fold": 0,
+        "source_date": "2025-05-05",
+        "source_product_id": "S2A_48MYT_20250505_1_L2A",
+        "row_0based": 778,
+        "col_0based": 540,
+        "row_in_plot_1based": 1,
+        "col_in_plot_1based": 5,
+        "x_utm": 752845.0,
+        "y_utm": 9253355.0,
+        "utm_crs": "EPSG:32748",
+        "longitude": 107.28741090421124,
+        "latitude": -6.74945003811699,
+        "proposed_label": 3,
+        "proposed_label_status": "not_independent_final_ground_truth",
+        "B_oof_predicted": 3,
+        "C_oof_predicted": 3,
+        "B_oof_review_output": 3,
+        "C_oof_review_output": 3,
+        "B_review_bits": 0,
+        "C_review_bits": 0,
+        "B_uncalibrated_scores": [
+          0.02351774425752188,
+          0.008748567293365676,
+          0.1951692996548886,
+          0.7725643887942238
+        ],
+        "C_uncalibrated_scores": [
+          0.0085316561062051,
+          0.0039146872398436615,
+          0.029024243876991727,
+          0.9585294127769596
+        ],
+        "NDVI": 0.5654054330960941,
+        "FAI": 0.05226402517861475,
+        "MNDWI": 0.3047945201396942,
+        "NDVI_threshold_oof": 0.4,
+        "FAI_threshold_oof": 0.003,
+        "NDVI_margin_oof": 0.16540543309609412,
+        "FAI_margin_oof": 0.049264025178614744,
+        "failed_index_tests": [],
+        "old_rule_positive": true,
+        "learned_oof_rule_positive": true,
+        "full_development_rule_positive": true,
+        "strict_quality_pass": true,
+        "SCL": 6,
+        "inside_OSM_candidate": true,
+        "in_20m_OSM_edge_zone": false,
+        "optical_bands_sr": {
+          "B2": 0.026000000536441803,
+          "B3": 0.038100000470876694,
+          "B4": 0.020099999383091927,
+          "B8": 0.07240000367164612,
+          "B11": 0.0203000009059906,
+          "B12": 0.011500000022351742
+        },
+        "fact": "NDVI dan FAI melampaui threshold fold 0; label petak sementara keramba.",
+        "assumptions": [
+          "vegetation adjacent to/mixed with cages",
+          "structure response to indices",
+          "provisional label may need revision"
+        ],
+        "requires_verification": "Independent finer-resolution reference, acquisition date, pixel alignment and mixed-cover decision.",
+        "reference_source": null,
+        "reference_acquisition_date": null,
+        "review_label": null,
+        "review_status": "needs_independent_reference",
+        "permitted_use": "development diagnosis, not a random independent evaluation sample",
+        "location_link": "https://www.google.com/maps/search/?api=1&query=-6.7494500,107.2874109",
+        "location_link_caution": "Position only; imagery shown by the map is not guaranteed to be acquired on 2025-05-05."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.28700423589213,
+              -6.749497141485216
+            ],
+            [
+              107.28709465380393,
+              -6.7494967172144245
+            ],
+            [
+              107.28709507822613,
+              -6.74958710526991
+            ],
+            [
+              107.28700466029758,
+              -6.749587529546435
+            ],
+            [
+              107.28700423589213,
+              -6.749497141485216
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "case_id": "K05_r2c1",
+        "kind": "index_FP_cage",
+        "plot_id": "K05",
+        "sample_index": 352,
+        "spatial_group": 29,
+        "outer_fold": 0,
+        "source_date": "2025-05-05",
+        "source_product_id": "S2A_48MYT_20250505_1_L2A",
+        "row_0based": 779,
+        "col_0based": 536,
+        "row_in_plot_1based": 2,
+        "col_in_plot_1based": 1,
+        "x_utm": 752805.0,
+        "y_utm": 9253345.0,
+        "utm_crs": "EPSG:32748",
+        "longitude": 107.28704965705494,
+        "latitude": -6.749542123381133,
+        "proposed_label": 3,
+        "proposed_label_status": "not_independent_final_ground_truth",
+        "B_oof_predicted": 3,
+        "C_oof_predicted": 3,
+        "B_oof_review_output": 3,
+        "C_oof_review_output": 3,
+        "B_review_bits": 0,
+        "C_review_bits": 0,
+        "B_uncalibrated_scores": [
+          0.013438175837027307,
+          0.002256785710568929,
+          0.1718378500101748,
+          0.812467188442229
+        ],
+        "C_uncalibrated_scores": [
+          0.0062646260264607335,
+          0.0010997147369580435,
+          0.015857278092995735,
+          0.9767783811435855
+        ],
+        "NDVI": 0.572241187839542,
+        "FAI": 0.04950846584819296,
+        "MNDWI": 0.18165786564350128,
+        "NDVI_threshold_oof": 0.4,
+        "FAI_threshold_oof": 0.003,
+        "NDVI_margin_oof": 0.172241187839542,
+        "FAI_margin_oof": 0.04650846584819296,
+        "failed_index_tests": [],
+        "old_rule_positive": true,
+        "learned_oof_rule_positive": true,
+        "full_development_rule_positive": true,
+        "strict_quality_pass": true,
+        "SCL": 6,
+        "inside_OSM_candidate": true,
+        "in_20m_OSM_edge_zone": false,
+        "optical_bands_sr": {
+          "B2": 0.023800000548362732,
+          "B3": 0.03350000083446503,
+          "B4": 0.018799999728798866,
+          "B8": 0.06909999996423721,
+          "B11": 0.02319999970495701,
+          "B12": 0.0142000000923872
+        },
+        "fact": "NDVI dan FAI melampaui threshold fold 0; label petak sementara keramba.",
+        "assumptions": [
+          "vegetation adjacent to/mixed with cages",
+          "structure response to indices",
+          "provisional label may need revision"
+        ],
+        "requires_verification": "Independent finer-resolution reference, acquisition date, pixel alignment and mixed-cover decision.",
+        "reference_source": null,
+        "reference_acquisition_date": null,
+        "review_label": null,
+        "review_status": "needs_independent_reference",
+        "permitted_use": "development diagnosis, not a random independent evaluation sample",
+        "location_link": "https://www.google.com/maps/search/?api=1&query=-6.7495421,107.2870497",
+        "location_link_caution": "Position only; imagery shown by the map is not guaranteed to be acquired on 2025-05-05."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.28709465380393,
+              -6.7494967172144245
+            ],
+            [
+              107.28718507170993,
+              -6.749496292926894
+            ],
+            [
+              107.28718549614887,
+              -6.749586680976645
+            ],
+            [
+              107.28709507822613,
+              -6.74958710526991
+            ],
+            [
+              107.28709465380393,
+              -6.7494967172144245
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "case_id": "K05_r2c2",
+        "kind": "index_FP_cage",
+        "plot_id": "K05",
+        "sample_index": 353,
+        "spatial_group": 29,
+        "outer_fold": 0,
+        "source_date": "2025-05-05",
+        "source_product_id": "S2A_48MYT_20250505_1_L2A",
+        "row_0based": 779,
+        "col_0based": 537,
+        "row_in_plot_1based": 2,
+        "col_in_plot_1based": 2,
+        "x_utm": 752815.0,
+        "y_utm": 9253345.0,
+        "utm_crs": "EPSG:32748",
+        "longitude": 107.28714007497221,
+        "latitude": -6.7495416990991055,
+        "proposed_label": 3,
+        "proposed_label_status": "not_independent_final_ground_truth",
+        "B_oof_predicted": 3,
+        "C_oof_predicted": 3,
+        "B_oof_review_output": 3,
+        "C_oof_review_output": 3,
+        "B_review_bits": 0,
+        "C_review_bits": 0,
+        "B_uncalibrated_scores": [
+          0.04541821421455977,
+          0.001711445913754193,
+          0.07038116815522635,
+          0.8824891717164598
+        ],
+        "C_uncalibrated_scores": [
+          0.016702091036042876,
+          0.0006958678780637871,
+          0.007234104885143719,
+          0.9753679362007496
+        ],
+        "NDVI": 0.4608695663441332,
+        "FAI": 0.02538465565592839,
+        "MNDWI": 0.14566929638385773,
+        "NDVI_threshold_oof": 0.4,
+        "FAI_threshold_oof": 0.003,
+        "NDVI_margin_oof": 0.06086956634413315,
+        "FAI_margin_oof": 0.02238465565592839,
+        "failed_index_tests": [],
+        "old_rule_positive": true,
+        "learned_oof_rule_positive": true,
+        "full_development_rule_positive": true,
+        "strict_quality_pass": true,
+        "SCL": 6,
+        "inside_OSM_candidate": true,
+        "in_20m_OSM_edge_zone": false,
+        "optical_bands_sr": {
+          "B2": 0.02019999921321869,
+          "B3": 0.029100000858306885,
+          "B4": 0.01549999974668026,
+          "B8": 0.041999999433755875,
+          "B11": 0.021700000390410423,
+          "B12": 0.013500000350177288
+        },
+        "fact": "NDVI dan FAI melampaui threshold fold 0; label petak sementara keramba.",
+        "assumptions": [
+          "vegetation adjacent to/mixed with cages",
+          "structure response to indices",
+          "provisional label may need revision"
+        ],
+        "requires_verification": "Independent finer-resolution reference, acquisition date, pixel alignment and mixed-cover decision.",
+        "reference_source": null,
+        "reference_acquisition_date": null,
+        "review_label": null,
+        "review_status": "needs_independent_reference",
+        "permitted_use": "development diagnosis, not a random independent evaluation sample",
+        "location_link": "https://www.google.com/maps/search/?api=1&query=-6.7495417,107.2871401",
+        "location_link_caution": "Position only; imagery shown by the map is not guaranteed to be acquired on 2025-05-05."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.28700466029758,
+              -6.749587529546435
+            ],
+            [
+              107.28709507822613,
+              -6.74958710526991
+            ],
+            [
+              107.28709550265414,
+              -6.749677493325035
+            ],
+            [
+              107.28700508470885,
+              -6.749677917607293
+            ],
+            [
+              107.28700466029758,
+              -6.749587529546435
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "case_id": "K05_r3c1",
+        "kind": "index_FP_cage",
+        "plot_id": "K05",
+        "sample_index": 357,
+        "spatial_group": 29,
+        "outer_fold": 0,
+        "source_date": "2025-05-05",
+        "source_product_id": "S2A_48MYT_20250505_1_L2A",
+        "row_0based": 780,
+        "col_0based": 536,
+        "row_in_plot_1based": 3,
+        "col_in_plot_1based": 1,
+        "x_utm": 752805.0,
+        "y_utm": 9253335.0,
+        "utm_crs": "EPSG:32748",
+        "longitude": 107.28705008147168,
+        "latitude": -6.749632511439307,
+        "proposed_label": 3,
+        "proposed_label_status": "not_independent_final_ground_truth",
+        "B_oof_predicted": 3,
+        "C_oof_predicted": 3,
+        "B_oof_review_output": 3,
+        "C_oof_review_output": 3,
+        "B_review_bits": 0,
+        "C_review_bits": 0,
+        "B_uncalibrated_scores": [
+          0.06414947475072492,
+          0.001824762300582366,
+          0.07325776016935183,
+          0.8607680027793408
+        ],
+        "C_uncalibrated_scores": [
+          0.025039238059360435,
+          0.0007670738808569763,
+          0.006365066946822956,
+          0.9678286211129596
+        ],
+        "NDVI": 0.45454545454545453,
+        "FAI": 0.02375872953050824,
+        "MNDWI": 0.11871226131916046,
+        "NDVI_threshold_oof": 0.4,
+        "FAI_threshold_oof": 0.003,
+        "NDVI_margin_oof": 0.05454545454545451,
+        "FAI_margin_oof": 0.02075872953050824,
+        "failed_index_tests": [],
+        "old_rule_positive": true,
+        "learned_oof_rule_positive": true,
+        "full_development_rule_positive": true,
+        "strict_quality_pass": true,
+        "SCL": 6,
+        "inside_OSM_candidate": true,
+        "in_20m_OSM_edge_zone": false,
+        "optical_bands_sr": {
+          "B2": 0.019899999722838402,
+          "B3": 0.027799999341368675,
+          "B4": 0.014999999664723873,
+          "B8": 0.03999999910593033,
+          "B11": 0.021900000050663948,
+          "B12": 0.012500000186264515
+        },
+        "fact": "NDVI dan FAI melampaui threshold fold 0; label petak sementara keramba.",
+        "assumptions": [
+          "vegetation adjacent to/mixed with cages",
+          "structure response to indices",
+          "provisional label may need revision"
+        ],
+        "requires_verification": "Independent finer-resolution reference, acquisition date, pixel alignment and mixed-cover decision.",
+        "reference_source": null,
+        "reference_acquisition_date": null,
+        "review_label": null,
+        "review_status": "needs_independent_reference",
+        "permitted_use": "development diagnosis, not a random independent evaluation sample",
+        "location_link": "https://www.google.com/maps/search/?api=1&query=-6.7496325,107.2870501",
+        "location_link_caution": "Position only; imagery shown by the map is not guaranteed to be acquired on 2025-05-05."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.28709550265414,
+              -6.749677493325035
+            ],
+            [
+              107.28718592059361,
+              -6.7496770690260375
+            ],
+            [
+              107.2871863450442,
+              -6.7497674570750705
+            ],
+            [
+              107.28709592708798,
+              -6.7497678813798
+            ],
+            [
+              107.28709550265414,
+              -6.749677493325035
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "case_id": "K05_r4c2",
+        "kind": "index_FP_cage",
+        "plot_id": "K05",
+        "sample_index": 363,
+        "spatial_group": 29,
+        "outer_fold": 0,
+        "source_date": "2025-05-05",
+        "source_product_id": "S2A_48MYT_20250505_1_L2A",
+        "row_0based": 781,
+        "col_0based": 537,
+        "row_in_plot_1based": 4,
+        "col_in_plot_1based": 2,
+        "x_utm": 752815.0,
+        "y_utm": 9253325.0,
+        "utm_crs": "EPSG:32748",
+        "longitude": 107.28714092384499,
+        "latitude": -6.7497224752036225,
+        "proposed_label": 3,
+        "proposed_label_status": "not_independent_final_ground_truth",
+        "B_oof_predicted": 3,
+        "C_oof_predicted": 3,
+        "B_oof_review_output": 3,
+        "C_oof_review_output": 3,
+        "B_review_bits": 0,
+        "C_review_bits": 0,
+        "B_uncalibrated_scores": [
+          0.025893898062829004,
+          0.0022579662673797895,
+          0.06338839927318389,
+          0.9084597363966074
+        ],
+        "C_uncalibrated_scores": [
+          0.012969891420609779,
+          0.00112925755445244,
+          0.005339769776976444,
+          0.9805610812479615
+        ],
+        "NDVI": 0.4035714226318711,
+        "FAI": 0.021574602102634136,
+        "MNDWI": 0.14990516006946564,
+        "NDVI_threshold_oof": 0.4,
+        "FAI_threshold_oof": 0.003,
+        "NDVI_margin_oof": 0.0035714226318711018,
+        "FAI_margin_oof": 0.018574602102634136,
+        "failed_index_tests": [],
+        "old_rule_positive": true,
+        "learned_oof_rule_positive": true,
+        "full_development_rule_positive": true,
+        "strict_quality_pass": true,
+        "SCL": 6,
+        "inside_OSM_candidate": true,
+        "in_20m_OSM_edge_zone": false,
+        "optical_bands_sr": {
+          "B2": 0.02280000038444996,
+          "B3": 0.030300000682473183,
+          "B4": 0.016699999570846558,
+          "B8": 0.03929999843239784,
+          "B11": 0.02239999920129776,
+          "B12": 0.015799999237060547
+        },
+        "fact": "NDVI dan FAI melampaui threshold fold 0; label petak sementara keramba.",
+        "assumptions": [
+          "vegetation adjacent to/mixed with cages",
+          "structure response to indices",
+          "provisional label may need revision"
+        ],
+        "requires_verification": "Independent finer-resolution reference, acquisition date, pixel alignment and mixed-cover decision.",
+        "reference_source": null,
+        "reference_acquisition_date": null,
+        "review_label": null,
+        "review_status": "needs_independent_reference",
+        "permitted_use": "development diagnosis, not a random independent evaluation sample",
+        "location_link": "https://www.google.com/maps/search/?api=1&query=-6.7497225,107.2871409",
+        "location_link_caution": "Position only; imagery shown by the map is not guaranteed to be acquired on 2025-05-05."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.27530806271125,
+              -6.723248155856626
+            ],
+            [
+              107.27539847650266,
+              -6.723247735388032
+            ],
+            [
+              107.2753988970983,
+              -6.723338124280174
+            ],
+            [
+              107.2753084832902,
+              -6.723338544754473
+            ],
+            [
+              107.27530806271125,
+              -6.723248155856626
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "case_id": "K06_r3c5",
+        "kind": "index_FP_cage",
+        "plot_id": "K06",
+        "sample_index": 186,
+        "spatial_group": 30,
+        "outer_fold": 1,
+        "source_date": "2025-05-05",
+        "source_product_id": "S2A_48MYT_20250505_1_L2A",
+        "row_0based": 488,
+        "col_0based": 408,
+        "row_in_plot_1based": 3,
+        "col_in_plot_1based": 5,
+        "x_utm": 751525.0,
+        "y_utm": 9256255.0,
+        "utm_crs": "EPSG:32748",
+        "longitude": 107.2753534799006,
+        "latitude": -6.723293140071956,
+        "proposed_label": 3,
+        "proposed_label_status": "not_independent_final_ground_truth",
+        "B_oof_predicted": 2,
+        "C_oof_predicted": 3,
+        "B_oof_review_output": 99,
+        "C_oof_review_output": 99,
+        "B_review_bits": 13,
+        "C_review_bits": 13,
+        "B_uncalibrated_scores": [
+          1.1187420613789043e-06,
+          0.0222674910275525,
+          0.6781133997184141,
+          0.299617990511972
+        ],
+        "C_uncalibrated_scores": [
+          1.6495229672420043e-06,
+          0.06378958623730456,
+          0.29256928119695497,
+          0.6436394830427733
+        ],
+        "NDVI": 0.4034637362578543,
+        "FAI": 0.06504073638528113,
+        "MNDWI": 0.3134920597076416,
+        "NDVI_threshold_oof": 0.4,
+        "FAI_threshold_oof": 0.02,
+        "NDVI_margin_oof": 0.0034637362578542885,
+        "FAI_margin_oof": 0.045040736385281124,
+        "failed_index_tests": [],
+        "old_rule_positive": true,
+        "learned_oof_rule_positive": true,
+        "full_development_rule_positive": true,
+        "strict_quality_pass": true,
+        "SCL": 6,
+        "inside_OSM_candidate": true,
+        "in_20m_OSM_edge_zone": false,
+        "optical_bands_sr": {
+          "B2": 0.047200001776218414,
+          "B3": 0.06620000302791595,
+          "B4": 0.04650000110268593,
+          "B8": 0.10939999669790268,
+          "B11": 0.03460000082850456,
+          "B12": 0.028699999675154686
+        },
+        "fact": "NDVI dan FAI melampaui threshold fold 1; label petak sementara keramba.",
+        "assumptions": [
+          "vegetation adjacent to/mixed with cages",
+          "structure response to indices",
+          "provisional label may need revision"
+        ],
+        "requires_verification": "Independent finer-resolution reference, acquisition date, pixel alignment and mixed-cover decision.",
+        "reference_source": null,
+        "reference_acquisition_date": null,
+        "review_label": null,
+        "review_status": "needs_independent_reference",
+        "permitted_use": "development diagnosis, not a random independent evaluation sample",
+        "location_link": "https://www.google.com/maps/search/?api=1&query=-6.7232931,107.2753535",
+        "location_link_caution": "Position only; imagery shown by the map is not guaranteed to be acquired on 2025-05-05."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.27494724851799,
+              -6.723430615405231
+            ],
+            [
+              107.27503766236589,
+              -6.723430194991923
+            ],
+            [
+              107.27503808290639,
+              -6.723520583906158
+            ],
+            [
+              107.27494766904181,
+              -6.7235210043251685
+            ],
+            [
+              107.27494724851799,
+              -6.723430615405231
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "case_id": "K06_r5c1",
+        "kind": "index_FP_cage",
+        "plot_id": "K06",
+        "sample_index": 192,
+        "spatial_group": 30,
+        "outer_fold": 1,
+        "source_date": "2025-05-05",
+        "source_product_id": "S2A_48MYT_20250505_1_L2A",
+        "row_0based": 490,
+        "col_0based": 404,
+        "row_in_plot_1based": 5,
+        "col_in_plot_1based": 1,
+        "x_utm": 751485.0,
+        "y_utm": 9256235.0,
+        "utm_crs": "EPSG:32748",
+        "longitude": 107.27499266570803,
+        "latitude": -6.723475599659248,
+        "proposed_label": 3,
+        "proposed_label_status": "not_independent_final_ground_truth",
+        "B_oof_predicted": 3,
+        "C_oof_predicted": 3,
+        "B_oof_review_output": 3,
+        "C_oof_review_output": 3,
+        "B_review_bits": 0,
+        "C_review_bits": 0,
+        "B_uncalibrated_scores": [
+          0.00024377261023066261,
+          0.0034999052520412943,
+          0.29586438445238544,
+          0.7003919376853426
+        ],
+        "C_uncalibrated_scores": [
+          0.00014344871421516326,
+          0.0027101723467316033,
+          0.013456108538359737,
+          0.9836902704006935
+        ],
+        "NDVI": 0.4846235482552595,
+        "FAI": 0.04440476235849832,
+        "MNDWI": 0.10891088098287582,
+        "NDVI_threshold_oof": 0.4,
+        "FAI_threshold_oof": 0.02,
+        "NDVI_margin_oof": 0.08462354825525947,
+        "FAI_margin_oof": 0.02440476235849832,
+        "failed_index_tests": [],
+        "old_rule_positive": true,
+        "learned_oof_rule_positive": true,
+        "full_development_rule_positive": true,
+        "strict_quality_pass": true,
+        "SCL": 6,
+        "inside_OSM_candidate": true,
+        "in_20m_OSM_edge_zone": false,
+        "optical_bands_sr": {
+          "B2": 0.031199999153614044,
+          "B3": 0.03920000046491623,
+          "B4": 0.024299999698996544,
+          "B8": 0.07000000029802322,
+          "B11": 0.03150000050663948,
+          "B12": 0.020999999716877937
+        },
+        "fact": "NDVI dan FAI melampaui threshold fold 1; label petak sementara keramba.",
+        "assumptions": [
+          "vegetation adjacent to/mixed with cages",
+          "structure response to indices",
+          "provisional label may need revision"
+        ],
+        "requires_verification": "Independent finer-resolution reference, acquisition date, pixel alignment and mixed-cover decision.",
+        "reference_source": null,
+        "reference_acquisition_date": null,
+        "review_label": null,
+        "review_status": "needs_independent_reference",
+        "permitted_use": "development diagnosis, not a random independent evaluation sample",
+        "location_link": "https://www.google.com/maps/search/?api=1&query=-6.7234756,107.2749927",
+        "location_link_caution": "Position only; imagery shown by the map is not guaranteed to be acquired on 2025-05-05."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.2893470288397,
+              -6.74776873460628
+            ],
+            [
+              107.28943744628216,
+              -6.747768310009328
+            ],
+            [
+              107.28943787102911,
+              -6.747858697922543
+            ],
+            [
+              107.2893474535699,
+              -6.7478591225252345
+            ],
+            [
+              107.2893470288397,
+              -6.74776873460628
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "case_id": "K07_r1c3",
+        "kind": "index_FP_cage",
+        "plot_id": "K07",
+        "sample_index": 324,
+        "spatial_group": 31,
+        "outer_fold": 2,
+        "source_date": "2025-05-05",
+        "source_product_id": "S2A_48MYT_20250505_1_L2A",
+        "row_0based": 760,
+        "col_0based": 562,
+        "row_in_plot_1based": 1,
+        "col_in_plot_1based": 3,
+        "x_utm": 753065.0,
+        "y_utm": 9253535.0,
+        "utm_crs": "EPSG:32748",
+        "longitude": 107.28939244993022,
+        "latitude": -6.747813716267983,
+        "proposed_label": 3,
+        "proposed_label_status": "not_independent_final_ground_truth",
+        "B_oof_predicted": 3,
+        "C_oof_predicted": 3,
+        "B_oof_review_output": 3,
+        "C_oof_review_output": 3,
+        "B_review_bits": 0,
+        "C_review_bits": 0,
+        "B_uncalibrated_scores": [
+          0.00019174915152764697,
+          0.00013569045654531576,
+          0.12154560306931687,
+          0.87812695732261
+        ],
+        "C_uncalibrated_scores": [
+          9.561762886587293e-05,
+          6.413374899766584e-05,
+          0.0016065184789343734,
+          0.998233730143202
+        ],
+        "NDVI": 0.4713804719083782,
+        "FAI": 0.024689946018119968,
+        "MNDWI": -0.14429530501365662,
+        "NDVI_threshold_oof": 0.4,
+        "FAI_threshold_oof": 0.003,
+        "NDVI_margin_oof": 0.07138047190837815,
+        "FAI_margin_oof": 0.02168994601811997,
+        "failed_index_tests": [],
+        "old_rule_positive": true,
+        "learned_oof_rule_positive": true,
+        "full_development_rule_positive": true,
+        "strict_quality_pass": true,
+        "SCL": 6,
+        "inside_OSM_candidate": true,
+        "in_20m_OSM_edge_zone": false,
+        "optical_bands_sr": {
+          "B2": 0.017999999225139618,
+          "B3": 0.025499999523162842,
+          "B4": 0.015699999406933784,
+          "B8": 0.043699998408555984,
+          "B11": 0.0340999998152256,
+          "B12": 0.023900000378489494
+        },
+        "fact": "NDVI dan FAI melampaui threshold fold 2; label petak sementara keramba.",
+        "assumptions": [
+          "vegetation adjacent to/mixed with cages",
+          "structure response to indices",
+          "provisional label may need revision"
+        ],
+        "requires_verification": "Independent finer-resolution reference, acquisition date, pixel alignment and mixed-cover decision.",
+        "reference_source": null,
+        "reference_acquisition_date": null,
+        "review_label": null,
+        "review_status": "needs_independent_reference",
+        "permitted_use": "development diagnosis, not a random independent evaluation sample",
+        "location_link": "https://www.google.com/maps/search/?api=1&query=-6.7478137,107.2893924",
+        "location_link_caution": "Position only; imagery shown by the map is not guaranteed to be acquired on 2025-05-05."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.2893474535699,
+              -6.7478591225252345
+            ],
+            [
+              107.28943787102911,
+              -6.747858697922543
+            ],
+            [
+              107.28943829578185,
+              -6.7479490858354
+            ],
+            [
+              107.2893478783059,
+              -6.747949510443829
+            ],
+            [
+              107.2893474535699,
+              -6.7478591225252345
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "case_id": "K07_r2c3",
+        "kind": "index_FP_cage",
+        "plot_id": "K07",
+        "sample_index": 329,
+        "spatial_group": 31,
+        "outer_fold": 2,
+        "source_date": "2025-05-05",
+        "source_product_id": "S2A_48MYT_20250505_1_L2A",
+        "row_0based": 761,
+        "col_0based": 562,
+        "row_in_plot_1based": 2,
+        "col_in_plot_1based": 3,
+        "x_utm": 753065.0,
+        "y_utm": 9253525.0,
+        "utm_crs": "EPSG:32748",
+        "longitude": 107.28939287467169,
+        "latitude": -6.747904104183889,
+        "proposed_label": 3,
+        "proposed_label_status": "not_independent_final_ground_truth",
+        "B_oof_predicted": 3,
+        "C_oof_predicted": 3,
+        "B_oof_review_output": 3,
+        "C_oof_review_output": 3,
+        "B_review_bits": 0,
+        "C_review_bits": 0,
+        "B_uncalibrated_scores": [
+          5.081140832260099e-05,
+          0.00010207762034998935,
+          0.22215078266911764,
+          0.7776963283022099
+        ],
+        "C_uncalibrated_scores": [
+          3.7579494785783594e-05,
+          5.608750253748623e-05,
+          0.0027580044729347748,
+          0.997148328529742
+        ],
+        "NDVI": 0.5223529248831595,
+        "FAI": 0.0414137560775671,
+        "MNDWI": -0.142414852976799,
+        "NDVI_threshold_oof": 0.4,
+        "FAI_threshold_oof": 0.003,
+        "NDVI_margin_oof": 0.12235292488315952,
+        "FAI_margin_oof": 0.0384137560775671,
+        "failed_index_tests": [],
+        "old_rule_positive": true,
+        "learned_oof_rule_positive": true,
+        "full_development_rule_positive": true,
+        "strict_quality_pass": true,
+        "SCL": 6,
+        "inside_OSM_candidate": true,
+        "in_20m_OSM_edge_zone": false,
+        "optical_bands_sr": {
+          "B2": 0.01979999989271164,
+          "B3": 0.027699999511241913,
+          "B4": 0.0203000009059906,
+          "B8": 0.06469999998807907,
+          "B11": 0.03689999878406525,
+          "B12": 0.02539999969303608
+        },
+        "fact": "NDVI dan FAI melampaui threshold fold 2; label petak sementara keramba.",
+        "assumptions": [
+          "vegetation adjacent to/mixed with cages",
+          "structure response to indices",
+          "provisional label may need revision"
+        ],
+        "requires_verification": "Independent finer-resolution reference, acquisition date, pixel alignment and mixed-cover decision.",
+        "reference_source": null,
+        "reference_acquisition_date": null,
+        "review_label": null,
+        "review_status": "needs_independent_reference",
+        "permitted_use": "development diagnosis, not a random independent evaluation sample",
+        "location_link": "https://www.google.com/maps/search/?api=1&query=-6.7479041,107.2893929",
+        "location_link_caution": "Position only; imagery shown by the map is not guaranteed to be acquired on 2025-05-05."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.28925746082415,
+              -6.747949935035524
+            ],
+            [
+              107.2893478783059,
+              -6.747949510443829
+            ],
+            [
+              107.28934830304775,
+              -6.748039898362062
+            ],
+            [
+              107.28925788554923,
+              -6.748040322959494
+            ],
+            [
+              107.28925746082415,
+              -6.747949935035524
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "case_id": "K07_r3c2",
+        "kind": "index_FP_cage",
+        "plot_id": "K07",
+        "sample_index": 333,
+        "spatial_group": 31,
+        "outer_fold": 2,
+        "source_date": "2025-05-05",
+        "source_product_id": "S2A_48MYT_20250505_1_L2A",
+        "row_0based": 762,
+        "col_0based": 561,
+        "row_in_plot_1based": 3,
+        "col_in_plot_1based": 2,
+        "x_utm": 753055.0,
+        "y_utm": 9253515.0,
+        "utm_crs": "EPSG:32748",
+        "longitude": 107.28930288193176,
+        "latitude": -6.747994916702363,
+        "proposed_label": 3,
+        "proposed_label_status": "not_independent_final_ground_truth",
+        "B_oof_predicted": 3,
+        "C_oof_predicted": 3,
+        "B_oof_review_output": 3,
+        "C_oof_review_output": 3,
+        "B_review_bits": 0,
+        "C_review_bits": 0,
+        "B_uncalibrated_scores": [
+          9.646773211636627e-05,
+          0.00015437497428142627,
+          0.10428481629309247,
+          0.8954643410005098
+        ],
+        "C_uncalibrated_scores": [
+          8.457503756521222e-05,
+          8.39088552565981e-05,
+          0.001120253087535829,
+          0.9987112630196424
+        ],
+        "NDVI": 0.4525661050728836,
+        "FAI": 0.026041799633906633,
+        "MNDWI": -0.11075443774461746,
+        "NDVI_threshold_oof": 0.4,
+        "FAI_threshold_oof": 0.003,
+        "NDVI_margin_oof": 0.05256610507288356,
+        "FAI_margin_oof": 0.023041799633906634,
+        "failed_index_tests": [],
+        "old_rule_positive": true,
+        "learned_oof_rule_positive": true,
+        "full_development_rule_positive": true,
+        "strict_quality_pass": true,
+        "SCL": 6,
+        "inside_OSM_candidate": true,
+        "in_20m_OSM_edge_zone": false,
+        "optical_bands_sr": {
+          "B2": 0.020600000396370888,
+          "B3": 0.027699999511241913,
+          "B4": 0.01759999990463257,
+          "B8": 0.04670000076293945,
+          "B11": 0.03460000082850456,
+          "B12": 0.025200000032782555
+        },
+        "fact": "NDVI dan FAI melampaui threshold fold 2; label petak sementara keramba.",
+        "assumptions": [
+          "vegetation adjacent to/mixed with cages",
+          "structure response to indices",
+          "provisional label may need revision"
+        ],
+        "requires_verification": "Independent finer-resolution reference, acquisition date, pixel alignment and mixed-cover decision.",
+        "reference_source": null,
+        "reference_acquisition_date": null,
+        "review_label": null,
+        "review_status": "needs_independent_reference",
+        "permitted_use": "development diagnosis, not a random independent evaluation sample",
+        "location_link": "https://www.google.com/maps/search/?api=1&query=-6.7479949,107.2893029",
+        "location_link_caution": "Position only; imagery shown by the map is not guaranteed to be acquired on 2025-05-05."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.2893478783059,
+              -6.747949510443829
+            ],
+            [
+              107.28943829578185,
+              -6.7479490858354
+            ],
+            [
+              107.28943872054042,
+              -6.748039473747893
+            ],
+            [
+              107.28934830304775,
+              -6.748039898362062
+            ],
+            [
+              107.2893478783059,
+              -6.747949510443829
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "case_id": "K07_r3c3",
+        "kind": "index_FP_cage",
+        "plot_id": "K07",
+        "sample_index": 334,
+        "spatial_group": 31,
+        "outer_fold": 2,
+        "source_date": "2025-05-05",
+        "source_product_id": "S2A_48MYT_20250505_1_L2A",
+        "row_0based": 762,
+        "col_0based": 562,
+        "row_in_plot_1based": 3,
+        "col_in_plot_1based": 3,
+        "x_utm": 753065.0,
+        "y_utm": 9253515.0,
+        "utm_crs": "EPSG:32748",
+        "longitude": 107.28939329941898,
+        "latitude": -6.747994492099432,
+        "proposed_label": 3,
+        "proposed_label_status": "not_independent_final_ground_truth",
+        "B_oof_predicted": 3,
+        "C_oof_predicted": 3,
+        "B_oof_review_output": 99,
+        "C_oof_review_output": 3,
+        "B_review_bits": 3,
+        "C_review_bits": 0,
+        "B_uncalibrated_scores": [
+          1.688824521996288e-05,
+          7.830215933799973e-05,
+          0.44626880622043613,
+          0.553636003375006
+        ],
+        "C_uncalibrated_scores": [
+          1.9061250998529923e-05,
+          5.678067844994996e-05,
+          0.005862690301605842,
+          0.9940614677689458
+        ],
+        "NDVI": 0.5980861204788499,
+        "FAI": 0.05924391365122227,
+        "MNDWI": -0.11237552762031555,
+        "NDVI_threshold_oof": 0.4,
+        "FAI_threshold_oof": 0.003,
+        "NDVI_margin_oof": 0.19808612047884988,
+        "FAI_margin_oof": 0.05624391365122227,
+        "failed_index_tests": [],
+        "old_rule_positive": true,
+        "learned_oof_rule_positive": true,
+        "full_development_rule_positive": true,
+        "strict_quality_pass": true,
+        "SCL": 6,
+        "inside_OSM_candidate": true,
+        "in_20m_OSM_edge_zone": false,
+        "optical_bands_sr": {
+          "B2": 0.02239999920129776,
+          "B3": 0.031199999153614044,
+          "B4": 0.020999999716877937,
+          "B8": 0.08349999785423279,
+          "B11": 0.03909999877214432,
+          "B12": 0.02630000002682209
+        },
+        "fact": "NDVI dan FAI melampaui threshold fold 2; label petak sementara keramba.",
+        "assumptions": [
+          "vegetation adjacent to/mixed with cages",
+          "structure response to indices",
+          "provisional label may need revision"
+        ],
+        "requires_verification": "Independent finer-resolution reference, acquisition date, pixel alignment and mixed-cover decision.",
+        "reference_source": null,
+        "reference_acquisition_date": null,
+        "review_label": null,
+        "review_status": "needs_independent_reference",
+        "permitted_use": "development diagnosis, not a random independent evaluation sample",
+        "location_link": "https://www.google.com/maps/search/?api=1&query=-6.7479945,107.2893933",
+        "location_link_caution": "Position only; imagery shown by the map is not guaranteed to be acquired on 2025-05-05."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.28925788554923,
+              -6.748040322959494
+            ],
+            [
+              107.28934830304775,
+              -6.748039898362062
+            ],
+            [
+              107.2893487277954,
+              -6.748130286279933
+            ],
+            [
+              107.28925831028016,
+              -6.748130710883105
+            ],
+            [
+              107.28925788554923,
+              -6.748040322959494
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "case_id": "K07_r4c2",
+        "kind": "index_FP_cage",
+        "plot_id": "K07",
+        "sample_index": 338,
+        "spatial_group": 31,
+        "outer_fold": 2,
+        "source_date": "2025-05-05",
+        "source_product_id": "S2A_48MYT_20250505_1_L2A",
+        "row_0based": 763,
+        "col_0based": 561,
+        "row_in_plot_1based": 4,
+        "col_in_plot_1based": 2,
+        "x_utm": 753055.0,
+        "y_utm": 9253505.0,
+        "utm_crs": "EPSG:32748",
+        "longitude": 107.28930330666815,
+        "latitude": -6.748085304623287,
+        "proposed_label": 3,
+        "proposed_label_status": "not_independent_final_ground_truth",
+        "B_oof_predicted": 3,
+        "C_oof_predicted": 3,
+        "B_oof_review_output": 3,
+        "C_oof_review_output": 3,
+        "B_review_bits": 0,
+        "C_review_bits": 0,
+        "B_uncalibrated_scores": [
+          0.00012128835435919373,
+          0.00012651300886264234,
+          0.10878722008255734,
+          0.8909649785542209
+        ],
+        "C_uncalibrated_scores": [
+          0.00010929615408257745,
+          7.281392975178035e-05,
+          0.0012309340102599855,
+          0.9985869559059055
+        ],
+        "NDVI": 0.471025267432117,
+        "FAI": 0.028803703764443675,
+        "MNDWI": -0.13188646733760834,
+        "NDVI_threshold_oof": 0.4,
+        "FAI_threshold_oof": 0.003,
+        "NDVI_margin_oof": 0.07102526743211696,
+        "FAI_margin_oof": 0.025803703764443676,
+        "failed_index_tests": [],
+        "old_rule_positive": true,
+        "learned_oof_rule_positive": true,
+        "full_development_rule_positive": true,
+        "strict_quality_pass": true,
+        "SCL": 6,
+        "inside_OSM_candidate": true,
+        "in_20m_OSM_edge_zone": false,
+        "optical_bands_sr": {
+          "B2": 0.01889999955892563,
+          "B3": 0.026000000536441803,
+          "B4": 0.017799999564886093,
+          "B8": 0.0494999997317791,
+          "B11": 0.033900000154972076,
+          "B12": 0.02459999918937683
+        },
+        "fact": "NDVI dan FAI melampaui threshold fold 2; label petak sementara keramba.",
+        "assumptions": [
+          "vegetation adjacent to/mixed with cages",
+          "structure response to indices",
+          "provisional label may need revision"
+        ],
+        "requires_verification": "Independent finer-resolution reference, acquisition date, pixel alignment and mixed-cover decision.",
+        "reference_source": null,
+        "reference_acquisition_date": null,
+        "review_label": null,
+        "review_status": "needs_independent_reference",
+        "permitted_use": "development diagnosis, not a random independent evaluation sample",
+        "location_link": "https://www.google.com/maps/search/?api=1&query=-6.7480853,107.2893033",
+        "location_link_caution": "Position only; imagery shown by the map is not guaranteed to be acquired on 2025-05-05."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.28934830304775,
+              -6.748039898362062
+            ],
+            [
+              107.28943872054042,
+              -6.748039473747893
+            ],
+            [
+              107.28943914530483,
+              -6.7481298616600265
+            ],
+            [
+              107.2893487277954,
+              -6.748130286279933
+            ],
+            [
+              107.28934830304775,
+              -6.748039898362062
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "case_id": "K07_r4c3",
+        "kind": "index_FP_cage",
+        "plot_id": "K07",
+        "sample_index": 339,
+        "spatial_group": 31,
+        "outer_fold": 2,
+        "source_date": "2025-05-05",
+        "source_product_id": "S2A_48MYT_20250505_1_L2A",
+        "row_0based": 763,
+        "col_0based": 562,
+        "row_in_plot_1based": 4,
+        "col_in_plot_1based": 3,
+        "x_utm": 753065.0,
+        "y_utm": 9253505.0,
+        "utm_crs": "EPSG:32748",
+        "longitude": 107.2893937241721,
+        "latitude": -6.7480848800146145,
+        "proposed_label": 3,
+        "proposed_label_status": "not_independent_final_ground_truth",
+        "B_oof_predicted": 3,
+        "C_oof_predicted": 3,
+        "B_oof_review_output": 3,
+        "C_oof_review_output": 3,
+        "B_review_bits": 0,
+        "C_review_bits": 0,
+        "B_uncalibrated_scores": [
+          3.660885290757541e-05,
+          0.00022140441083013407,
+          0.201226866789071,
+          0.7985151199471914
+        ],
+        "C_uncalibrated_scores": [
+          2.556232945878536e-05,
+          0.00011289448223370156,
+          0.0030154627014546344,
+          0.996846080486853
+        ],
+        "NDVI": 0.4527472521174488,
+        "FAI": 0.03871746130642437,
+        "MNDWI": -0.09631726890802383,
+        "NDVI_threshold_oof": 0.4,
+        "FAI_threshold_oof": 0.003,
+        "NDVI_margin_oof": 0.052747252117448795,
+        "FAI_margin_oof": 0.035717461306424364,
+        "failed_index_tests": [],
+        "old_rule_positive": true,
+        "learned_oof_rule_positive": true,
+        "full_development_rule_positive": true,
+        "strict_quality_pass": true,
+        "SCL": 6,
+        "inside_OSM_candidate": true,
+        "in_20m_OSM_edge_zone": false,
+        "optical_bands_sr": {
+          "B2": 0.02199999988079071,
+          "B3": 0.03189999982714653,
+          "B4": 0.024900000542402267,
+          "B8": 0.06610000133514404,
+          "B11": 0.03869999945163727,
+          "B12": 0.025699999183416367
+        },
+        "fact": "NDVI dan FAI melampaui threshold fold 2; label petak sementara keramba.",
+        "assumptions": [
+          "vegetation adjacent to/mixed with cages",
+          "structure response to indices",
+          "provisional label may need revision"
+        ],
+        "requires_verification": "Independent finer-resolution reference, acquisition date, pixel alignment and mixed-cover decision.",
+        "reference_source": null,
+        "reference_acquisition_date": null,
+        "review_label": null,
+        "review_status": "needs_independent_reference",
+        "permitted_use": "development diagnosis, not a random independent evaluation sample",
+        "location_link": "https://www.google.com/maps/search/?api=1&query=-6.7480849,107.2893937",
+        "location_link_caution": "Position only; imagery shown by the map is not guaranteed to be acquired on 2025-05-05."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.28952913802729,
+              -6.748039049116989
+            ],
+            [
+              107.28961955550834,
+              -6.748038624469352
+            ],
+            [
+              107.28961998030621,
+              -6.748129012370008
+            ],
+            [
+              107.28952956280843,
+              -6.748129437023384
+            ],
+            [
+              107.28952913802729,
+              -6.748039049116989
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "case_id": "K07_r4c5",
+        "kind": "index_FP_cage",
+        "plot_id": "K07",
+        "sample_index": 341,
+        "spatial_group": 31,
+        "outer_fold": 2,
+        "source_date": "2025-05-05",
+        "source_product_id": "S2A_48MYT_20250505_1_L2A",
+        "row_0based": 763,
+        "col_0based": 564,
+        "row_in_plot_1based": 4,
+        "col_in_plot_1based": 5,
+        "x_utm": 753085.0,
+        "y_utm": 9253505.0,
+        "utm_crs": "EPSG:32748",
+        "longitude": 107.28957455916257,
+        "latitude": -6.74808403074707,
+        "proposed_label": 3,
+        "proposed_label_status": "not_independent_final_ground_truth",
+        "B_oof_predicted": 3,
+        "C_oof_predicted": 3,
+        "B_oof_review_output": 3,
+        "C_oof_review_output": 3,
+        "B_review_bits": 0,
+        "C_review_bits": 0,
+        "B_uncalibrated_scores": [
+          6.8945101152104e-05,
+          0.0002668297816396795,
+          0.23550957179886495,
+          0.7641546533183433
+        ],
+        "C_uncalibrated_scores": [
+          2.1837362236023154e-05,
+          0.00024769045128971345,
+          0.049959011293361166,
+          0.9497714608931132
+        ],
+        "NDVI": 0.4694348195243973,
+        "FAI": 0.03798359572374947,
+        "MNDWI": -0.11078717559576035,
+        "NDVI_threshold_oof": 0.4,
+        "FAI_threshold_oof": 0.003,
+        "NDVI_margin_oof": 0.06943481952439728,
+        "FAI_margin_oof": 0.03498359572374947,
+        "failed_index_tests": [],
+        "old_rule_positive": true,
+        "learned_oof_rule_positive": true,
+        "full_development_rule_positive": true,
+        "strict_quality_pass": true,
+        "SCL": 6,
+        "inside_OSM_candidate": true,
+        "in_20m_OSM_edge_zone": false,
+        "optical_bands_sr": {
+          "B2": 0.02199999988079071,
+          "B3": 0.030500000342726707,
+          "B4": 0.023000000044703484,
+          "B8": 0.06369999796152115,
+          "B11": 0.038100000470876694,
+          "B12": 0.024299999698996544
+        },
+        "fact": "NDVI dan FAI melampaui threshold fold 2; label petak sementara keramba.",
+        "assumptions": [
+          "vegetation adjacent to/mixed with cages",
+          "structure response to indices",
+          "provisional label may need revision"
+        ],
+        "requires_verification": "Independent finer-resolution reference, acquisition date, pixel alignment and mixed-cover decision.",
+        "reference_source": null,
+        "reference_acquisition_date": null,
+        "review_label": null,
+        "review_status": "needs_independent_reference",
+        "permitted_use": "development diagnosis, not a random independent evaluation sample",
+        "location_link": "https://www.google.com/maps/search/?api=1&query=-6.7480840,107.2895746",
+        "location_link_caution": "Position only; imagery shown by the map is not guaranteed to be acquired on 2025-05-05."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.28925831028016,
+              -6.748130710883105
+            ],
+            [
+              107.2893487277954,
+              -6.748130286279933
+            ],
+            [
+              107.28934915254887,
+              -6.748220674197444
+            ],
+            [
+              107.28925873501689,
+              -6.748221098806353
+            ],
+            [
+              107.28925831028016,
+              -6.748130710883105
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "case_id": "K07_r5c2",
+        "kind": "index_FP_cage",
+        "plot_id": "K07",
+        "sample_index": 343,
+        "spatial_group": 31,
+        "outer_fold": 2,
+        "source_date": "2025-05-05",
+        "source_product_id": "S2A_48MYT_20250505_1_L2A",
+        "row_0based": 764,
+        "col_0based": 561,
+        "row_in_plot_1based": 5,
+        "col_in_plot_1based": 2,
+        "x_utm": 753055.0,
+        "y_utm": 9253495.0,
+        "utm_crs": "EPSG:32748",
+        "longitude": 107.28930373141033,
+        "latitude": -6.748175692543846,
+        "proposed_label": 3,
+        "proposed_label_status": "not_independent_final_ground_truth",
+        "B_oof_predicted": 3,
+        "C_oof_predicted": 3,
+        "B_oof_review_output": 3,
+        "C_oof_review_output": 3,
+        "B_review_bits": 0,
+        "C_review_bits": 0,
+        "B_uncalibrated_scores": [
+          0.0001855285295708709,
+          0.000179676540532575,
+          0.09363137632146099,
+          0.9060034186084356
+        ],
+        "C_uncalibrated_scores": [
+          0.00019567964192522913,
+          0.00011582132251232915,
+          0.001265878399704919,
+          0.9984226206358575
+        ],
+        "NDVI": 0.4780058750340984,
+        "FAI": 0.030063492516991953,
+        "MNDWI": -0.10189981758594513,
+        "NDVI_threshold_oof": 0.4,
+        "FAI_threshold_oof": 0.003,
+        "NDVI_margin_oof": 0.0780058750340984,
+        "FAI_margin_oof": 0.027063492516991954,
+        "failed_index_tests": [],
+        "old_rule_positive": true,
+        "learned_oof_rule_positive": true,
+        "full_development_rule_positive": true,
+        "strict_quality_pass": true,
+        "SCL": 6,
+        "inside_OSM_candidate": true,
+        "in_20m_OSM_edge_zone": false,
+        "optical_bands_sr": {
+          "B2": 0.019899999722838402,
+          "B3": 0.026000000536441803,
+          "B4": 0.017799999564886093,
+          "B8": 0.05040000006556511,
+          "B11": 0.03189999982714653,
+          "B12": 0.023499999195337296
+        },
+        "fact": "NDVI dan FAI melampaui threshold fold 2; label petak sementara keramba.",
+        "assumptions": [
+          "vegetation adjacent to/mixed with cages",
+          "structure response to indices",
+          "provisional label may need revision"
+        ],
+        "requires_verification": "Independent finer-resolution reference, acquisition date, pixel alignment and mixed-cover decision.",
+        "reference_source": null,
+        "reference_acquisition_date": null,
+        "review_label": null,
+        "review_status": "needs_independent_reference",
+        "permitted_use": "development diagnosis, not a random independent evaluation sample",
+        "location_link": "https://www.google.com/maps/search/?api=1&query=-6.7481757,107.2893037",
+        "location_link_caution": "Position only; imagery shown by the map is not guaranteed to be acquired on 2025-05-05."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.28952956280843,
+              -6.748129437023384
+            ],
+            [
+              107.28961998030621,
+              -6.748129012370008
+            ],
+            [
+              107.2896204051099,
+              -6.748219400270303
+            ],
+            [
+              107.28952998759539,
+              -6.748219824929418
+            ],
+            [
+              107.28952956280843,
+              -6.748129437023384
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "case_id": "K07_r5c5",
+        "kind": "index_FP_cage",
+        "plot_id": "K07",
+        "sample_index": 346,
+        "spatial_group": 31,
+        "outer_fold": 2,
+        "source_date": "2025-05-05",
+        "source_product_id": "S2A_48MYT_20250505_1_L2A",
+        "row_0based": 764,
+        "col_0based": 564,
+        "row_in_plot_1based": 5,
+        "col_in_plot_1based": 5,
+        "x_utm": 753085.0,
+        "y_utm": 9253495.0,
+        "utm_crs": "EPSG:32748",
+        "longitude": 107.28957498395498,
+        "latitude": -6.748174418650415,
+        "proposed_label": 3,
+        "proposed_label_status": "not_independent_final_ground_truth",
+        "B_oof_predicted": 3,
+        "C_oof_predicted": 3,
+        "B_oof_review_output": 3,
+        "C_oof_review_output": 3,
+        "B_review_bits": 0,
+        "C_review_bits": 0,
+        "B_uncalibrated_scores": [
+          0.0004243981762170018,
+          0.0003260439943201246,
+          0.20019261985660675,
+          0.7990569379728562
+        ],
+        "C_uncalibrated_scores": [
+          8.071945283756204e-05,
+          0.0004406187248552877,
+          0.18678401088368535,
+          0.8126946509386218
+        ],
+        "NDVI": 0.4485165834912681,
+        "FAI": 0.022066136891091312,
+        "MNDWI": -0.1320754587650299,
+        "NDVI_threshold_oof": 0.4,
+        "FAI_threshold_oof": 0.003,
+        "NDVI_margin_oof": 0.048516583491268084,
+        "FAI_margin_oof": 0.019066136891091313,
+        "failed_index_tests": [],
+        "old_rule_positive": true,
+        "learned_oof_rule_positive": true,
+        "full_development_rule_positive": true,
+        "strict_quality_pass": true,
+        "SCL": 6,
+        "inside_OSM_candidate": true,
+        "in_20m_OSM_edge_zone": false,
+        "optical_bands_sr": {
+          "B2": 0.018400000408291817,
+          "B3": 0.02759999968111515,
+          "B4": 0.015799999237060547,
+          "B8": 0.04149999842047691,
+          "B11": 0.035999998450279236,
+          "B12": 0.021800000220537186
+        },
+        "fact": "NDVI dan FAI melampaui threshold fold 2; label petak sementara keramba.",
+        "assumptions": [
+          "vegetation adjacent to/mixed with cages",
+          "structure response to indices",
+          "provisional label may need revision"
+        ],
+        "requires_verification": "Independent finer-resolution reference, acquisition date, pixel alignment and mixed-cover decision.",
+        "reference_source": null,
+        "reference_acquisition_date": null,
+        "review_label": null,
+        "review_status": "needs_independent_reference",
+        "permitted_use": "development diagnosis, not a random independent evaluation sample",
+        "location_link": "https://www.google.com/maps/search/?api=1&query=-6.7481744,107.2895750",
+        "location_link_caution": "Position only; imagery shown by the map is not guaranteed to be acquired on 2025-05-05."
+      }
+    }
+  ]
+}

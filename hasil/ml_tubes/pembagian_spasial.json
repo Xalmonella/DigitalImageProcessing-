@@ -1,0 +1,5859 @@
+{
+  "plot_mapping": {
+    "BLK_W01": 1,
+    "BLK_W02": 2,
+    "BLK_W03": 3,
+    "BLK_W04": 4,
+    "BLK_W05": 5,
+    "BLK_W06": 6,
+    "BLK_W07": 7,
+    "BLK_W08": 8,
+    "BLK_T01": 9,
+    "BLK_T02": 10,
+    "BLK_T03": 11,
+    "BLK_T04": 12,
+    "BLK_T05": 13,
+    "BLK_T06": 14,
+    "BLK_T07": 15,
+    "BLK_T08": 16,
+    "BLK_G01": 17,
+    "BLK_G02": 18,
+    "BLK_G03": 19,
+    "BLK_G04": 20,
+    "BLK_G05": 21,
+    "BLK_G06": 22,
+    "BLK_G07": 23,
+    "BLK_G08": 24,
+    "BLK_K01": 25,
+    "BLK_K02": 26,
+    "BLK_K03": 27,
+    "BLK_K04": 28,
+    "BLK_K05": 29,
+    "BLK_K06": 30,
+    "BLK_K07": 31,
+    "BLK_K08": 32
+  },
+  "allocation": {
+    "9": 0,
+    "19": 1,
+    "22": 2,
+    "2": 3,
+    "27": 0,
+    "17": 0,
+    "31": 2,
+    "8": 0,
+    "32": 3,
+    "5": 1,
+    "1": 2,
+    "29": 0,
+    "7": 0,
+    "21": 3,
+    "4": 1,
+    "6": 2,
+    "30": 1,
+    "26": 2,
+    "10": 1
+  },
+  "samples": [
+    {
+      "row": 146,
+      "col": 1120,
+      "proposed_class": 0,
+      "plot": 7,
+      "spatial_group": 7,
+      "fold": 0
+    },
+    {
+      "row": 146,
+      "col": 1121,
+      "proposed_class": 0,
+      "plot": 7,
+      "spatial_group": 7,
+      "fold": 0
+    },
+    {
+      "row": 146,
+      "col": 1122,
+      "proposed_class": 0,
+      "plot": 7,
+      "spatial_group": 7,
+      "fold": 0
+    },
+    {
+      "row": 146,
+      "col": 1123,
+      "proposed_class": 0,
+      "plot": 7,
+      "spatial_group": 7,
+      "fold": 0
+    },
+    {
+      "row": 146,
+      "col": 1124,
+      "proposed_class": 0,
+      "plot": 7,
+      "spatial_group": 7,
+      "fold": 0
+    },
+    {
+      "row": 147,
+      "col": 1120,
+      "proposed_class": 0,
+      "plot": 7,
+      "spatial_group": 7,
+      "fold": 0
+    },
+    {
+      "row": 147,
+      "col": 1121,
+      "proposed_class": 0,
+      "plot": 7,
+      "spatial_group": 7,
+      "fold": 0
+    },
+    {
+      "row": 147,
+      "col": 1122,
+      "proposed_class": 0,
+      "plot": 7,
+      "spatial_group": 7,
+      "fold": 0
+    },
+    {
+      "row": 147,
+      "col": 1123,
+      "proposed_class": 0,
+      "plot": 7,
+      "spatial_group": 7,
+      "fold": 0
+    },
+    {
+      "row": 147,
+      "col": 1124,
+      "proposed_class": 0,
+      "plot": 7,
+      "spatial_group": 7,
+      "fold": 0
+    },
+    {
+      "row": 148,
+      "col": 1120,
+      "proposed_class": 0,
+      "plot": 7,
+      "spatial_group": 7,
+      "fold": 0
+    },
+    {
+      "row": 148,
+      "col": 1121,
+      "proposed_class": 0,
+      "plot": 7,
+      "spatial_group": 7,
+      "fold": 0
+    },
+    {
+      "row": 148,
+      "col": 1122,
+      "proposed_class": 0,
+      "plot": 7,
+      "spatial_group": 7,
+      "fold": 0
+    },
+    {
+      "row": 148,
+      "col": 1123,
+      "proposed_class": 0,
+      "plot": 7,
+      "spatial_group": 7,
+      "fold": 0
+    },
+    {
+      "row": 148,
+      "col": 1124,
+      "proposed_class": 0,
+      "plot": 7,
+      "spatial_group": 7,
+      "fold": 0
+    },
+    {
+      "row": 149,
+      "col": 1120,
+      "proposed_class": 0,
+      "plot": 7,
+      "spatial_group": 7,
+      "fold": 0
+    },
+    {
+      "row": 149,
+      "col": 1121,
+      "proposed_class": 0,
+      "plot": 7,
+      "spatial_group": 7,
+      "fold": 0
+    },
+    {
+      "row": 149,
+      "col": 1122,
+      "proposed_class": 0,
+      "plot": 7,
+      "spatial_group": 7,
+      "fold": 0
+    },
+    {
+      "row": 149,
+      "col": 1123,
+      "proposed_class": 0,
+      "plot": 7,
+      "spatial_group": 7,
+      "fold": 0
+    },
+    {
+      "row": 149,
+      "col": 1124,
+      "proposed_class": 0,
+      "plot": 7,
+      "spatial_group": 7,
+      "fold": 0
+    },
+    {
+      "row": 150,
+      "col": 1120,
+      "proposed_class": 0,
+      "plot": 7,
+      "spatial_group": 7,
+      "fold": 0
+    },
+    {
+      "row": 150,
+      "col": 1121,
+      "proposed_class": 0,
+      "plot": 7,
+      "spatial_group": 7,
+      "fold": 0
+    },
+    {
+      "row": 150,
+      "col": 1122,
+      "proposed_class": 0,
+      "plot": 7,
+      "spatial_group": 7,
+      "fold": 0
+    },
+    {
+      "row": 150,
+      "col": 1123,
+      "proposed_class": 0,
+      "plot": 7,
+      "spatial_group": 7,
+      "fold": 0
+    },
+    {
+      "row": 150,
+      "col": 1124,
+      "proposed_class": 0,
+      "plot": 7,
+      "spatial_group": 7,
+      "fold": 0
+    },
+    {
+      "row": 191,
+      "col": 1178,
+      "proposed_class": 0,
+      "plot": 5,
+      "spatial_group": 5,
+      "fold": 1
+    },
+    {
+      "row": 191,
+      "col": 1179,
+      "proposed_class": 0,
+      "plot": 5,
+      "spatial_group": 5,
+      "fold": 1
+    },
+    {
+      "row": 191,
+      "col": 1180,
+      "proposed_class": 0,
+      "plot": 5,
+      "spatial_group": 5,
+      "fold": 1
+    },
+    {
+      "row": 191,
+      "col": 1181,
+      "proposed_class": 0,
+      "plot": 5,
+      "spatial_group": 5,
+      "fold": 1
+    },
+    {
+      "row": 191,
+      "col": 1182,
+      "proposed_class": 0,
+      "plot": 5,
+      "spatial_group": 5,
+      "fold": 1
+    },
+    {
+      "row": 192,
+      "col": 1178,
+      "proposed_class": 0,
+      "plot": 5,
+      "spatial_group": 5,
+      "fold": 1
+    },
+    {
+      "row": 192,
+      "col": 1179,
+      "proposed_class": 0,
+      "plot": 5,
+      "spatial_group": 5,
+      "fold": 1
+    },
+    {
+      "row": 192,
+      "col": 1180,
+      "proposed_class": 0,
+      "plot": 5,
+      "spatial_group": 5,
+      "fold": 1
+    },
+    {
+      "row": 192,
+      "col": 1181,
+      "proposed_class": 0,
+      "plot": 5,
+      "spatial_group": 5,
+      "fold": 1
+    },
+    {
+      "row": 192,
+      "col": 1182,
+      "proposed_class": 0,
+      "plot": 5,
+      "spatial_group": 5,
+      "fold": 1
+    },
+    {
+      "row": 193,
+      "col": 1178,
+      "proposed_class": 0,
+      "plot": 5,
+      "spatial_group": 5,
+      "fold": 1
+    },
+    {
+      "row": 193,
+      "col": 1179,
+      "proposed_class": 0,
+      "plot": 5,
+      "spatial_group": 5,
+      "fold": 1
+    },
+    {
+      "row": 193,
+      "col": 1180,
+      "proposed_class": 0,
+      "plot": 5,
+      "spatial_group": 5,
+      "fold": 1
+    },
+    {
+      "row": 193,
+      "col": 1181,
+      "proposed_class": 0,
+      "plot": 5,
+      "spatial_group": 5,
+      "fold": 1
+    },
+    {
+      "row": 193,
+      "col": 1182,
+      "proposed_class": 0,
+      "plot": 5,
+      "spatial_group": 5,
+      "fold": 1
+    },
+    {
+      "row": 194,
+      "col": 1178,
+      "proposed_class": 0,
+      "plot": 5,
+      "spatial_group": 5,
+      "fold": 1
+    },
+    {
+      "row": 194,
+      "col": 1179,
+      "proposed_class": 0,
+      "plot": 5,
+      "spatial_group": 5,
+      "fold": 1
+    },
+    {
+      "row": 194,
+      "col": 1180,
+      "proposed_class": 0,
+      "plot": 5,
+      "spatial_group": 5,
+      "fold": 1
+    },
+    {
+      "row": 194,
+      "col": 1181,
+      "proposed_class": 0,
+      "plot": 5,
+      "spatial_group": 5,
+      "fold": 1
+    },
+    {
+      "row": 194,
+      "col": 1182,
+      "proposed_class": 0,
+      "plot": 5,
+      "spatial_group": 5,
+      "fold": 1
+    },
+    {
+      "row": 195,
+      "col": 1178,
+      "proposed_class": 0,
+      "plot": 5,
+      "spatial_group": 5,
+      "fold": 1
+    },
+    {
+      "row": 195,
+      "col": 1179,
+      "proposed_class": 0,
+      "plot": 5,
+      "spatial_group": 5,
+      "fold": 1
+    },
+    {
+      "row": 195,
+      "col": 1180,
+      "proposed_class": 0,
+      "plot": 5,
+      "spatial_group": 5,
+      "fold": 1
+    },
+    {
+      "row": 195,
+      "col": 1181,
+      "proposed_class": 0,
+      "plot": 5,
+      "spatial_group": 5,
+      "fold": 1
+    },
+    {
+      "row": 195,
+      "col": 1182,
+      "proposed_class": 0,
+      "plot": 5,
+      "spatial_group": 5,
+      "fold": 1
+    },
+    {
+      "row": 221,
+      "col": 1005,
+      "proposed_class": 0,
+      "plot": 3,
+      "spatial_group": 2,
+      "fold": 3
+    },
+    {
+      "row": 221,
+      "col": 1006,
+      "proposed_class": 0,
+      "plot": 3,
+      "spatial_group": 2,
+      "fold": 3
+    },
+    {
+      "row": 221,
+      "col": 1007,
+      "proposed_class": 0,
+      "plot": 3,
+      "spatial_group": 2,
+      "fold": 3
+    },
+    {
+      "row": 221,
+      "col": 1008,
+      "proposed_class": 0,
+      "plot": 3,
+      "spatial_group": 2,
+      "fold": 3
+    },
+    {
+      "row": 221,
+      "col": 1009,
+      "proposed_class": 0,
+      "plot": 3,
+      "spatial_group": 2,
+      "fold": 3
+    },
+    {
+      "row": 222,
+      "col": 1005,
+      "proposed_class": 0,
+      "plot": 3,
+      "spatial_group": 2,
+      "fold": 3
+    },
+    {
+      "row": 222,
+      "col": 1006,
+      "proposed_class": 0,
+      "plot": 3,
+      "spatial_group": 2,
+      "fold": 3
+    },
+    {
+      "row": 222,
+      "col": 1007,
+      "proposed_class": 0,
+      "plot": 3,
+      "spatial_group": 2,
+      "fold": 3
+    },
+    {
+      "row": 222,
+      "col": 1008,
+      "proposed_class": 0,
+      "plot": 3,
+      "spatial_group": 2,
+      "fold": 3
+    },
+    {
+      "row": 222,
+      "col": 1009,
+      "proposed_class": 0,
+      "plot": 3,
+      "spatial_group": 2,
+      "fold": 3
+    },
+    {
+      "row": 223,
+      "col": 1005,
+      "proposed_class": 0,
+      "plot": 3,
+      "spatial_group": 2,
+      "fold": 3
+    },
+    {
+      "row": 223,
+      "col": 1006,
+      "proposed_class": 0,
+      "plot": 3,
+      "spatial_group": 2,
+      "fold": 3
+    },
+    {
+      "row": 223,
+      "col": 1007,
+      "proposed_class": 0,
+      "plot": 3,
+      "spatial_group": 2,
+      "fold": 3
+    },
+    {
+      "row": 223,
+      "col": 1008,
+      "proposed_class": 0,
+      "plot": 3,
+      "spatial_group": 2,
+      "fold": 3
+    },
+    {
+      "row": 223,
+      "col": 1009,
+      "proposed_class": 0,
+      "plot": 3,
+      "spatial_group": 2,
+      "fold": 3
+    },
+    {
+      "row": 224,
+      "col": 1005,
+      "proposed_class": 0,
+      "plot": 3,
+      "spatial_group": 2,
+      "fold": 3
+    },
+    {
+      "row": 224,
+      "col": 1006,
+      "proposed_class": 0,
+      "plot": 3,
+      "spatial_group": 2,
+      "fold": 3
+    },
+    {
+      "row": 224,
+      "col": 1007,
+      "proposed_class": 0,
+      "plot": 3,
+      "spatial_group": 2,
+      "fold": 3
+    },
+    {
+      "row": 224,
+      "col": 1008,
+      "proposed_class": 0,
+      "plot": 3,
+      "spatial_group": 2,
+      "fold": 3
+    },
+    {
+      "row": 224,
+      "col": 1009,
+      "proposed_class": 0,
+      "plot": 3,
+      "spatial_group": 2,
+      "fold": 3
+    },
+    {
+      "row": 225,
+      "col": 1005,
+      "proposed_class": 0,
+      "plot": 3,
+      "spatial_group": 2,
+      "fold": 3
+    },
+    {
+      "row": 225,
+      "col": 1006,
+      "proposed_class": 0,
+      "plot": 3,
+      "spatial_group": 2,
+      "fold": 3
+    },
+    {
+      "row": 225,
+      "col": 1007,
+      "proposed_class": 0,
+      "plot": 3,
+      "spatial_group": 2,
+      "fold": 3
+    },
+    {
+      "row": 225,
+      "col": 1008,
+      "proposed_class": 0,
+      "plot": 3,
+      "spatial_group": 2,
+      "fold": 3
+    },
+    {
+      "row": 225,
+      "col": 1009,
+      "proposed_class": 0,
+      "plot": 3,
+      "spatial_group": 2,
+      "fold": 3
+    },
+    {
+      "row": 290,
+      "col": 991,
+      "proposed_class": 0,
+      "plot": 2,
+      "spatial_group": 2,
+      "fold": 3
+    },
+    {
+      "row": 290,
+      "col": 992,
+      "proposed_class": 0,
+      "plot": 2,
+      "spatial_group": 2,
+      "fold": 3
+    },
+    {
+      "row": 290,
+      "col": 993,
+      "proposed_class": 0,
+      "plot": 2,
+      "spatial_group": 2,
+      "fold": 3
+    },
+    {
+      "row": 290,
+      "col": 994,
+      "proposed_class": 0,
+      "plot": 2,
+      "spatial_group": 2,
+      "fold": 3
+    },
+    {
+      "row": 290,
+      "col": 995,
+      "proposed_class": 0,
+      "plot": 2,
+      "spatial_group": 2,
+      "fold": 3
+    },
+    {
+      "row": 291,
+      "col": 991,
+      "proposed_class": 0,
+      "plot": 2,
+      "spatial_group": 2,
+      "fold": 3
+    },
+    {
+      "row": 291,
+      "col": 992,
+      "proposed_class": 0,
+      "plot": 2,
+      "spatial_group": 2,
+      "fold": 3
+    },
+    {
+      "row": 291,
+      "col": 993,
+      "proposed_class": 0,
+      "plot": 2,
+      "spatial_group": 2,
+      "fold": 3
+    },
+    {
+      "row": 291,
+      "col": 994,
+      "proposed_class": 0,
+      "plot": 2,
+      "spatial_group": 2,
+      "fold": 3
+    },
+    {
+      "row": 291,
+      "col": 995,
+      "proposed_class": 0,
+      "plot": 2,
+      "spatial_group": 2,
+      "fold": 3
+    },
+    {
+      "row": 292,
+      "col": 991,
+      "proposed_class": 0,
+      "plot": 2,
+      "spatial_group": 2,
+      "fold": 3
+    },
+    {
+      "row": 292,
+      "col": 992,
+      "proposed_class": 0,
+      "plot": 2,
+      "spatial_group": 2,
+      "fold": 3
+    },
+    {
+      "row": 292,
+      "col": 993,
+      "proposed_class": 0,
+      "plot": 2,
+      "spatial_group": 2,
+      "fold": 3
+    },
+    {
+      "row": 292,
+      "col": 994,
+      "proposed_class": 0,
+      "plot": 2,
+      "spatial_group": 2,
+      "fold": 3
+    },
+    {
+      "row": 292,
+      "col": 995,
+      "proposed_class": 0,
+      "plot": 2,
+      "spatial_group": 2,
+      "fold": 3
+    },
+    {
+      "row": 293,
+      "col": 991,
+      "proposed_class": 0,
+      "plot": 2,
+      "spatial_group": 2,
+      "fold": 3
+    },
+    {
+      "row": 293,
+      "col": 992,
+      "proposed_class": 0,
+      "plot": 2,
+      "spatial_group": 2,
+      "fold": 3
+    },
+    {
+      "row": 293,
+      "col": 993,
+      "proposed_class": 0,
+      "plot": 2,
+      "spatial_group": 2,
+      "fold": 3
+    },
+    {
+      "row": 293,
+      "col": 994,
+      "proposed_class": 0,
+      "plot": 2,
+      "spatial_group": 2,
+      "fold": 3
+    },
+    {
+      "row": 293,
+      "col": 995,
+      "proposed_class": 0,
+      "plot": 2,
+      "spatial_group": 2,
+      "fold": 3
+    },
+    {
+      "row": 294,
+      "col": 991,
+      "proposed_class": 0,
+      "plot": 2,
+      "spatial_group": 2,
+      "fold": 3
+    },
+    {
+      "row": 294,
+      "col": 992,
+      "proposed_class": 0,
+      "plot": 2,
+      "spatial_group": 2,
+      "fold": 3
+    },
+    {
+      "row": 294,
+      "col": 993,
+      "proposed_class": 0,
+      "plot": 2,
+      "spatial_group": 2,
+      "fold": 3
+    },
+    {
+      "row": 294,
+      "col": 994,
+      "proposed_class": 0,
+      "plot": 2,
+      "spatial_group": 2,
+      "fold": 3
+    },
+    {
+      "row": 294,
+      "col": 995,
+      "proposed_class": 0,
+      "plot": 2,
+      "spatial_group": 2,
+      "fold": 3
+    },
+    {
+      "row": 348,
+      "col": 1104,
+      "proposed_class": 0,
+      "plot": 4,
+      "spatial_group": 4,
+      "fold": 1
+    },
+    {
+      "row": 348,
+      "col": 1105,
+      "proposed_class": 0,
+      "plot": 4,
+      "spatial_group": 4,
+      "fold": 1
+    },
+    {
+      "row": 348,
+      "col": 1106,
+      "proposed_class": 0,
+      "plot": 4,
+      "spatial_group": 4,
+      "fold": 1
+    },
+    {
+      "row": 348,
+      "col": 1107,
+      "proposed_class": 0,
+      "plot": 4,
+      "spatial_group": 4,
+      "fold": 1
+    },
+    {
+      "row": 348,
+      "col": 1108,
+      "proposed_class": 0,
+      "plot": 4,
+      "spatial_group": 4,
+      "fold": 1
+    },
+    {
+      "row": 349,
+      "col": 1104,
+      "proposed_class": 0,
+      "plot": 4,
+      "spatial_group": 4,
+      "fold": 1
+    },
+    {
+      "row": 349,
+      "col": 1105,
+      "proposed_class": 0,
+      "plot": 4,
+      "spatial_group": 4,
+      "fold": 1
+    },
+    {
+      "row": 349,
+      "col": 1106,
+      "proposed_class": 0,
+      "plot": 4,
+      "spatial_group": 4,
+      "fold": 1
+    },
+    {
+      "row": 349,
+      "col": 1107,
+      "proposed_class": 0,
+      "plot": 4,
+      "spatial_group": 4,
+      "fold": 1
+    },
+    {
+      "row": 349,
+      "col": 1108,
+      "proposed_class": 0,
+      "plot": 4,
+      "spatial_group": 4,
+      "fold": 1
+    },
+    {
+      "row": 350,
+      "col": 1104,
+      "proposed_class": 0,
+      "plot": 4,
+      "spatial_group": 4,
+      "fold": 1
+    },
+    {
+      "row": 350,
+      "col": 1105,
+      "proposed_class": 0,
+      "plot": 4,
+      "spatial_group": 4,
+      "fold": 1
+    },
+    {
+      "row": 350,
+      "col": 1106,
+      "proposed_class": 0,
+      "plot": 4,
+      "spatial_group": 4,
+      "fold": 1
+    },
+    {
+      "row": 350,
+      "col": 1107,
+      "proposed_class": 0,
+      "plot": 4,
+      "spatial_group": 4,
+      "fold": 1
+    },
+    {
+      "row": 350,
+      "col": 1108,
+      "proposed_class": 0,
+      "plot": 4,
+      "spatial_group": 4,
+      "fold": 1
+    },
+    {
+      "row": 351,
+      "col": 1104,
+      "proposed_class": 0,
+      "plot": 4,
+      "spatial_group": 4,
+      "fold": 1
+    },
+    {
+      "row": 351,
+      "col": 1105,
+      "proposed_class": 0,
+      "plot": 4,
+      "spatial_group": 4,
+      "fold": 1
+    },
+    {
+      "row": 351,
+      "col": 1106,
+      "proposed_class": 0,
+      "plot": 4,
+      "spatial_group": 4,
+      "fold": 1
+    },
+    {
+      "row": 351,
+      "col": 1107,
+      "proposed_class": 0,
+      "plot": 4,
+      "spatial_group": 4,
+      "fold": 1
+    },
+    {
+      "row": 351,
+      "col": 1108,
+      "proposed_class": 0,
+      "plot": 4,
+      "spatial_group": 4,
+      "fold": 1
+    },
+    {
+      "row": 352,
+      "col": 1104,
+      "proposed_class": 0,
+      "plot": 4,
+      "spatial_group": 4,
+      "fold": 1
+    },
+    {
+      "row": 352,
+      "col": 1105,
+      "proposed_class": 0,
+      "plot": 4,
+      "spatial_group": 4,
+      "fold": 1
+    },
+    {
+      "row": 352,
+      "col": 1106,
+      "proposed_class": 0,
+      "plot": 4,
+      "spatial_group": 4,
+      "fold": 1
+    },
+    {
+      "row": 352,
+      "col": 1107,
+      "proposed_class": 0,
+      "plot": 4,
+      "spatial_group": 4,
+      "fold": 1
+    },
+    {
+      "row": 352,
+      "col": 1108,
+      "proposed_class": 0,
+      "plot": 4,
+      "spatial_group": 4,
+      "fold": 1
+    },
+    {
+      "row": 394,
+      "col": 180,
+      "proposed_class": 0,
+      "plot": 6,
+      "spatial_group": 6,
+      "fold": 2
+    },
+    {
+      "row": 394,
+      "col": 181,
+      "proposed_class": 0,
+      "plot": 6,
+      "spatial_group": 6,
+      "fold": 2
+    },
+    {
+      "row": 394,
+      "col": 182,
+      "proposed_class": 0,
+      "plot": 6,
+      "spatial_group": 6,
+      "fold": 2
+    },
+    {
+      "row": 394,
+      "col": 183,
+      "proposed_class": 0,
+      "plot": 6,
+      "spatial_group": 6,
+      "fold": 2
+    },
+    {
+      "row": 394,
+      "col": 184,
+      "proposed_class": 0,
+      "plot": 6,
+      "spatial_group": 6,
+      "fold": 2
+    },
+    {
+      "row": 395,
+      "col": 180,
+      "proposed_class": 0,
+      "plot": 6,
+      "spatial_group": 6,
+      "fold": 2
+    },
+    {
+      "row": 395,
+      "col": 181,
+      "proposed_class": 0,
+      "plot": 6,
+      "spatial_group": 6,
+      "fold": 2
+    },
+    {
+      "row": 395,
+      "col": 182,
+      "proposed_class": 0,
+      "plot": 6,
+      "spatial_group": 6,
+      "fold": 2
+    },
+    {
+      "row": 395,
+      "col": 183,
+      "proposed_class": 0,
+      "plot": 6,
+      "spatial_group": 6,
+      "fold": 2
+    },
+    {
+      "row": 395,
+      "col": 184,
+      "proposed_class": 0,
+      "plot": 6,
+      "spatial_group": 6,
+      "fold": 2
+    },
+    {
+      "row": 396,
+      "col": 180,
+      "proposed_class": 0,
+      "plot": 6,
+      "spatial_group": 6,
+      "fold": 2
+    },
+    {
+      "row": 396,
+      "col": 181,
+      "proposed_class": 0,
+      "plot": 6,
+      "spatial_group": 6,
+      "fold": 2
+    },
+    {
+      "row": 396,
+      "col": 182,
+      "proposed_class": 0,
+      "plot": 6,
+      "spatial_group": 6,
+      "fold": 2
+    },
+    {
+      "row": 396,
+      "col": 183,
+      "proposed_class": 0,
+      "plot": 6,
+      "spatial_group": 6,
+      "fold": 2
+    },
+    {
+      "row": 396,
+      "col": 184,
+      "proposed_class": 0,
+      "plot": 6,
+      "spatial_group": 6,
+      "fold": 2
+    },
+    {
+      "row": 397,
+      "col": 180,
+      "proposed_class": 0,
+      "plot": 6,
+      "spatial_group": 6,
+      "fold": 2
+    },
+    {
+      "row": 397,
+      "col": 181,
+      "proposed_class": 0,
+      "plot": 6,
+      "spatial_group": 6,
+      "fold": 2
+    },
+    {
+      "row": 397,
+      "col": 182,
+      "proposed_class": 0,
+      "plot": 6,
+      "spatial_group": 6,
+      "fold": 2
+    },
+    {
+      "row": 397,
+      "col": 183,
+      "proposed_class": 0,
+      "plot": 6,
+      "spatial_group": 6,
+      "fold": 2
+    },
+    {
+      "row": 397,
+      "col": 184,
+      "proposed_class": 0,
+      "plot": 6,
+      "spatial_group": 6,
+      "fold": 2
+    },
+    {
+      "row": 398,
+      "col": 180,
+      "proposed_class": 0,
+      "plot": 6,
+      "spatial_group": 6,
+      "fold": 2
+    },
+    {
+      "row": 398,
+      "col": 181,
+      "proposed_class": 0,
+      "plot": 6,
+      "spatial_group": 6,
+      "fold": 2
+    },
+    {
+      "row": 398,
+      "col": 182,
+      "proposed_class": 0,
+      "plot": 6,
+      "spatial_group": 6,
+      "fold": 2
+    },
+    {
+      "row": 398,
+      "col": 183,
+      "proposed_class": 0,
+      "plot": 6,
+      "spatial_group": 6,
+      "fold": 2
+    },
+    {
+      "row": 398,
+      "col": 184,
+      "proposed_class": 0,
+      "plot": 6,
+      "spatial_group": 6,
+      "fold": 2
+    },
+    {
+      "row": 484,
+      "col": 351,
+      "proposed_class": 3,
+      "plot": 32,
+      "spatial_group": 32,
+      "fold": 3
+    },
+    {
+      "row": 484,
+      "col": 352,
+      "proposed_class": 3,
+      "plot": 32,
+      "spatial_group": 32,
+      "fold": 3
+    },
+    {
+      "row": 484,
+      "col": 353,
+      "proposed_class": 3,
+      "plot": 32,
+      "spatial_group": 32,
+      "fold": 3
+    },
+    {
+      "row": 484,
+      "col": 354,
+      "proposed_class": 3,
+      "plot": 32,
+      "spatial_group": 32,
+      "fold": 3
+    },
+    {
+      "row": 484,
+      "col": 355,
+      "proposed_class": 3,
+      "plot": 32,
+      "spatial_group": 32,
+      "fold": 3
+    },
+    {
+      "row": 485,
+      "col": 351,
+      "proposed_class": 3,
+      "plot": 32,
+      "spatial_group": 32,
+      "fold": 3
+    },
+    {
+      "row": 485,
+      "col": 352,
+      "proposed_class": 3,
+      "plot": 32,
+      "spatial_group": 32,
+      "fold": 3
+    },
+    {
+      "row": 485,
+      "col": 353,
+      "proposed_class": 3,
+      "plot": 32,
+      "spatial_group": 32,
+      "fold": 3
+    },
+    {
+      "row": 485,
+      "col": 354,
+      "proposed_class": 3,
+      "plot": 32,
+      "spatial_group": 32,
+      "fold": 3
+    },
+    {
+      "row": 485,
+      "col": 355,
+      "proposed_class": 3,
+      "plot": 32,
+      "spatial_group": 32,
+      "fold": 3
+    },
+    {
+      "row": 486,
+      "col": 351,
+      "proposed_class": 3,
+      "plot": 32,
+      "spatial_group": 32,
+      "fold": 3
+    },
+    {
+      "row": 486,
+      "col": 352,
+      "proposed_class": 3,
+      "plot": 32,
+      "spatial_group": 32,
+      "fold": 3
+    },
+    {
+      "row": 486,
+      "col": 353,
+      "proposed_class": 3,
+      "plot": 32,
+      "spatial_group": 32,
+      "fold": 3
+    },
+    {
+      "row": 486,
+      "col": 354,
+      "proposed_class": 3,
+      "plot": 32,
+      "spatial_group": 32,
+      "fold": 3
+    },
+    {
+      "row": 486,
+      "col": 355,
+      "proposed_class": 3,
+      "plot": 32,
+      "spatial_group": 32,
+      "fold": 3
+    },
+    {
+      "row": 486,
+      "col": 404,
+      "proposed_class": 3,
+      "plot": 30,
+      "spatial_group": 30,
+      "fold": 1
+    },
+    {
+      "row": 486,
+      "col": 405,
+      "proposed_class": 3,
+      "plot": 30,
+      "spatial_group": 30,
+      "fold": 1
+    },
+    {
+      "row": 486,
+      "col": 406,
+      "proposed_class": 3,
+      "plot": 30,
+      "spatial_group": 30,
+      "fold": 1
+    },
+    {
+      "row": 486,
+      "col": 407,
+      "proposed_class": 3,
+      "plot": 30,
+      "spatial_group": 30,
+      "fold": 1
+    },
+    {
+      "row": 486,
+      "col": 408,
+      "proposed_class": 3,
+      "plot": 30,
+      "spatial_group": 30,
+      "fold": 1
+    },
+    {
+      "row": 487,
+      "col": 351,
+      "proposed_class": 3,
+      "plot": 32,
+      "spatial_group": 32,
+      "fold": 3
+    },
+    {
+      "row": 487,
+      "col": 352,
+      "proposed_class": 3,
+      "plot": 32,
+      "spatial_group": 32,
+      "fold": 3
+    },
+    {
+      "row": 487,
+      "col": 353,
+      "proposed_class": 3,
+      "plot": 32,
+      "spatial_group": 32,
+      "fold": 3
+    },
+    {
+      "row": 487,
+      "col": 354,
+      "proposed_class": 3,
+      "plot": 32,
+      "spatial_group": 32,
+      "fold": 3
+    },
+    {
+      "row": 487,
+      "col": 355,
+      "proposed_class": 3,
+      "plot": 32,
+      "spatial_group": 32,
+      "fold": 3
+    },
+    {
+      "row": 487,
+      "col": 404,
+      "proposed_class": 3,
+      "plot": 30,
+      "spatial_group": 30,
+      "fold": 1
+    },
+    {
+      "row": 487,
+      "col": 405,
+      "proposed_class": 3,
+      "plot": 30,
+      "spatial_group": 30,
+      "fold": 1
+    },
+    {
+      "row": 487,
+      "col": 406,
+      "proposed_class": 3,
+      "plot": 30,
+      "spatial_group": 30,
+      "fold": 1
+    },
+    {
+      "row": 487,
+      "col": 407,
+      "proposed_class": 3,
+      "plot": 30,
+      "spatial_group": 30,
+      "fold": 1
+    },
+    {
+      "row": 487,
+      "col": 408,
+      "proposed_class": 3,
+      "plot": 30,
+      "spatial_group": 30,
+      "fold": 1
+    },
+    {
+      "row": 488,
+      "col": 351,
+      "proposed_class": 3,
+      "plot": 32,
+      "spatial_group": 32,
+      "fold": 3
+    },
+    {
+      "row": 488,
+      "col": 352,
+      "proposed_class": 3,
+      "plot": 32,
+      "spatial_group": 32,
+      "fold": 3
+    },
+    {
+      "row": 488,
+      "col": 353,
+      "proposed_class": 3,
+      "plot": 32,
+      "spatial_group": 32,
+      "fold": 3
+    },
+    {
+      "row": 488,
+      "col": 354,
+      "proposed_class": 3,
+      "plot": 32,
+      "spatial_group": 32,
+      "fold": 3
+    },
+    {
+      "row": 488,
+      "col": 355,
+      "proposed_class": 3,
+      "plot": 32,
+      "spatial_group": 32,
+      "fold": 3
+    },
+    {
+      "row": 488,
+      "col": 404,
+      "proposed_class": 3,
+      "plot": 30,
+      "spatial_group": 30,
+      "fold": 1
+    },
+    {
+      "row": 488,
+      "col": 405,
+      "proposed_class": 3,
+      "plot": 30,
+      "spatial_group": 30,
+      "fold": 1
+    },
+    {
+      "row": 488,
+      "col": 406,
+      "proposed_class": 3,
+      "plot": 30,
+      "spatial_group": 30,
+      "fold": 1
+    },
+    {
+      "row": 488,
+      "col": 407,
+      "proposed_class": 3,
+      "plot": 30,
+      "spatial_group": 30,
+      "fold": 1
+    },
+    {
+      "row": 488,
+      "col": 408,
+      "proposed_class": 3,
+      "plot": 30,
+      "spatial_group": 30,
+      "fold": 1
+    },
+    {
+      "row": 489,
+      "col": 404,
+      "proposed_class": 3,
+      "plot": 30,
+      "spatial_group": 30,
+      "fold": 1
+    },
+    {
+      "row": 489,
+      "col": 405,
+      "proposed_class": 3,
+      "plot": 30,
+      "spatial_group": 30,
+      "fold": 1
+    },
+    {
+      "row": 489,
+      "col": 406,
+      "proposed_class": 3,
+      "plot": 30,
+      "spatial_group": 30,
+      "fold": 1
+    },
+    {
+      "row": 489,
+      "col": 407,
+      "proposed_class": 3,
+      "plot": 30,
+      "spatial_group": 30,
+      "fold": 1
+    },
+    {
+      "row": 489,
+      "col": 408,
+      "proposed_class": 3,
+      "plot": 30,
+      "spatial_group": 30,
+      "fold": 1
+    },
+    {
+      "row": 490,
+      "col": 404,
+      "proposed_class": 3,
+      "plot": 30,
+      "spatial_group": 30,
+      "fold": 1
+    },
+    {
+      "row": 490,
+      "col": 405,
+      "proposed_class": 3,
+      "plot": 30,
+      "spatial_group": 30,
+      "fold": 1
+    },
+    {
+      "row": 490,
+      "col": 406,
+      "proposed_class": 3,
+      "plot": 30,
+      "spatial_group": 30,
+      "fold": 1
+    },
+    {
+      "row": 490,
+      "col": 407,
+      "proposed_class": 3,
+      "plot": 30,
+      "spatial_group": 30,
+      "fold": 1
+    },
+    {
+      "row": 490,
+      "col": 408,
+      "proposed_class": 3,
+      "plot": 30,
+      "spatial_group": 30,
+      "fold": 1
+    },
+    {
+      "row": 526,
+      "col": 386,
+      "proposed_class": 3,
+      "plot": 27,
+      "spatial_group": 27,
+      "fold": 0
+    },
+    {
+      "row": 526,
+      "col": 387,
+      "proposed_class": 3,
+      "plot": 27,
+      "spatial_group": 27,
+      "fold": 0
+    },
+    {
+      "row": 526,
+      "col": 388,
+      "proposed_class": 3,
+      "plot": 27,
+      "spatial_group": 27,
+      "fold": 0
+    },
+    {
+      "row": 526,
+      "col": 389,
+      "proposed_class": 3,
+      "plot": 27,
+      "spatial_group": 27,
+      "fold": 0
+    },
+    {
+      "row": 526,
+      "col": 390,
+      "proposed_class": 3,
+      "plot": 27,
+      "spatial_group": 27,
+      "fold": 0
+    },
+    {
+      "row": 527,
+      "col": 386,
+      "proposed_class": 3,
+      "plot": 27,
+      "spatial_group": 27,
+      "fold": 0
+    },
+    {
+      "row": 527,
+      "col": 387,
+      "proposed_class": 3,
+      "plot": 27,
+      "spatial_group": 27,
+      "fold": 0
+    },
+    {
+      "row": 527,
+      "col": 388,
+      "proposed_class": 3,
+      "plot": 27,
+      "spatial_group": 27,
+      "fold": 0
+    },
+    {
+      "row": 527,
+      "col": 389,
+      "proposed_class": 3,
+      "plot": 27,
+      "spatial_group": 27,
+      "fold": 0
+    },
+    {
+      "row": 527,
+      "col": 390,
+      "proposed_class": 3,
+      "plot": 27,
+      "spatial_group": 27,
+      "fold": 0
+    },
+    {
+      "row": 527,
+      "col": 784,
+      "proposed_class": 3,
+      "plot": 26,
+      "spatial_group": 26,
+      "fold": 2
+    },
+    {
+      "row": 527,
+      "col": 785,
+      "proposed_class": 3,
+      "plot": 26,
+      "spatial_group": 26,
+      "fold": 2
+    },
+    {
+      "row": 527,
+      "col": 786,
+      "proposed_class": 3,
+      "plot": 26,
+      "spatial_group": 26,
+      "fold": 2
+    },
+    {
+      "row": 527,
+      "col": 787,
+      "proposed_class": 3,
+      "plot": 26,
+      "spatial_group": 26,
+      "fold": 2
+    },
+    {
+      "row": 527,
+      "col": 788,
+      "proposed_class": 3,
+      "plot": 26,
+      "spatial_group": 26,
+      "fold": 2
+    },
+    {
+      "row": 528,
+      "col": 386,
+      "proposed_class": 3,
+      "plot": 27,
+      "spatial_group": 27,
+      "fold": 0
+    },
+    {
+      "row": 528,
+      "col": 387,
+      "proposed_class": 3,
+      "plot": 27,
+      "spatial_group": 27,
+      "fold": 0
+    },
+    {
+      "row": 528,
+      "col": 388,
+      "proposed_class": 3,
+      "plot": 27,
+      "spatial_group": 27,
+      "fold": 0
+    },
+    {
+      "row": 528,
+      "col": 389,
+      "proposed_class": 3,
+      "plot": 27,
+      "spatial_group": 27,
+      "fold": 0
+    },
+    {
+      "row": 528,
+      "col": 390,
+      "proposed_class": 3,
+      "plot": 27,
+      "spatial_group": 27,
+      "fold": 0
+    },
+    {
+      "row": 528,
+      "col": 784,
+      "proposed_class": 3,
+      "plot": 26,
+      "spatial_group": 26,
+      "fold": 2
+    },
+    {
+      "row": 528,
+      "col": 785,
+      "proposed_class": 3,
+      "plot": 26,
+      "spatial_group": 26,
+      "fold": 2
+    },
+    {
+      "row": 528,
+      "col": 786,
+      "proposed_class": 3,
+      "plot": 26,
+      "spatial_group": 26,
+      "fold": 2
+    },
+    {
+      "row": 528,
+      "col": 787,
+      "proposed_class": 3,
+      "plot": 26,
+      "spatial_group": 26,
+      "fold": 2
+    },
+    {
+      "row": 528,
+      "col": 788,
+      "proposed_class": 3,
+      "plot": 26,
+      "spatial_group": 26,
+      "fold": 2
+    },
+    {
+      "row": 529,
+      "col": 386,
+      "proposed_class": 3,
+      "plot": 27,
+      "spatial_group": 27,
+      "fold": 0
+    },
+    {
+      "row": 529,
+      "col": 387,
+      "proposed_class": 3,
+      "plot": 27,
+      "spatial_group": 27,
+      "fold": 0
+    },
+    {
+      "row": 529,
+      "col": 388,
+      "proposed_class": 3,
+      "plot": 27,
+      "spatial_group": 27,
+      "fold": 0
+    },
+    {
+      "row": 529,
+      "col": 389,
+      "proposed_class": 3,
+      "plot": 27,
+      "spatial_group": 27,
+      "fold": 0
+    },
+    {
+      "row": 529,
+      "col": 390,
+      "proposed_class": 3,
+      "plot": 27,
+      "spatial_group": 27,
+      "fold": 0
+    },
+    {
+      "row": 529,
+      "col": 784,
+      "proposed_class": 3,
+      "plot": 26,
+      "spatial_group": 26,
+      "fold": 2
+    },
+    {
+      "row": 529,
+      "col": 785,
+      "proposed_class": 3,
+      "plot": 26,
+      "spatial_group": 26,
+      "fold": 2
+    },
+    {
+      "row": 529,
+      "col": 786,
+      "proposed_class": 3,
+      "plot": 26,
+      "spatial_group": 26,
+      "fold": 2
+    },
+    {
+      "row": 529,
+      "col": 787,
+      "proposed_class": 3,
+      "plot": 26,
+      "spatial_group": 26,
+      "fold": 2
+    },
+    {
+      "row": 529,
+      "col": 788,
+      "proposed_class": 3,
+      "plot": 26,
+      "spatial_group": 26,
+      "fold": 2
+    },
+    {
+      "row": 530,
+      "col": 386,
+      "proposed_class": 3,
+      "plot": 27,
+      "spatial_group": 27,
+      "fold": 0
+    },
+    {
+      "row": 530,
+      "col": 387,
+      "proposed_class": 3,
+      "plot": 27,
+      "spatial_group": 27,
+      "fold": 0
+    },
+    {
+      "row": 530,
+      "col": 388,
+      "proposed_class": 3,
+      "plot": 27,
+      "spatial_group": 27,
+      "fold": 0
+    },
+    {
+      "row": 530,
+      "col": 389,
+      "proposed_class": 3,
+      "plot": 27,
+      "spatial_group": 27,
+      "fold": 0
+    },
+    {
+      "row": 530,
+      "col": 390,
+      "proposed_class": 3,
+      "plot": 27,
+      "spatial_group": 27,
+      "fold": 0
+    },
+    {
+      "row": 530,
+      "col": 784,
+      "proposed_class": 3,
+      "plot": 26,
+      "spatial_group": 26,
+      "fold": 2
+    },
+    {
+      "row": 530,
+      "col": 785,
+      "proposed_class": 3,
+      "plot": 26,
+      "spatial_group": 26,
+      "fold": 2
+    },
+    {
+      "row": 530,
+      "col": 786,
+      "proposed_class": 3,
+      "plot": 26,
+      "spatial_group": 26,
+      "fold": 2
+    },
+    {
+      "row": 530,
+      "col": 787,
+      "proposed_class": 3,
+      "plot": 26,
+      "spatial_group": 26,
+      "fold": 2
+    },
+    {
+      "row": 530,
+      "col": 788,
+      "proposed_class": 3,
+      "plot": 26,
+      "spatial_group": 26,
+      "fold": 2
+    },
+    {
+      "row": 531,
+      "col": 784,
+      "proposed_class": 3,
+      "plot": 26,
+      "spatial_group": 26,
+      "fold": 2
+    },
+    {
+      "row": 531,
+      "col": 785,
+      "proposed_class": 3,
+      "plot": 26,
+      "spatial_group": 26,
+      "fold": 2
+    },
+    {
+      "row": 531,
+      "col": 786,
+      "proposed_class": 3,
+      "plot": 26,
+      "spatial_group": 26,
+      "fold": 2
+    },
+    {
+      "row": 531,
+      "col": 787,
+      "proposed_class": 3,
+      "plot": 26,
+      "spatial_group": 26,
+      "fold": 2
+    },
+    {
+      "row": 531,
+      "col": 788,
+      "proposed_class": 3,
+      "plot": 26,
+      "spatial_group": 26,
+      "fold": 2
+    },
+    {
+      "row": 641,
+      "col": 629,
+      "proposed_class": 2,
+      "plot": 19,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 641,
+      "col": 630,
+      "proposed_class": 2,
+      "plot": 19,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 641,
+      "col": 631,
+      "proposed_class": 2,
+      "plot": 19,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 641,
+      "col": 632,
+      "proposed_class": 2,
+      "plot": 19,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 641,
+      "col": 633,
+      "proposed_class": 2,
+      "plot": 19,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 642,
+      "col": 629,
+      "proposed_class": 2,
+      "plot": 19,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 642,
+      "col": 630,
+      "proposed_class": 2,
+      "plot": 19,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 642,
+      "col": 631,
+      "proposed_class": 2,
+      "plot": 19,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 642,
+      "col": 632,
+      "proposed_class": 2,
+      "plot": 19,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 642,
+      "col": 633,
+      "proposed_class": 2,
+      "plot": 19,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 643,
+      "col": 629,
+      "proposed_class": 2,
+      "plot": 19,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 643,
+      "col": 630,
+      "proposed_class": 2,
+      "plot": 19,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 643,
+      "col": 631,
+      "proposed_class": 2,
+      "plot": 19,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 643,
+      "col": 632,
+      "proposed_class": 2,
+      "plot": 19,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 643,
+      "col": 633,
+      "proposed_class": 2,
+      "plot": 19,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 644,
+      "col": 629,
+      "proposed_class": 2,
+      "plot": 19,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 644,
+      "col": 630,
+      "proposed_class": 2,
+      "plot": 19,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 644,
+      "col": 631,
+      "proposed_class": 2,
+      "plot": 19,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 644,
+      "col": 632,
+      "proposed_class": 2,
+      "plot": 19,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 644,
+      "col": 633,
+      "proposed_class": 2,
+      "plot": 19,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 645,
+      "col": 629,
+      "proposed_class": 2,
+      "plot": 19,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 645,
+      "col": 630,
+      "proposed_class": 2,
+      "plot": 19,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 645,
+      "col": 631,
+      "proposed_class": 2,
+      "plot": 19,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 645,
+      "col": 632,
+      "proposed_class": 2,
+      "plot": 19,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 645,
+      "col": 633,
+      "proposed_class": 2,
+      "plot": 19,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 684,
+      "col": 554,
+      "proposed_class": 3,
+      "plot": 28,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 684,
+      "col": 555,
+      "proposed_class": 3,
+      "plot": 28,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 684,
+      "col": 556,
+      "proposed_class": 3,
+      "plot": 28,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 684,
+      "col": 557,
+      "proposed_class": 3,
+      "plot": 28,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 684,
+      "col": 558,
+      "proposed_class": 3,
+      "plot": 28,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 685,
+      "col": 554,
+      "proposed_class": 3,
+      "plot": 28,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 685,
+      "col": 555,
+      "proposed_class": 3,
+      "plot": 28,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 685,
+      "col": 556,
+      "proposed_class": 3,
+      "plot": 28,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 685,
+      "col": 557,
+      "proposed_class": 3,
+      "plot": 28,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 685,
+      "col": 558,
+      "proposed_class": 3,
+      "plot": 28,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 686,
+      "col": 554,
+      "proposed_class": 3,
+      "plot": 28,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 686,
+      "col": 555,
+      "proposed_class": 3,
+      "plot": 28,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 686,
+      "col": 556,
+      "proposed_class": 3,
+      "plot": 28,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 686,
+      "col": 557,
+      "proposed_class": 3,
+      "plot": 28,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 686,
+      "col": 558,
+      "proposed_class": 3,
+      "plot": 28,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 687,
+      "col": 554,
+      "proposed_class": 3,
+      "plot": 28,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 687,
+      "col": 555,
+      "proposed_class": 3,
+      "plot": 28,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 687,
+      "col": 556,
+      "proposed_class": 3,
+      "plot": 28,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 687,
+      "col": 557,
+      "proposed_class": 3,
+      "plot": 28,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 687,
+      "col": 558,
+      "proposed_class": 3,
+      "plot": 28,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 688,
+      "col": 554,
+      "proposed_class": 3,
+      "plot": 28,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 688,
+      "col": 555,
+      "proposed_class": 3,
+      "plot": 28,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 688,
+      "col": 556,
+      "proposed_class": 3,
+      "plot": 28,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 688,
+      "col": 557,
+      "proposed_class": 3,
+      "plot": 28,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 688,
+      "col": 558,
+      "proposed_class": 3,
+      "plot": 28,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 695,
+      "col": 649,
+      "proposed_class": 2,
+      "plot": 24,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 695,
+      "col": 650,
+      "proposed_class": 2,
+      "plot": 24,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 695,
+      "col": 651,
+      "proposed_class": 2,
+      "plot": 24,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 695,
+      "col": 652,
+      "proposed_class": 2,
+      "plot": 24,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 695,
+      "col": 653,
+      "proposed_class": 2,
+      "plot": 24,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 696,
+      "col": 649,
+      "proposed_class": 2,
+      "plot": 24,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 696,
+      "col": 650,
+      "proposed_class": 2,
+      "plot": 24,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 696,
+      "col": 651,
+      "proposed_class": 2,
+      "plot": 24,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 696,
+      "col": 652,
+      "proposed_class": 2,
+      "plot": 24,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 696,
+      "col": 653,
+      "proposed_class": 2,
+      "plot": 24,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 697,
+      "col": 649,
+      "proposed_class": 2,
+      "plot": 24,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 697,
+      "col": 650,
+      "proposed_class": 2,
+      "plot": 24,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 697,
+      "col": 651,
+      "proposed_class": 2,
+      "plot": 24,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 697,
+      "col": 652,
+      "proposed_class": 2,
+      "plot": 24,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 697,
+      "col": 653,
+      "proposed_class": 2,
+      "plot": 24,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 698,
+      "col": 649,
+      "proposed_class": 2,
+      "plot": 24,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 698,
+      "col": 650,
+      "proposed_class": 2,
+      "plot": 24,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 698,
+      "col": 651,
+      "proposed_class": 2,
+      "plot": 24,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 698,
+      "col": 652,
+      "proposed_class": 2,
+      "plot": 24,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 698,
+      "col": 653,
+      "proposed_class": 2,
+      "plot": 24,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 699,
+      "col": 649,
+      "proposed_class": 2,
+      "plot": 24,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 699,
+      "col": 650,
+      "proposed_class": 2,
+      "plot": 24,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 699,
+      "col": 651,
+      "proposed_class": 2,
+      "plot": 24,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 699,
+      "col": 652,
+      "proposed_class": 2,
+      "plot": 24,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 699,
+      "col": 653,
+      "proposed_class": 2,
+      "plot": 24,
+      "spatial_group": 19,
+      "fold": 1
+    },
+    {
+      "row": 760,
+      "col": 560,
+      "proposed_class": 3,
+      "plot": 31,
+      "spatial_group": 31,
+      "fold": 2
+    },
+    {
+      "row": 760,
+      "col": 561,
+      "proposed_class": 3,
+      "plot": 31,
+      "spatial_group": 31,
+      "fold": 2
+    },
+    {
+      "row": 760,
+      "col": 562,
+      "proposed_class": 3,
+      "plot": 31,
+      "spatial_group": 31,
+      "fold": 2
+    },
+    {
+      "row": 760,
+      "col": 563,
+      "proposed_class": 3,
+      "plot": 31,
+      "spatial_group": 31,
+      "fold": 2
+    },
+    {
+      "row": 760,
+      "col": 564,
+      "proposed_class": 3,
+      "plot": 31,
+      "spatial_group": 31,
+      "fold": 2
+    },
+    {
+      "row": 761,
+      "col": 560,
+      "proposed_class": 3,
+      "plot": 31,
+      "spatial_group": 31,
+      "fold": 2
+    },
+    {
+      "row": 761,
+      "col": 561,
+      "proposed_class": 3,
+      "plot": 31,
+      "spatial_group": 31,
+      "fold": 2
+    },
+    {
+      "row": 761,
+      "col": 562,
+      "proposed_class": 3,
+      "plot": 31,
+      "spatial_group": 31,
+      "fold": 2
+    },
+    {
+      "row": 761,
+      "col": 563,
+      "proposed_class": 3,
+      "plot": 31,
+      "spatial_group": 31,
+      "fold": 2
+    },
+    {
+      "row": 761,
+      "col": 564,
+      "proposed_class": 3,
+      "plot": 31,
+      "spatial_group": 31,
+      "fold": 2
+    },
+    {
+      "row": 762,
+      "col": 560,
+      "proposed_class": 3,
+      "plot": 31,
+      "spatial_group": 31,
+      "fold": 2
+    },
+    {
+      "row": 762,
+      "col": 561,
+      "proposed_class": 3,
+      "plot": 31,
+      "spatial_group": 31,
+      "fold": 2
+    },
+    {
+      "row": 762,
+      "col": 562,
+      "proposed_class": 3,
+      "plot": 31,
+      "spatial_group": 31,
+      "fold": 2
+    },
+    {
+      "row": 762,
+      "col": 563,
+      "proposed_class": 3,
+      "plot": 31,
+      "spatial_group": 31,
+      "fold": 2
+    },
+    {
+      "row": 762,
+      "col": 564,
+      "proposed_class": 3,
+      "plot": 31,
+      "spatial_group": 31,
+      "fold": 2
+    },
+    {
+      "row": 763,
+      "col": 560,
+      "proposed_class": 3,
+      "plot": 31,
+      "spatial_group": 31,
+      "fold": 2
+    },
+    {
+      "row": 763,
+      "col": 561,
+      "proposed_class": 3,
+      "plot": 31,
+      "spatial_group": 31,
+      "fold": 2
+    },
+    {
+      "row": 763,
+      "col": 562,
+      "proposed_class": 3,
+      "plot": 31,
+      "spatial_group": 31,
+      "fold": 2
+    },
+    {
+      "row": 763,
+      "col": 563,
+      "proposed_class": 3,
+      "plot": 31,
+      "spatial_group": 31,
+      "fold": 2
+    },
+    {
+      "row": 763,
+      "col": 564,
+      "proposed_class": 3,
+      "plot": 31,
+      "spatial_group": 31,
+      "fold": 2
+    },
+    {
+      "row": 764,
+      "col": 560,
+      "proposed_class": 3,
+      "plot": 31,
+      "spatial_group": 31,
+      "fold": 2
+    },
+    {
+      "row": 764,
+      "col": 561,
+      "proposed_class": 3,
+      "plot": 31,
+      "spatial_group": 31,
+      "fold": 2
+    },
+    {
+      "row": 764,
+      "col": 562,
+      "proposed_class": 3,
+      "plot": 31,
+      "spatial_group": 31,
+      "fold": 2
+    },
+    {
+      "row": 764,
+      "col": 563,
+      "proposed_class": 3,
+      "plot": 31,
+      "spatial_group": 31,
+      "fold": 2
+    },
+    {
+      "row": 764,
+      "col": 564,
+      "proposed_class": 3,
+      "plot": 31,
+      "spatial_group": 31,
+      "fold": 2
+    },
+    {
+      "row": 778,
+      "col": 536,
+      "proposed_class": 3,
+      "plot": 29,
+      "spatial_group": 29,
+      "fold": 0
+    },
+    {
+      "row": 778,
+      "col": 537,
+      "proposed_class": 3,
+      "plot": 29,
+      "spatial_group": 29,
+      "fold": 0
+    },
+    {
+      "row": 778,
+      "col": 538,
+      "proposed_class": 3,
+      "plot": 29,
+      "spatial_group": 29,
+      "fold": 0
+    },
+    {
+      "row": 778,
+      "col": 539,
+      "proposed_class": 3,
+      "plot": 29,
+      "spatial_group": 29,
+      "fold": 0
+    },
+    {
+      "row": 778,
+      "col": 540,
+      "proposed_class": 3,
+      "plot": 29,
+      "spatial_group": 29,
+      "fold": 0
+    },
+    {
+      "row": 779,
+      "col": 536,
+      "proposed_class": 3,
+      "plot": 29,
+      "spatial_group": 29,
+      "fold": 0
+    },
+    {
+      "row": 779,
+      "col": 537,
+      "proposed_class": 3,
+      "plot": 29,
+      "spatial_group": 29,
+      "fold": 0
+    },
+    {
+      "row": 779,
+      "col": 538,
+      "proposed_class": 3,
+      "plot": 29,
+      "spatial_group": 29,
+      "fold": 0
+    },
+    {
+      "row": 779,
+      "col": 539,
+      "proposed_class": 3,
+      "plot": 29,
+      "spatial_group": 29,
+      "fold": 0
+    },
+    {
+      "row": 779,
+      "col": 540,
+      "proposed_class": 3,
+      "plot": 29,
+      "spatial_group": 29,
+      "fold": 0
+    },
+    {
+      "row": 780,
+      "col": 536,
+      "proposed_class": 3,
+      "plot": 29,
+      "spatial_group": 29,
+      "fold": 0
+    },
+    {
+      "row": 780,
+      "col": 537,
+      "proposed_class": 3,
+      "plot": 29,
+      "spatial_group": 29,
+      "fold": 0
+    },
+    {
+      "row": 780,
+      "col": 538,
+      "proposed_class": 3,
+      "plot": 29,
+      "spatial_group": 29,
+      "fold": 0
+    },
+    {
+      "row": 780,
+      "col": 539,
+      "proposed_class": 3,
+      "plot": 29,
+      "spatial_group": 29,
+      "fold": 0
+    },
+    {
+      "row": 780,
+      "col": 540,
+      "proposed_class": 3,
+      "plot": 29,
+      "spatial_group": 29,
+      "fold": 0
+    },
+    {
+      "row": 781,
+      "col": 536,
+      "proposed_class": 3,
+      "plot": 29,
+      "spatial_group": 29,
+      "fold": 0
+    },
+    {
+      "row": 781,
+      "col": 537,
+      "proposed_class": 3,
+      "plot": 29,
+      "spatial_group": 29,
+      "fold": 0
+    },
+    {
+      "row": 781,
+      "col": 538,
+      "proposed_class": 3,
+      "plot": 29,
+      "spatial_group": 29,
+      "fold": 0
+    },
+    {
+      "row": 781,
+      "col": 539,
+      "proposed_class": 3,
+      "plot": 29,
+      "spatial_group": 29,
+      "fold": 0
+    },
+    {
+      "row": 781,
+      "col": 540,
+      "proposed_class": 3,
+      "plot": 29,
+      "spatial_group": 29,
+      "fold": 0
+    },
+    {
+      "row": 782,
+      "col": 536,
+      "proposed_class": 3,
+      "plot": 29,
+      "spatial_group": 29,
+      "fold": 0
+    },
+    {
+      "row": 782,
+      "col": 537,
+      "proposed_class": 3,
+      "plot": 29,
+      "spatial_group": 29,
+      "fold": 0
+    },
+    {
+      "row": 782,
+      "col": 538,
+      "proposed_class": 3,
+      "plot": 29,
+      "spatial_group": 29,
+      "fold": 0
+    },
+    {
+      "row": 782,
+      "col": 539,
+      "proposed_class": 3,
+      "plot": 29,
+      "spatial_group": 29,
+      "fold": 0
+    },
+    {
+      "row": 782,
+      "col": 540,
+      "proposed_class": 3,
+      "plot": 29,
+      "spatial_group": 29,
+      "fold": 0
+    },
+    {
+      "row": 786,
+      "col": 427,
+      "proposed_class": 0,
+      "plot": 8,
+      "spatial_group": 8,
+      "fold": 0
+    },
+    {
+      "row": 786,
+      "col": 428,
+      "proposed_class": 0,
+      "plot": 8,
+      "spatial_group": 8,
+      "fold": 0
+    },
+    {
+      "row": 786,
+      "col": 429,
+      "proposed_class": 0,
+      "plot": 8,
+      "spatial_group": 8,
+      "fold": 0
+    },
+    {
+      "row": 786,
+      "col": 430,
+      "proposed_class": 0,
+      "plot": 8,
+      "spatial_group": 8,
+      "fold": 0
+    },
+    {
+      "row": 786,
+      "col": 431,
+      "proposed_class": 0,
+      "plot": 8,
+      "spatial_group": 8,
+      "fold": 0
+    },
+    {
+      "row": 787,
+      "col": 427,
+      "proposed_class": 0,
+      "plot": 8,
+      "spatial_group": 8,
+      "fold": 0
+    },
+    {
+      "row": 787,
+      "col": 428,
+      "proposed_class": 0,
+      "plot": 8,
+      "spatial_group": 8,
+      "fold": 0
+    },
+    {
+      "row": 787,
+      "col": 429,
+      "proposed_class": 0,
+      "plot": 8,
+      "spatial_group": 8,
+      "fold": 0
+    },
+    {
+      "row": 787,
+      "col": 430,
+      "proposed_class": 0,
+      "plot": 8,
+      "spatial_group": 8,
+      "fold": 0
+    },
+    {
+      "row": 787,
+      "col": 431,
+      "proposed_class": 0,
+      "plot": 8,
+      "spatial_group": 8,
+      "fold": 0
+    },
+    {
+      "row": 788,
+      "col": 427,
+      "proposed_class": 0,
+      "plot": 8,
+      "spatial_group": 8,
+      "fold": 0
+    },
+    {
+      "row": 788,
+      "col": 428,
+      "proposed_class": 0,
+      "plot": 8,
+      "spatial_group": 8,
+      "fold": 0
+    },
+    {
+      "row": 788,
+      "col": 429,
+      "proposed_class": 0,
+      "plot": 8,
+      "spatial_group": 8,
+      "fold": 0
+    },
+    {
+      "row": 788,
+      "col": 430,
+      "proposed_class": 0,
+      "plot": 8,
+      "spatial_group": 8,
+      "fold": 0
+    },
+    {
+      "row": 788,
+      "col": 431,
+      "proposed_class": 0,
+      "plot": 8,
+      "spatial_group": 8,
+      "fold": 0
+    },
+    {
+      "row": 789,
+      "col": 427,
+      "proposed_class": 0,
+      "plot": 8,
+      "spatial_group": 8,
+      "fold": 0
+    },
+    {
+      "row": 789,
+      "col": 428,
+      "proposed_class": 0,
+      "plot": 8,
+      "spatial_group": 8,
+      "fold": 0
+    },
+    {
+      "row": 789,
+      "col": 429,
+      "proposed_class": 0,
+      "plot": 8,
+      "spatial_group": 8,
+      "fold": 0
+    },
+    {
+      "row": 789,
+      "col": 430,
+      "proposed_class": 0,
+      "plot": 8,
+      "spatial_group": 8,
+      "fold": 0
+    },
+    {
+      "row": 789,
+      "col": 431,
+      "proposed_class": 0,
+      "plot": 8,
+      "spatial_group": 8,
+      "fold": 0
+    },
+    {
+      "row": 790,
+      "col": 427,
+      "proposed_class": 0,
+      "plot": 8,
+      "spatial_group": 8,
+      "fold": 0
+    },
+    {
+      "row": 790,
+      "col": 428,
+      "proposed_class": 0,
+      "plot": 8,
+      "spatial_group": 8,
+      "fold": 0
+    },
+    {
+      "row": 790,
+      "col": 429,
+      "proposed_class": 0,
+      "plot": 8,
+      "spatial_group": 8,
+      "fold": 0
+    },
+    {
+      "row": 790,
+      "col": 430,
+      "proposed_class": 0,
+      "plot": 8,
+      "spatial_group": 8,
+      "fold": 0
+    },
+    {
+      "row": 790,
+      "col": 431,
+      "proposed_class": 0,
+      "plot": 8,
+      "spatial_group": 8,
+      "fold": 0
+    },
+    {
+      "row": 825,
+      "col": 497,
+      "proposed_class": 2,
+      "plot": 22,
+      "spatial_group": 22,
+      "fold": 2
+    },
+    {
+      "row": 825,
+      "col": 498,
+      "proposed_class": 2,
+      "plot": 22,
+      "spatial_group": 22,
+      "fold": 2
+    },
+    {
+      "row": 825,
+      "col": 499,
+      "proposed_class": 2,
+      "plot": 22,
+      "spatial_group": 22,
+      "fold": 2
+    },
+    {
+      "row": 825,
+      "col": 500,
+      "proposed_class": 2,
+      "plot": 22,
+      "spatial_group": 22,
+      "fold": 2
+    },
+    {
+      "row": 825,
+      "col": 501,
+      "proposed_class": 2,
+      "plot": 22,
+      "spatial_group": 22,
+      "fold": 2
+    },
+    {
+      "row": 826,
+      "col": 497,
+      "proposed_class": 2,
+      "plot": 22,
+      "spatial_group": 22,
+      "fold": 2
+    },
+    {
+      "row": 826,
+      "col": 498,
+      "proposed_class": 2,
+      "plot": 22,
+      "spatial_group": 22,
+      "fold": 2
+    },
+    {
+      "row": 826,
+      "col": 499,
+      "proposed_class": 2,
+      "plot": 22,
+      "spatial_group": 22,
+      "fold": 2
+    },
+    {
+      "row": 826,
+      "col": 500,
+      "proposed_class": 2,
+      "plot": 22,
+      "spatial_group": 22,
+      "fold": 2
+    },
+    {
+      "row": 826,
+      "col": 501,
+      "proposed_class": 2,
+      "plot": 22,
+      "spatial_group": 22,
+      "fold": 2
+    },
+    {
+      "row": 827,
+      "col": 497,
+      "proposed_class": 2,
+      "plot": 22,
+      "spatial_group": 22,
+      "fold": 2
+    },
+    {
+      "row": 827,
+      "col": 498,
+      "proposed_class": 2,
+      "plot": 22,
+      "spatial_group": 22,
+      "fold": 2
+    },
+    {
+      "row": 827,
+      "col": 499,
+      "proposed_class": 2,
+      "plot": 22,
+      "spatial_group": 22,
+      "fold": 2
+    },
+    {
+      "row": 827,
+      "col": 500,
+      "proposed_class": 2,
+      "plot": 22,
+      "spatial_group": 22,
+      "fold": 2
+    },
+    {
+      "row": 827,
+      "col": 501,
+      "proposed_class": 2,
+      "plot": 22,
+      "spatial_group": 22,
+      "fold": 2
+    },
+    {
+      "row": 828,
+      "col": 497,
+      "proposed_class": 2,
+      "plot": 22,
+      "spatial_group": 22,
+      "fold": 2
+    },
+    {
+      "row": 828,
+      "col": 498,
+      "proposed_class": 2,
+      "plot": 22,
+      "spatial_group": 22,
+      "fold": 2
+    },
+    {
+      "row": 828,
+      "col": 499,
+      "proposed_class": 2,
+      "plot": 22,
+      "spatial_group": 22,
+      "fold": 2
+    },
+    {
+      "row": 828,
+      "col": 500,
+      "proposed_class": 2,
+      "plot": 22,
+      "spatial_group": 22,
+      "fold": 2
+    },
+    {
+      "row": 828,
+      "col": 501,
+      "proposed_class": 2,
+      "plot": 22,
+      "spatial_group": 22,
+      "fold": 2
+    },
+    {
+      "row": 829,
+      "col": 497,
+      "proposed_class": 2,
+      "plot": 22,
+      "spatial_group": 22,
+      "fold": 2
+    },
+    {
+      "row": 829,
+      "col": 498,
+      "proposed_class": 2,
+      "plot": 22,
+      "spatial_group": 22,
+      "fold": 2
+    },
+    {
+      "row": 829,
+      "col": 499,
+      "proposed_class": 2,
+      "plot": 22,
+      "spatial_group": 22,
+      "fold": 2
+    },
+    {
+      "row": 829,
+      "col": 500,
+      "proposed_class": 2,
+      "plot": 22,
+      "spatial_group": 22,
+      "fold": 2
+    },
+    {
+      "row": 829,
+      "col": 501,
+      "proposed_class": 2,
+      "plot": 22,
+      "spatial_group": 22,
+      "fold": 2
+    },
+    {
+      "row": 833,
+      "col": 953,
+      "proposed_class": 2,
+      "plot": 21,
+      "spatial_group": 21,
+      "fold": 3
+    },
+    {
+      "row": 833,
+      "col": 954,
+      "proposed_class": 2,
+      "plot": 21,
+      "spatial_group": 21,
+      "fold": 3
+    },
+    {
+      "row": 833,
+      "col": 955,
+      "proposed_class": 2,
+      "plot": 21,
+      "spatial_group": 21,
+      "fold": 3
+    },
+    {
+      "row": 833,
+      "col": 956,
+      "proposed_class": 2,
+      "plot": 21,
+      "spatial_group": 21,
+      "fold": 3
+    },
+    {
+      "row": 833,
+      "col": 957,
+      "proposed_class": 2,
+      "plot": 21,
+      "spatial_group": 21,
+      "fold": 3
+    },
+    {
+      "row": 834,
+      "col": 953,
+      "proposed_class": 2,
+      "plot": 21,
+      "spatial_group": 21,
+      "fold": 3
+    },
+    {
+      "row": 834,
+      "col": 954,
+      "proposed_class": 2,
+      "plot": 21,
+      "spatial_group": 21,
+      "fold": 3
+    },
+    {
+      "row": 834,
+      "col": 955,
+      "proposed_class": 2,
+      "plot": 21,
+      "spatial_group": 21,
+      "fold": 3
+    },
+    {
+      "row": 834,
+      "col": 956,
+      "proposed_class": 2,
+      "plot": 21,
+      "spatial_group": 21,
+      "fold": 3
+    },
+    {
+      "row": 834,
+      "col": 957,
+      "proposed_class": 2,
+      "plot": 21,
+      "spatial_group": 21,
+      "fold": 3
+    },
+    {
+      "row": 835,
+      "col": 953,
+      "proposed_class": 2,
+      "plot": 21,
+      "spatial_group": 21,
+      "fold": 3
+    },
+    {
+      "row": 835,
+      "col": 954,
+      "proposed_class": 2,
+      "plot": 21,
+      "spatial_group": 21,
+      "fold": 3
+    },
+    {
+      "row": 835,
+      "col": 955,
+      "proposed_class": 2,
+      "plot": 21,
+      "spatial_group": 21,
+      "fold": 3
+    },
+    {
+      "row": 835,
+      "col": 956,
+      "proposed_class": 2,
+      "plot": 21,
+      "spatial_group": 21,
+      "fold": 3
+    },
+    {
+      "row": 835,
+      "col": 957,
+      "proposed_class": 2,
+      "plot": 21,
+      "spatial_group": 21,
+      "fold": 3
+    },
+    {
+      "row": 836,
+      "col": 953,
+      "proposed_class": 2,
+      "plot": 21,
+      "spatial_group": 21,
+      "fold": 3
+    },
+    {
+      "row": 836,
+      "col": 954,
+      "proposed_class": 2,
+      "plot": 21,
+      "spatial_group": 21,
+      "fold": 3
+    },
+    {
+      "row": 836,
+      "col": 955,
+      "proposed_class": 2,
+      "plot": 21,
+      "spatial_group": 21,
+      "fold": 3
+    },
+    {
+      "row": 836,
+      "col": 956,
+      "proposed_class": 2,
+      "plot": 21,
+      "spatial_group": 21,
+      "fold": 3
+    },
+    {
+      "row": 836,
+      "col": 957,
+      "proposed_class": 2,
+      "plot": 21,
+      "spatial_group": 21,
+      "fold": 3
+    },
+    {
+      "row": 837,
+      "col": 953,
+      "proposed_class": 2,
+      "plot": 21,
+      "spatial_group": 21,
+      "fold": 3
+    },
+    {
+      "row": 837,
+      "col": 954,
+      "proposed_class": 2,
+      "plot": 21,
+      "spatial_group": 21,
+      "fold": 3
+    },
+    {
+      "row": 837,
+      "col": 955,
+      "proposed_class": 2,
+      "plot": 21,
+      "spatial_group": 21,
+      "fold": 3
+    },
+    {
+      "row": 837,
+      "col": 956,
+      "proposed_class": 2,
+      "plot": 21,
+      "spatial_group": 21,
+      "fold": 3
+    },
+    {
+      "row": 837,
+      "col": 957,
+      "proposed_class": 2,
+      "plot": 21,
+      "spatial_group": 21,
+      "fold": 3
+    },
+    {
+      "row": 857,
+      "col": 448,
+      "proposed_class": 2,
+      "plot": 17,
+      "spatial_group": 17,
+      "fold": 0
+    },
+    {
+      "row": 857,
+      "col": 449,
+      "proposed_class": 2,
+      "plot": 17,
+      "spatial_group": 17,
+      "fold": 0
+    },
+    {
+      "row": 857,
+      "col": 450,
+      "proposed_class": 2,
+      "plot": 17,
+      "spatial_group": 17,
+      "fold": 0
+    },
+    {
+      "row": 857,
+      "col": 451,
+      "proposed_class": 2,
+      "plot": 17,
+      "spatial_group": 17,
+      "fold": 0
+    },
+    {
+      "row": 857,
+      "col": 452,
+      "proposed_class": 2,
+      "plot": 17,
+      "spatial_group": 17,
+      "fold": 0
+    },
+    {
+      "row": 858,
+      "col": 448,
+      "proposed_class": 2,
+      "plot": 17,
+      "spatial_group": 17,
+      "fold": 0
+    },
+    {
+      "row": 858,
+      "col": 449,
+      "proposed_class": 2,
+      "plot": 17,
+      "spatial_group": 17,
+      "fold": 0
+    },
+    {
+      "row": 858,
+      "col": 450,
+      "proposed_class": 2,
+      "plot": 17,
+      "spatial_group": 17,
+      "fold": 0
+    },
+    {
+      "row": 858,
+      "col": 451,
+      "proposed_class": 2,
+      "plot": 17,
+      "spatial_group": 17,
+      "fold": 0
+    },
+    {
+      "row": 858,
+      "col": 452,
+      "proposed_class": 2,
+      "plot": 17,
+      "spatial_group": 17,
+      "fold": 0
+    },
+    {
+      "row": 859,
+      "col": 448,
+      "proposed_class": 2,
+      "plot": 17,
+      "spatial_group": 17,
+      "fold": 0
+    },
+    {
+      "row": 859,
+      "col": 449,
+      "proposed_class": 2,
+      "plot": 17,
+      "spatial_group": 17,
+      "fold": 0
+    },
+    {
+      "row": 859,
+      "col": 450,
+      "proposed_class": 2,
+      "plot": 17,
+      "spatial_group": 17,
+      "fold": 0
+    },
+    {
+      "row": 859,
+      "col": 451,
+      "proposed_class": 2,
+      "plot": 17,
+      "spatial_group": 17,
+      "fold": 0
+    },
+    {
+      "row": 859,
+      "col": 452,
+      "proposed_class": 2,
+      "plot": 17,
+      "spatial_group": 17,
+      "fold": 0
+    },
+    {
+      "row": 860,
+      "col": 448,
+      "proposed_class": 2,
+      "plot": 17,
+      "spatial_group": 17,
+      "fold": 0
+    },
+    {
+      "row": 860,
+      "col": 449,
+      "proposed_class": 2,
+      "plot": 17,
+      "spatial_group": 17,
+      "fold": 0
+    },
+    {
+      "row": 860,
+      "col": 450,
+      "proposed_class": 2,
+      "plot": 17,
+      "spatial_group": 17,
+      "fold": 0
+    },
+    {
+      "row": 860,
+      "col": 451,
+      "proposed_class": 2,
+      "plot": 17,
+      "spatial_group": 17,
+      "fold": 0
+    },
+    {
+      "row": 860,
+      "col": 452,
+      "proposed_class": 2,
+      "plot": 17,
+      "spatial_group": 17,
+      "fold": 0
+    },
+    {
+      "row": 861,
+      "col": 448,
+      "proposed_class": 2,
+      "plot": 17,
+      "spatial_group": 17,
+      "fold": 0
+    },
+    {
+      "row": 861,
+      "col": 449,
+      "proposed_class": 2,
+      "plot": 17,
+      "spatial_group": 17,
+      "fold": 0
+    },
+    {
+      "row": 861,
+      "col": 450,
+      "proposed_class": 2,
+      "plot": 17,
+      "spatial_group": 17,
+      "fold": 0
+    },
+    {
+      "row": 861,
+      "col": 451,
+      "proposed_class": 2,
+      "plot": 17,
+      "spatial_group": 17,
+      "fold": 0
+    },
+    {
+      "row": 861,
+      "col": 452,
+      "proposed_class": 2,
+      "plot": 17,
+      "spatial_group": 17,
+      "fold": 0
+    },
+    {
+      "row": 873,
+      "col": 476,
+      "proposed_class": 2,
+      "plot": 23,
+      "spatial_group": 22,
+      "fold": 2
+    },
+    {
+      "row": 873,
+      "col": 477,
+      "proposed_class": 2,
+      "plot": 23,
+      "spatial_group": 22,
+      "fold": 2
+    },
+    {
+      "row": 873,
+      "col": 478,
+      "proposed_class": 2,
+      "plot": 23,
+      "spatial_group": 22,
+      "fold": 2
+    },
+    {
+      "row": 873,
+      "col": 479,
+      "proposed_class": 2,
+      "plot": 23,
+      "spatial_group": 22,
+      "fold": 2
+    },
+    {
+      "row": 873,
+      "col": 480,
+      "proposed_class": 2,
+      "plot": 23,
+      "spatial_group": 22,
+      "fold": 2
+    },
+    {
+      "row": 874,
+      "col": 476,
+      "proposed_class": 2,
+      "plot": 23,
+      "spatial_group": 22,
+      "fold": 2
+    },
+    {
+      "row": 874,
+      "col": 477,
+      "proposed_class": 2,
+      "plot": 23,
+      "spatial_group": 22,
+      "fold": 2
+    },
+    {
+      "row": 874,
+      "col": 478,
+      "proposed_class": 2,
+      "plot": 23,
+      "spatial_group": 22,
+      "fold": 2
+    },
+    {
+      "row": 874,
+      "col": 479,
+      "proposed_class": 2,
+      "plot": 23,
+      "spatial_group": 22,
+      "fold": 2
+    },
+    {
+      "row": 874,
+      "col": 480,
+      "proposed_class": 2,
+      "plot": 23,
+      "spatial_group": 22,
+      "fold": 2
+    },
+    {
+      "row": 875,
+      "col": 476,
+      "proposed_class": 2,
+      "plot": 23,
+      "spatial_group": 22,
+      "fold": 2
+    },
+    {
+      "row": 875,
+      "col": 477,
+      "proposed_class": 2,
+      "plot": 23,
+      "spatial_group": 22,
+      "fold": 2
+    },
+    {
+      "row": 875,
+      "col": 478,
+      "proposed_class": 2,
+      "plot": 23,
+      "spatial_group": 22,
+      "fold": 2
+    },
+    {
+      "row": 875,
+      "col": 479,
+      "proposed_class": 2,
+      "plot": 23,
+      "spatial_group": 22,
+      "fold": 2
+    },
+    {
+      "row": 875,
+      "col": 480,
+      "proposed_class": 2,
+      "plot": 23,
+      "spatial_group": 22,
+      "fold": 2
+    },
+    {
+      "row": 876,
+      "col": 476,
+      "proposed_class": 2,
+      "plot": 23,
+      "spatial_group": 22,
+      "fold": 2
+    },
+    {
+      "row": 876,
+      "col": 477,
+      "proposed_class": 2,
+      "plot": 23,
+      "spatial_group": 22,
+      "fold": 2
+    },
+    {
+      "row": 876,
+      "col": 478,
+      "proposed_class": 2,
+      "plot": 23,
+      "spatial_group": 22,
+      "fold": 2
+    },
+    {
+      "row": 876,
+      "col": 479,
+      "proposed_class": 2,
+      "plot": 23,
+      "spatial_group": 22,
+      "fold": 2
+    },
+    {
+      "row": 876,
+      "col": 480,
+      "proposed_class": 2,
+      "plot": 23,
+      "spatial_group": 22,
+      "fold": 2
+    },
+    {
+      "row": 877,
+      "col": 476,
+      "proposed_class": 2,
+      "plot": 23,
+      "spatial_group": 22,
+      "fold": 2
+    },
+    {
+      "row": 877,
+      "col": 477,
+      "proposed_class": 2,
+      "plot": 23,
+      "spatial_group": 22,
+      "fold": 2
+    },
+    {
+      "row": 877,
+      "col": 478,
+      "proposed_class": 2,
+      "plot": 23,
+      "spatial_group": 22,
+      "fold": 2
+    },
+    {
+      "row": 877,
+      "col": 479,
+      "proposed_class": 2,
+      "plot": 23,
+      "spatial_group": 22,
+      "fold": 2
+    },
+    {
+      "row": 877,
+      "col": 480,
+      "proposed_class": 2,
+      "plot": 23,
+      "spatial_group": 22,
+      "fold": 2
+    },
+    {
+      "row": 932,
+      "col": 371,
+      "proposed_class": 0,
+      "plot": 1,
+      "spatial_group": 1,
+      "fold": 2
+    },
+    {
+      "row": 932,
+      "col": 372,
+      "proposed_class": 0,
+      "plot": 1,
+      "spatial_group": 1,
+      "fold": 2
+    },
+    {
+      "row": 932,
+      "col": 373,
+      "proposed_class": 0,
+      "plot": 1,
+      "spatial_group": 1,
+      "fold": 2
+    },
+    {
+      "row": 932,
+      "col": 374,
+      "proposed_class": 0,
+      "plot": 1,
+      "spatial_group": 1,
+      "fold": 2
+    },
+    {
+      "row": 932,
+      "col": 375,
+      "proposed_class": 0,
+      "plot": 1,
+      "spatial_group": 1,
+      "fold": 2
+    },
+    {
+      "row": 933,
+      "col": 371,
+      "proposed_class": 0,
+      "plot": 1,
+      "spatial_group": 1,
+      "fold": 2
+    },
+    {
+      "row": 933,
+      "col": 372,
+      "proposed_class": 0,
+      "plot": 1,
+      "spatial_group": 1,
+      "fold": 2
+    },
+    {
+      "row": 933,
+      "col": 373,
+      "proposed_class": 0,
+      "plot": 1,
+      "spatial_group": 1,
+      "fold": 2
+    },
+    {
+      "row": 933,
+      "col": 374,
+      "proposed_class": 0,
+      "plot": 1,
+      "spatial_group": 1,
+      "fold": 2
+    },
+    {
+      "row": 933,
+      "col": 375,
+      "proposed_class": 0,
+      "plot": 1,
+      "spatial_group": 1,
+      "fold": 2
+    },
+    {
+      "row": 934,
+      "col": 371,
+      "proposed_class": 0,
+      "plot": 1,
+      "spatial_group": 1,
+      "fold": 2
+    },
+    {
+      "row": 934,
+      "col": 372,
+      "proposed_class": 0,
+      "plot": 1,
+      "spatial_group": 1,
+      "fold": 2
+    },
+    {
+      "row": 934,
+      "col": 373,
+      "proposed_class": 0,
+      "plot": 1,
+      "spatial_group": 1,
+      "fold": 2
+    },
+    {
+      "row": 934,
+      "col": 374,
+      "proposed_class": 0,
+      "plot": 1,
+      "spatial_group": 1,
+      "fold": 2
+    },
+    {
+      "row": 934,
+      "col": 375,
+      "proposed_class": 0,
+      "plot": 1,
+      "spatial_group": 1,
+      "fold": 2
+    },
+    {
+      "row": 935,
+      "col": 371,
+      "proposed_class": 0,
+      "plot": 1,
+      "spatial_group": 1,
+      "fold": 2
+    },
+    {
+      "row": 935,
+      "col": 372,
+      "proposed_class": 0,
+      "plot": 1,
+      "spatial_group": 1,
+      "fold": 2
+    },
+    {
+      "row": 935,
+      "col": 373,
+      "proposed_class": 0,
+      "plot": 1,
+      "spatial_group": 1,
+      "fold": 2
+    },
+    {
+      "row": 935,
+      "col": 374,
+      "proposed_class": 0,
+      "plot": 1,
+      "spatial_group": 1,
+      "fold": 2
+    },
+    {
+      "row": 935,
+      "col": 375,
+      "proposed_class": 0,
+      "plot": 1,
+      "spatial_group": 1,
+      "fold": 2
+    },
+    {
+      "row": 936,
+      "col": 371,
+      "proposed_class": 0,
+      "plot": 1,
+      "spatial_group": 1,
+      "fold": 2
+    },
+    {
+      "row": 936,
+      "col": 372,
+      "proposed_class": 0,
+      "plot": 1,
+      "spatial_group": 1,
+      "fold": 2
+    },
+    {
+      "row": 936,
+      "col": 373,
+      "proposed_class": 0,
+      "plot": 1,
+      "spatial_group": 1,
+      "fold": 2
+    },
+    {
+      "row": 936,
+      "col": 374,
+      "proposed_class": 0,
+      "plot": 1,
+      "spatial_group": 1,
+      "fold": 2
+    },
+    {
+      "row": 936,
+      "col": 375,
+      "proposed_class": 0,
+      "plot": 1,
+      "spatial_group": 1,
+      "fold": 2
+    },
+    {
+      "row": 1103,
+      "col": 234,
+      "proposed_class": 1,
+      "plot": 10,
+      "spatial_group": 10,
+      "fold": 1
+    },
+    {
+      "row": 1103,
+      "col": 235,
+      "proposed_class": 1,
+      "plot": 10,
+      "spatial_group": 10,
+      "fold": 1
+    },
+    {
+      "row": 1103,
+      "col": 236,
+      "proposed_class": 1,
+      "plot": 10,
+      "spatial_group": 10,
+      "fold": 1
+    },
+    {
+      "row": 1103,
+      "col": 237,
+      "proposed_class": 1,
+      "plot": 10,
+      "spatial_group": 10,
+      "fold": 1
+    },
+    {
+      "row": 1103,
+      "col": 238,
+      "proposed_class": 1,
+      "plot": 10,
+      "spatial_group": 10,
+      "fold": 1
+    },
+    {
+      "row": 1104,
+      "col": 234,
+      "proposed_class": 1,
+      "plot": 10,
+      "spatial_group": 10,
+      "fold": 1
+    },
+    {
+      "row": 1104,
+      "col": 235,
+      "proposed_class": 1,
+      "plot": 10,
+      "spatial_group": 10,
+      "fold": 1
+    },
+    {
+      "row": 1104,
+      "col": 236,
+      "proposed_class": 1,
+      "plot": 10,
+      "spatial_group": 10,
+      "fold": 1
+    },
+    {
+      "row": 1104,
+      "col": 237,
+      "proposed_class": 1,
+      "plot": 10,
+      "spatial_group": 10,
+      "fold": 1
+    },
+    {
+      "row": 1104,
+      "col": 238,
+      "proposed_class": 1,
+      "plot": 10,
+      "spatial_group": 10,
+      "fold": 1
+    },
+    {
+      "row": 1105,
+      "col": 234,
+      "proposed_class": 1,
+      "plot": 10,
+      "spatial_group": 10,
+      "fold": 1
+    },
+    {
+      "row": 1105,
+      "col": 235,
+      "proposed_class": 1,
+      "plot": 10,
+      "spatial_group": 10,
+      "fold": 1
+    },
+    {
+      "row": 1105,
+      "col": 236,
+      "proposed_class": 1,
+      "plot": 10,
+      "spatial_group": 10,
+      "fold": 1
+    },
+    {
+      "row": 1105,
+      "col": 237,
+      "proposed_class": 1,
+      "plot": 10,
+      "spatial_group": 10,
+      "fold": 1
+    },
+    {
+      "row": 1105,
+      "col": 238,
+      "proposed_class": 1,
+      "plot": 10,
+      "spatial_group": 10,
+      "fold": 1
+    },
+    {
+      "row": 1106,
+      "col": 234,
+      "proposed_class": 1,
+      "plot": 10,
+      "spatial_group": 10,
+      "fold": 1
+    },
+    {
+      "row": 1106,
+      "col": 235,
+      "proposed_class": 1,
+      "plot": 10,
+      "spatial_group": 10,
+      "fold": 1
+    },
+    {
+      "row": 1106,
+      "col": 236,
+      "proposed_class": 1,
+      "plot": 10,
+      "spatial_group": 10,
+      "fold": 1
+    },
+    {
+      "row": 1106,
+      "col": 237,
+      "proposed_class": 1,
+      "plot": 10,
+      "spatial_group": 10,
+      "fold": 1
+    },
+    {
+      "row": 1106,
+      "col": 238,
+      "proposed_class": 1,
+      "plot": 10,
+      "spatial_group": 10,
+      "fold": 1
+    },
+    {
+      "row": 1107,
+      "col": 234,
+      "proposed_class": 1,
+      "plot": 10,
+      "spatial_group": 10,
+      "fold": 1
+    },
+    {
+      "row": 1107,
+      "col": 235,
+      "proposed_class": 1,
+      "plot": 10,
+      "spatial_group": 10,
+      "fold": 1
+    },
+    {
+      "row": 1107,
+      "col": 236,
+      "proposed_class": 1,
+      "plot": 10,
+      "spatial_group": 10,
+      "fold": 1
+    },
+    {
+      "row": 1107,
+      "col": 237,
+      "proposed_class": 1,
+      "plot": 10,
+      "spatial_group": 10,
+      "fold": 1
+    },
+    {
+      "row": 1107,
+      "col": 238,
+      "proposed_class": 1,
+      "plot": 10,
+      "spatial_group": 10,
+      "fold": 1
+    },
+    {
+      "row": 1122,
+      "col": 214,
+      "proposed_class": 1,
+      "plot": 9,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1122,
+      "col": 215,
+      "proposed_class": 1,
+      "plot": 9,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1122,
+      "col": 216,
+      "proposed_class": 1,
+      "plot": 9,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1122,
+      "col": 217,
+      "proposed_class": 1,
+      "plot": 9,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1122,
+      "col": 218,
+      "proposed_class": 1,
+      "plot": 9,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1123,
+      "col": 214,
+      "proposed_class": 1,
+      "plot": 9,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1123,
+      "col": 215,
+      "proposed_class": 1,
+      "plot": 9,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1123,
+      "col": 216,
+      "proposed_class": 1,
+      "plot": 9,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1123,
+      "col": 217,
+      "proposed_class": 1,
+      "plot": 9,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1123,
+      "col": 218,
+      "proposed_class": 1,
+      "plot": 9,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1124,
+      "col": 214,
+      "proposed_class": 1,
+      "plot": 9,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1124,
+      "col": 215,
+      "proposed_class": 1,
+      "plot": 9,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1124,
+      "col": 216,
+      "proposed_class": 1,
+      "plot": 9,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1124,
+      "col": 217,
+      "proposed_class": 1,
+      "plot": 9,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1124,
+      "col": 218,
+      "proposed_class": 1,
+      "plot": 9,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1125,
+      "col": 214,
+      "proposed_class": 1,
+      "plot": 9,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1125,
+      "col": 215,
+      "proposed_class": 1,
+      "plot": 9,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1125,
+      "col": 216,
+      "proposed_class": 1,
+      "plot": 9,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1125,
+      "col": 217,
+      "proposed_class": 1,
+      "plot": 9,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1125,
+      "col": 218,
+      "proposed_class": 1,
+      "plot": 9,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1126,
+      "col": 214,
+      "proposed_class": 1,
+      "plot": 9,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1126,
+      "col": 215,
+      "proposed_class": 1,
+      "plot": 9,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1126,
+      "col": 216,
+      "proposed_class": 1,
+      "plot": 9,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1126,
+      "col": 217,
+      "proposed_class": 1,
+      "plot": 9,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1126,
+      "col": 218,
+      "proposed_class": 1,
+      "plot": 9,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1133,
+      "col": 206,
+      "proposed_class": 1,
+      "plot": 15,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1133,
+      "col": 207,
+      "proposed_class": 1,
+      "plot": 15,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1133,
+      "col": 208,
+      "proposed_class": 1,
+      "plot": 15,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1133,
+      "col": 209,
+      "proposed_class": 1,
+      "plot": 15,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1133,
+      "col": 210,
+      "proposed_class": 1,
+      "plot": 15,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1134,
+      "col": 206,
+      "proposed_class": 1,
+      "plot": 15,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1134,
+      "col": 207,
+      "proposed_class": 1,
+      "plot": 15,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1134,
+      "col": 208,
+      "proposed_class": 1,
+      "plot": 15,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1134,
+      "col": 209,
+      "proposed_class": 1,
+      "plot": 15,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1134,
+      "col": 210,
+      "proposed_class": 1,
+      "plot": 15,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1135,
+      "col": 206,
+      "proposed_class": 1,
+      "plot": 15,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1135,
+      "col": 207,
+      "proposed_class": 1,
+      "plot": 15,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1135,
+      "col": 208,
+      "proposed_class": 1,
+      "plot": 15,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1135,
+      "col": 209,
+      "proposed_class": 1,
+      "plot": 15,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1135,
+      "col": 210,
+      "proposed_class": 1,
+      "plot": 15,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1136,
+      "col": 206,
+      "proposed_class": 1,
+      "plot": 15,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1136,
+      "col": 207,
+      "proposed_class": 1,
+      "plot": 15,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1136,
+      "col": 208,
+      "proposed_class": 1,
+      "plot": 15,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1136,
+      "col": 209,
+      "proposed_class": 1,
+      "plot": 15,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1136,
+      "col": 210,
+      "proposed_class": 1,
+      "plot": 15,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1137,
+      "col": 206,
+      "proposed_class": 1,
+      "plot": 15,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1137,
+      "col": 207,
+      "proposed_class": 1,
+      "plot": 15,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1137,
+      "col": 208,
+      "proposed_class": 1,
+      "plot": 15,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1137,
+      "col": 209,
+      "proposed_class": 1,
+      "plot": 15,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1137,
+      "col": 210,
+      "proposed_class": 1,
+      "plot": 15,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1140,
+      "col": 193,
+      "proposed_class": 1,
+      "plot": 16,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1140,
+      "col": 194,
+      "proposed_class": 1,
+      "plot": 16,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1140,
+      "col": 195,
+      "proposed_class": 1,
+      "plot": 16,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1140,
+      "col": 196,
+      "proposed_class": 1,
+      "plot": 16,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1140,
+      "col": 197,
+      "proposed_class": 1,
+      "plot": 16,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1141,
+      "col": 193,
+      "proposed_class": 1,
+      "plot": 16,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1141,
+      "col": 194,
+      "proposed_class": 1,
+      "plot": 16,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1141,
+      "col": 195,
+      "proposed_class": 1,
+      "plot": 16,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1141,
+      "col": 196,
+      "proposed_class": 1,
+      "plot": 16,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1141,
+      "col": 197,
+      "proposed_class": 1,
+      "plot": 16,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1142,
+      "col": 193,
+      "proposed_class": 1,
+      "plot": 16,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1142,
+      "col": 194,
+      "proposed_class": 1,
+      "plot": 16,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1142,
+      "col": 195,
+      "proposed_class": 1,
+      "plot": 16,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1142,
+      "col": 196,
+      "proposed_class": 1,
+      "plot": 16,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1142,
+      "col": 197,
+      "proposed_class": 1,
+      "plot": 16,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1143,
+      "col": 193,
+      "proposed_class": 1,
+      "plot": 16,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1143,
+      "col": 194,
+      "proposed_class": 1,
+      "plot": 16,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1143,
+      "col": 195,
+      "proposed_class": 1,
+      "plot": 16,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1143,
+      "col": 196,
+      "proposed_class": 1,
+      "plot": 16,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1143,
+      "col": 197,
+      "proposed_class": 1,
+      "plot": 16,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1144,
+      "col": 193,
+      "proposed_class": 1,
+      "plot": 16,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1144,
+      "col": 194,
+      "proposed_class": 1,
+      "plot": 16,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1144,
+      "col": 195,
+      "proposed_class": 1,
+      "plot": 16,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1144,
+      "col": 196,
+      "proposed_class": 1,
+      "plot": 16,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1144,
+      "col": 197,
+      "proposed_class": 1,
+      "plot": 16,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1181,
+      "col": 174,
+      "proposed_class": 1,
+      "plot": 12,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1181,
+      "col": 175,
+      "proposed_class": 1,
+      "plot": 12,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1181,
+      "col": 176,
+      "proposed_class": 1,
+      "plot": 12,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1181,
+      "col": 177,
+      "proposed_class": 1,
+      "plot": 12,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1181,
+      "col": 178,
+      "proposed_class": 1,
+      "plot": 12,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1182,
+      "col": 174,
+      "proposed_class": 1,
+      "plot": 12,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1182,
+      "col": 175,
+      "proposed_class": 1,
+      "plot": 12,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1182,
+      "col": 176,
+      "proposed_class": 1,
+      "plot": 12,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1182,
+      "col": 177,
+      "proposed_class": 1,
+      "plot": 12,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1182,
+      "col": 178,
+      "proposed_class": 1,
+      "plot": 12,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1183,
+      "col": 174,
+      "proposed_class": 1,
+      "plot": 12,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1183,
+      "col": 175,
+      "proposed_class": 1,
+      "plot": 12,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1183,
+      "col": 176,
+      "proposed_class": 1,
+      "plot": 12,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1183,
+      "col": 177,
+      "proposed_class": 1,
+      "plot": 12,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1183,
+      "col": 178,
+      "proposed_class": 1,
+      "plot": 12,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1184,
+      "col": 174,
+      "proposed_class": 1,
+      "plot": 12,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1184,
+      "col": 175,
+      "proposed_class": 1,
+      "plot": 12,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1184,
+      "col": 176,
+      "proposed_class": 1,
+      "plot": 12,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1184,
+      "col": 177,
+      "proposed_class": 1,
+      "plot": 12,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1184,
+      "col": 178,
+      "proposed_class": 1,
+      "plot": 12,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1185,
+      "col": 174,
+      "proposed_class": 1,
+      "plot": 12,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1185,
+      "col": 175,
+      "proposed_class": 1,
+      "plot": 12,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1185,
+      "col": 176,
+      "proposed_class": 1,
+      "plot": 12,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1185,
+      "col": 177,
+      "proposed_class": 1,
+      "plot": 12,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1185,
+      "col": 178,
+      "proposed_class": 1,
+      "plot": 12,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1189,
+      "col": 197,
+      "proposed_class": 1,
+      "plot": 14,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1189,
+      "col": 198,
+      "proposed_class": 1,
+      "plot": 14,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1189,
+      "col": 199,
+      "proposed_class": 1,
+      "plot": 14,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1189,
+      "col": 200,
+      "proposed_class": 1,
+      "plot": 14,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1189,
+      "col": 201,
+      "proposed_class": 1,
+      "plot": 14,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1190,
+      "col": 197,
+      "proposed_class": 1,
+      "plot": 14,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1190,
+      "col": 198,
+      "proposed_class": 1,
+      "plot": 14,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1190,
+      "col": 199,
+      "proposed_class": 1,
+      "plot": 14,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1190,
+      "col": 200,
+      "proposed_class": 1,
+      "plot": 14,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1190,
+      "col": 201,
+      "proposed_class": 1,
+      "plot": 14,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1191,
+      "col": 186,
+      "proposed_class": 1,
+      "plot": 11,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1191,
+      "col": 187,
+      "proposed_class": 1,
+      "plot": 11,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1191,
+      "col": 188,
+      "proposed_class": 1,
+      "plot": 11,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1191,
+      "col": 189,
+      "proposed_class": 1,
+      "plot": 11,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1191,
+      "col": 190,
+      "proposed_class": 1,
+      "plot": 11,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1191,
+      "col": 197,
+      "proposed_class": 1,
+      "plot": 14,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1191,
+      "col": 198,
+      "proposed_class": 1,
+      "plot": 14,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1191,
+      "col": 199,
+      "proposed_class": 1,
+      "plot": 14,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1191,
+      "col": 200,
+      "proposed_class": 1,
+      "plot": 14,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1191,
+      "col": 201,
+      "proposed_class": 1,
+      "plot": 14,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1192,
+      "col": 186,
+      "proposed_class": 1,
+      "plot": 11,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1192,
+      "col": 187,
+      "proposed_class": 1,
+      "plot": 11,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1192,
+      "col": 188,
+      "proposed_class": 1,
+      "plot": 11,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1192,
+      "col": 189,
+      "proposed_class": 1,
+      "plot": 11,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1192,
+      "col": 190,
+      "proposed_class": 1,
+      "plot": 11,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1192,
+      "col": 197,
+      "proposed_class": 1,
+      "plot": 14,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1192,
+      "col": 198,
+      "proposed_class": 1,
+      "plot": 14,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1192,
+      "col": 199,
+      "proposed_class": 1,
+      "plot": 14,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1192,
+      "col": 200,
+      "proposed_class": 1,
+      "plot": 14,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1192,
+      "col": 201,
+      "proposed_class": 1,
+      "plot": 14,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1193,
+      "col": 186,
+      "proposed_class": 1,
+      "plot": 11,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1193,
+      "col": 187,
+      "proposed_class": 1,
+      "plot": 11,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1193,
+      "col": 188,
+      "proposed_class": 1,
+      "plot": 11,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1193,
+      "col": 189,
+      "proposed_class": 1,
+      "plot": 11,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1193,
+      "col": 190,
+      "proposed_class": 1,
+      "plot": 11,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1193,
+      "col": 197,
+      "proposed_class": 1,
+      "plot": 14,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1193,
+      "col": 198,
+      "proposed_class": 1,
+      "plot": 14,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1193,
+      "col": 199,
+      "proposed_class": 1,
+      "plot": 14,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1193,
+      "col": 200,
+      "proposed_class": 1,
+      "plot": 14,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1193,
+      "col": 201,
+      "proposed_class": 1,
+      "plot": 14,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1194,
+      "col": 186,
+      "proposed_class": 1,
+      "plot": 11,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1194,
+      "col": 187,
+      "proposed_class": 1,
+      "plot": 11,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1194,
+      "col": 188,
+      "proposed_class": 1,
+      "plot": 11,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1194,
+      "col": 189,
+      "proposed_class": 1,
+      "plot": 11,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1194,
+      "col": 190,
+      "proposed_class": 1,
+      "plot": 11,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1195,
+      "col": 186,
+      "proposed_class": 1,
+      "plot": 11,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1195,
+      "col": 187,
+      "proposed_class": 1,
+      "plot": 11,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1195,
+      "col": 188,
+      "proposed_class": 1,
+      "plot": 11,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1195,
+      "col": 189,
+      "proposed_class": 1,
+      "plot": 11,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1195,
+      "col": 190,
+      "proposed_class": 1,
+      "plot": 11,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1201,
+      "col": 170,
+      "proposed_class": 1,
+      "plot": 13,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1201,
+      "col": 171,
+      "proposed_class": 1,
+      "plot": 13,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1201,
+      "col": 172,
+      "proposed_class": 1,
+      "plot": 13,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1201,
+      "col": 173,
+      "proposed_class": 1,
+      "plot": 13,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1201,
+      "col": 174,
+      "proposed_class": 1,
+      "plot": 13,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1202,
+      "col": 170,
+      "proposed_class": 1,
+      "plot": 13,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1202,
+      "col": 171,
+      "proposed_class": 1,
+      "plot": 13,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1202,
+      "col": 172,
+      "proposed_class": 1,
+      "plot": 13,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1202,
+      "col": 173,
+      "proposed_class": 1,
+      "plot": 13,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1202,
+      "col": 174,
+      "proposed_class": 1,
+      "plot": 13,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1203,
+      "col": 170,
+      "proposed_class": 1,
+      "plot": 13,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1203,
+      "col": 171,
+      "proposed_class": 1,
+      "plot": 13,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1203,
+      "col": 172,
+      "proposed_class": 1,
+      "plot": 13,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1203,
+      "col": 173,
+      "proposed_class": 1,
+      "plot": 13,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1203,
+      "col": 174,
+      "proposed_class": 1,
+      "plot": 13,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1204,
+      "col": 170,
+      "proposed_class": 1,
+      "plot": 13,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1204,
+      "col": 171,
+      "proposed_class": 1,
+      "plot": 13,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1204,
+      "col": 172,
+      "proposed_class": 1,
+      "plot": 13,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1204,
+      "col": 173,
+      "proposed_class": 1,
+      "plot": 13,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1204,
+      "col": 174,
+      "proposed_class": 1,
+      "plot": 13,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1205,
+      "col": 170,
+      "proposed_class": 1,
+      "plot": 13,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1205,
+      "col": 171,
+      "proposed_class": 1,
+      "plot": 13,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1205,
+      "col": 172,
+      "proposed_class": 1,
+      "plot": 13,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1205,
+      "col": 173,
+      "proposed_class": 1,
+      "plot": 13,
+      "spatial_group": 9,
+      "fold": 0
+    },
+    {
+      "row": 1205,
+      "col": 174,
+      "proposed_class": 1,
+      "plot": 13,
+      "spatial_group": 9,
+      "fold": 0
+    }
+  ]
+}

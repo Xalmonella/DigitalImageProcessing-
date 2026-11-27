@@ -1,0 +1,173 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.33093272099794,
+          -6.505829799316586
+        ]
+      },
+      "properties": {
+        "review_id": "jatiluhur_20250905_C1_1",
+        "suggested_class": 1,
+        "human_class": null,
+        "status": "model_proposal_not_reference",
+        "source_date": "20250905",
+        "row": 296,
+        "col": 594,
+        "reference_source": null,
+        "reference_date": null,
+        "selection": "uniform seeded selection among B/C agreed 5x5 candidate-domain interiors; >=500m within class",
+        "permitted_use": "development/manual feasibility review; not independent evaluation",
+        "user_review": {
+          "status": "not_confirmable_from_blurred_image",
+          "new_labels_accepted": 0,
+          "reference_needed": "clearer imagery or independent evidence"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.37288726723588,
+          -6.548929098378361
+        ]
+      },
+      "properties": {
+        "review_id": "jatiluhur_20250905_C1_2",
+        "suggested_class": 1,
+        "human_class": null,
+        "status": "model_proposal_not_reference",
+        "source_date": "20250905",
+        "row": 775,
+        "col": 1056,
+        "reference_source": null,
+        "reference_date": null,
+        "selection": "uniform seeded selection among B/C agreed 5x5 candidate-domain interiors; >=500m within class",
+        "permitted_use": "development/manual feasibility review; not independent evaluation",
+        "user_review": {
+          "status": "not_confirmable_from_blurred_image",
+          "new_labels_accepted": 0,
+          "reference_needed": "clearer imagery or independent evidence"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.29969840979119,
+          -6.650958139262546
+        ]
+      },
+      "properties": {
+        "review_id": "jatiluhur_20250905_C2_1",
+        "suggested_class": 2,
+        "human_class": null,
+        "status": "model_proposal_not_reference",
+        "source_date": "20250905",
+        "row": 1900,
+        "col": 241,
+        "reference_source": null,
+        "reference_date": null,
+        "selection": "uniform seeded selection among B/C agreed 5x5 candidate-domain interiors; >=500m within class",
+        "permitted_use": "development/manual feasibility review; not independent evaluation",
+        "user_review": {
+          "status": "not_confirmable_from_blurred_image",
+          "new_labels_accepted": 0,
+          "reference_needed": "clearer imagery or independent evidence"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.30525175560095,
+          -6.639904793574674
+        ]
+      },
+      "properties": {
+        "review_id": "jatiluhur_20250905_C2_2",
+        "suggested_class": 2,
+        "human_class": null,
+        "status": "model_proposal_not_reference",
+        "source_date": "20250905",
+        "row": 1778,
+        "col": 303,
+        "reference_source": null,
+        "reference_date": null,
+        "selection": "uniform seeded selection among B/C agreed 5x5 candidate-domain interiors; >=500m within class",
+        "permitted_use": "development/manual feasibility review; not independent evaluation",
+        "user_review": {
+          "status": "not_confirmable_from_blurred_image",
+          "new_labels_accepted": 0,
+          "reference_needed": "clearer imagery or independent evidence"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.36742167583144,
+          -6.558987703327175
+        ]
+      },
+      "properties": {
+        "review_id": "jatiluhur_20250905_C3_1",
+        "suggested_class": 3,
+        "human_class": null,
+        "status": "model_proposal_not_reference",
+        "source_date": "20250905",
+        "row": 886,
+        "col": 995,
+        "reference_source": null,
+        "reference_date": null,
+        "selection": "uniform seeded selection among B/C agreed 5x5 candidate-domain interiors; >=500m within class",
+        "permitted_use": "development/manual feasibility review; not independent evaluation",
+        "user_review": {
+          "status": "not_confirmable_from_blurred_image",
+          "new_labels_accepted": 0,
+          "reference_needed": "clearer imagery or independent evidence"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.30440223319475,
+          -6.612701551277715
+        ]
+      },
+      "properties": {
+        "review_id": "jatiluhur_20250905_C3_2",
+        "suggested_class": 3,
+        "human_class": null,
+        "status": "model_proposal_not_reference",
+        "source_date": "20250905",
+        "row": 1477,
+        "col": 295,
+        "reference_source": null,
+        "reference_date": null,
+        "selection": "uniform seeded selection among B/C agreed 5x5 candidate-domain interiors; >=500m within class",
+        "permitted_use": "development/manual feasibility review; not independent evaluation",
+        "user_review": {
+          "status": "not_confirmable_from_blurred_image",
+          "new_labels_accepted": 0,
+          "reference_needed": "clearer imagery or independent evidence"
+        }
+      }
+    }
+  ]
+}

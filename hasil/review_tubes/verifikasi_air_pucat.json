@@ -1,0 +1,143 @@
+{
+  "date": "2026-11-20",
+  "method": "same_manual_pixel_footprints_two_dates_fixed_display_ranges",
+  "uses_index_or_model_to_label": false,
+  "depth_or_NTU_estimated": false,
+  "image": "cirata_20250505_verifikasi_air_pucat.png",
+  "cases": [
+    {
+      "annotation_id": "M03",
+      "manual_pixel_count": 101,
+      "source_2025_quality_pass_pixels": 101,
+      "source_2026_quality_pass_pixels": 101,
+      "source_2026_scl_counts_on_usable_pixels": {
+        "4": 101
+      },
+      "wgs84_centroid_lon_lat": [
+        107.2556086724356,
+        -6.787225451757373
+      ],
+      "south_of_all_reported_bathymetry_points": true,
+      "source_band_medians": {
+        "B2": {
+          "median_20250505": 0.0658,
+          "median_20260622": 0.0583
+        },
+        "B3": {
+          "median_20250505": 0.0964,
+          "median_20260622": 0.0757
+        },
+        "B4": {
+          "median_20250505": 0.0645,
+          "median_20260622": 0.0454
+        },
+        "B8": {
+          "median_20250505": 0.0183,
+          "median_20260622": 0.3604
+        },
+        "B11": {
+          "median_20250505": 0.0128,
+          "median_20260622": 0.1269
+        },
+        "B12": {
+          "median_20250505": 0.0085,
+          "median_20260622": 0.0537
+        }
+      },
+      "decision_class_id": 99,
+      "accepted_for_training": false,
+      "interpretation": "Kelas keruh ditarik menjadi 99. Pada inti yang sama, B8 median berubah dari 0,0183 (2025) menjadi 0,3604 (2026), konsisten dengan respons vegetasi pada 2026. Penyebab warna pucat 2025 belum terpisah antara dasar dangkal, partikel dan faktor optik lain."
+    },
+    {
+      "annotation_id": "M04",
+      "manual_pixel_count": 131,
+      "source_2025_quality_pass_pixels": 131,
+      "source_2026_quality_pass_pixels": 131,
+      "source_2026_scl_counts_on_usable_pixels": {
+        "6": 131
+      },
+      "wgs84_centroid_lon_lat": [
+        107.2576191231542,
+        -6.781127401347256
+      ],
+      "south_of_all_reported_bathymetry_points": true,
+      "source_band_medians": {
+        "B2": {
+          "median_20250505": 0.0482,
+          "median_20260622": 0.0976
+        },
+        "B3": {
+          "median_20250505": 0.066,
+          "median_20260622": 0.1233
+        },
+        "B4": {
+          "median_20250505": 0.0364,
+          "median_20260622": 0.1116
+        },
+        "B8": {
+          "median_20250505": 0.0066,
+          "median_20260622": 0.0722
+        },
+        "B11": {
+          "median_20250505": 0.0072,
+          "median_20260622": 0.015
+        },
+        "B12": {
+          "median_20250505": 0.0057,
+          "median_20260622": 0.0092
+        }
+      },
+      "decision_class_id": 99,
+      "accepted_for_training": false,
+      "interpretation": "Kelas keruh ditarik menjadi 99. Air pada inti yang sama lebih terang pada 2026, tetapi perubahan kedalaman/dasar dan bahan tersuspensi belum dapat dipisahkan. Tidak ada kedalaman atau kekeruhan terukur khusus poligon ini."
+    }
+  ],
+  "references": [
+    {
+      "title": "USGS / Kim dkk. (2024), Physics-based satellite-derived bathymetry",
+      "url": "https://www.usgs.gov/publications/physics-based-satellite-derived-bathymetry-sdb-using-landsat-oli-images",
+      "finding": "Sinyal optik air dangkal bergantung pada sifat optik air, pantulan dasar dan kedalaman.",
+      "limit": "Dasar metode; bukan pengukuran kedalaman/kekeruhan pada M03 atau M04."
+    },
+    {
+      "title": "Wijayanti dkk. (2025), Bathymetry Mapping and Simulation of Water Level in Cirata Reservoir Using Dual Beam Sonar",
+      "url": "https://doi.org/10.29303/jppipa.v11i2.10167",
+      "local_file": "reference/cirata_batimetri_2025.pdf",
+      "sha256": "1cc48f98825317f2e032715b34caddabf07b6ac42fe6e9d56b40a57454c6806d",
+      "finding": "22 titik sonar, kedalaman 2,1-45,9 m; metode kriging. Tabel 1 / halaman PDF 5 dan peta titik halaman PDF 3 diperiksa.",
+      "limit": "M03/M04 berada di selatan rentang lintang titik ukur. Tanggal ukur yang sesuai citra 5 Mei 2025 tidak tersedia; tahun terbit bukan tanggal ukur. Tanda bujur titik 5-22 tercetak negatif dan tidak dikoreksi diam-diam."
+    }
+  ],
+  "bathymetry_paper": {
+    "reported_sample_count": 22,
+    "reported_depth_range_m": [
+      2.1,
+      45.9
+    ],
+    "reported_latitude_range": [
+      -6.770611111,
+      -6.715027778
+    ],
+    "interpolation": "kriging; interpolated map is not a point measurement at M03/M04",
+    "measurement_date_matching_source": null,
+    "longitude_sign_issue": "Points 5-22 printed negative; not silently corrected or used for nearest-depth assignment"
+  },
+  "display": {
+    "RGB_high": [
+      0.15,
+      0.15,
+      0.15
+    ],
+    "NIR_R_G_high": [
+      0.45,
+      0.15,
+      0.15
+    ],
+    "gamma": 0.65,
+    "resize": "nearest"
+  },
+  "source_2025_sha256": "2df8372a1408012e241711fc9ee5eff876a0de309871b2c5180ee41df3c80870",
+  "source_2026_sha256": "25b31479918a08e53dc7b0c9c8744c6b2a6572e71172e653a03e580b8ba9252d",
+  "source_2026_quality_mask_sha256": "1424be24ac48439c3b84fd0761d960c415ef4185e010105e1788fc495b1d2e6e",
+  "conclusion": "M03/M04 belum dapat dikonfirmasi keruh atau dangkal. Keduanya 99 dan dikeluarkan dari label pelatihan."
+}

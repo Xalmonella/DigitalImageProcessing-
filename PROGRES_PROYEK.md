@@ -1,101 +1,79 @@
 # Progres Tugas Besar PCD
 
-Baca file ini terlebih dahulu saat melanjutkan pekerjaan dari chat lain. Gunakan [konteks proyek](KONTEKS_PROYEK.md) untuk rincian dan sumber. Jika foldernya sama, gunakan satu versi bersama. Jika foldernya terpisah, tukarkan PROGRES_PROYEK.md setelah ada pembaruan dan sertakan KONTEKS_PROYEK.md jika konteks, aturan, atau sumber berubah. Gabungkan perubahan yang masih berlaku ke versi bersama sebelum dipakai AI masing-masing.
+Diperbarui 20 November 2026. Pengguna sudah mengizinkan ML karena masuk tahap tubes. Rujukan label evaluasi independen belum tersedia; pengguna meminta anotasi visual diperiksa dan dikoreksi. Rincian pelaksanaan ada di [laporan tubes](hasil/ml_tubes/LAPORAN_TUBES.md). Rekaman pengolahan pra-tubes tetap ada di [ringkasan pra-tubes](hasil/pra_tubes/RINGKASAN_PRA_TUBES.md).
 
-Semua pernyataan dan klaim di bawah ini diklasifikasikan secara tegas menggunakan tiga penanda integritas bukti:
-- **[FAKTA / TERVERIFIKASI]**: Telah terbukti dari data riil, eksekusi kode, atau dokumen primer.
-- **[ASUMSI]**: Hipotesis kerja, model rancangan, atau pilihan teknis yang sedang diuji.
-- **[PERLU VERIFIKASI]**: Belum dipastikan atau memerlukan pengujian/pengecekan lebih lanjut.
+## Status tubes saat ini — 20 November 2026
 
----
+- **TANGGAPAN ANOTASI MANUAL TERBARU:** Pengguna menegaskan M09 keramba dan mengonfirmasi area lainnya kecuali M03/M04. Diterima sebagai label visual: M01/M02 jernih optik, M05/M06 alga/gulma, M07/M08/M09 keramba (7 area/2.053 piksel). M09 kelas 3 dengan catatan penutup piksel campuran. M10 sudah dikonfirmasi PLTS dan tetap 99 sebagai objek lain. Riwayat komentar dan revisi tersimpan di berkas yang sama. Model/dataset aktif belum diganti.
+- **FAKTA ANOTASI MANUAL:** Sepuluh area Cirata 5 Mei 2025 memuat 2.645 piksel: jernih optik 494; keruh disahkan 0; alga/gulma 1.347; keramba 212; belum pasti/objek lain 592. Semua inti lolos kualitas ketat. Geometri revisi M03 tetap 101 piksel, dengan riwayat batas lama 347 piksel. M03/M04 ditarik dari kelas 1 ke 99; M09 dari 99 ke 3. Lembar, GeoJSON, mask dan laporan ditimpa pada nama acuan. Sumber, model, split dan label aktif tetap; ini bukan peta penuh atau sampel akurasi independen.
+- **FAKTA PEMERIKSAAN M03/M04:** Perbandingan 5 Mei 2025 dan 22 Juni 2026 memakai inti piksel dan rentang tampilan yang sama. B8 median M03 0,0183 menjadi 0,3604; respons 2026 konsisten dengan vegetasi, tetapi tidak menentukan penyebab warna air 2025. M04 lebih terang pada 2026; perubahan kekeruhan dan pengaruh kedalaman/dasar belum dipisahkan. Studi sonar Cirata (22 titik) dan sumber USGS diperiksa: kedua poligon di selatan rentang lintang titik ukur, peta hasil kriging bukan ukur langsung pada kedua lokasi, dan tanggal ukur sesuai citra tidak tersedia. Salinan PDF sumber: reference/cirata_batimetri_2025.pdf. Tidak dihitung kedalaman atau NTU.
+- **PERLU VERIFIKASI M03/M04:** Dugaan air keruh dan dasar dangkal putih/hijau sama-sama belum terkonfirmasi; keduanya dapat terjadi bersamaan. Kode 99 mengecualikan 232 piksel dari label pelatihan. M03 0/101 dan M04 66/131 berada pada domain OSM kandidat, yang belum merupakan kebenaran garis air. Pemeriksaan tambahan dipusatkan pada dua kasus ini; area lain sudah dapat dipakai sebagai label visual pengembangan. Identitas PLTS M10 selesai, batas resmi fasilitas belum dipetakan. Statistik band mendukung interpretasi setelah digitasi, bukan threshold label.
+- **KEPUTUSAN PENGGUNA TERBARU:** Rencana input screenshot PNG/JPG dibatalkan. Lanjutkan input GeoTIFF multispektral enam band reflektansi + SCL. Empat kelas tetap ditampilkan: jernih optik biru, keruh cokelat, alga/gulma hijau, keramba ungu; keramba tetap dideteksi tanpa bounding box. Pelabelan visual dari citra asli yang ada dapat dilakukan pada bagian yang jelas, dengan asal interpretasi AI dan ketidakpastian dicatat. Rujukan tambahan diprioritaskan untuk kasus yang bukti tersedia belum mencukupi; tidak menjadi prasyarat untuk memulai seluruh anotasi. Label berbantuan AI belum otomatis menjadi validasi lapangan/eksternal.
+- **FAKTA AUDIT KASUS:** Lembar analisis 30 piksel sudah tersedia di hasil/analisis_kesalahan: 25 ketidakcocokan indeks keramba pada lima petak dan lima ketidakcocokan indeks gulma pada dua petak; total tujuh petak/enam grup. Pada 25 kasus indeks keramba, C OOF seluruhnya menghasilkan keramba. Pada lima kasus indeks gulma, C OOF menghasilkan empat gulma dan satu keramba, semuanya ditahan untuk review. Ini bukan 25 kesalahan ML atau 25 objek keramba. Skor OOF dihitung ulang di memori dan dicocokkan dengan hasil terkunci; model/label/split/sumber tidak diubah.
+- **FAKTA PENYEBAB NUMERIK:** G03 r1c1/r2c1 gagal FAI>0,02 pada fold 1 meski lolos aturan akhir FAI>0,003 setelah fit ulang seluruh pengembangan. Tiga piksel G07 gagal NDVI>0,4. Penyebab fisik/identitas objek tetap perlu rujukan independen. CSV dan GeoJSON mencatat koordinat, footprint 10m, indeks, threshold tiap fold, skor B/C OOF dan kolom review kosong.
+- **FAKTA RUJUKAN KASUS:** Pencarian STAC OAM khusus footprint 30 kasus berhasil dan selesai tanpa halaman lanjutan: satu item Copernicus DSM 30m, bukan foto optik. Tidak ada label baru diterima. Ini hasil pada bbox dan katalog tersebut, bukan pernyataan bahwa rujukan resolusi tinggi tidak ada di semua sumber. Evaluasi akhir independen tetap belum siap.
+- **PENILAIAN PENGGUNA:** Hasil pemeriksaan nomor 2 (area biru) untuk sementara sudah sesuai. Penerimaan ini mencakup penjelasan sementara; belum menjadi pengesahan kelas per piksel, kejernihan air, atau evaluasi independen. Label/model tetap. Rincian tersimpan pada catatan sumber, manifest review dan laporan yang sama.
+- **FAKTA REVIEW PENGGUNA:** Gambar nomor 1 dan calon sampel nomor 3 terlalu blur untuk konfirmasi. Tidak ada label baru diterima. Pengguna mengidentifikasi area kiri atas kedua citra Cirata sebagai keramba dengan sebagian campuran gulma/alga. Dua tanda biru 2026 dipetakan terpisah: bagian tertutup tanda tengah lebih konsisten dengan air terbuka (median NDVI 0,0086, MNDWI 0,6497), tetapi 1.571/3.773 piksel masih hijau pada demonstrasi indeks; B/C seluruhnya memprediksi keruh. Oval kanan jatuh di area berbeda dengan median NDVI 0,5093. **ASUMSI:** Hijau pada area air terbuka merupakan kandidat positif palsu; pada keramba dapat berupa vegetasi nyata/campuran/respons struktur. **PERLU VERIFIKASI:** Jernih versus keruh, identitas objek dan batas tepat menggunakan rujukan lebih jelas. Model, ambang dan label tidak diubah. Catatan terstruktur di dataset/label_sampel/catatan_sumber_dan_review.json dan manifest/laporan diperbarui di tempat.
+- **FAKTA IMPLEMENTASI:** Model utama tetap regresi logistik multinomial L2 NumPy. Random Forest scikit-learn (64 pohon, kedalaman 6, minimal 5 sampel daun) sudah menjadi pembanding; hasilnya belum mengungguli LR. B = 8 fitur; C = B + tiga ukuran GLCM dan simpangan baku lokal B8 terkuantisasi. Keramba berwarna ungu tanpa bounding box, sesuai keputusan pengguna.
+- **FAKTA EKSPERIMEN:** Sampel dan pembagian empat bagian lama tetap: 722 piksel label sementara dalam 19 kelompok spasial; kuantisasi dari latih tiap bagian. Pemilihan LR/RF dilakukan pada bagian dalam saja. Kelas keruh hanya punya dua kelompok; pada bagian luar 0 dan 1, pembagian dalam kehilangan kelas sehingga dipakai LR cadangan tetap. Semua 75 piksel ambigu tetap dikeluarkan. Hasil bukan akurasi independen.
+- **FAKTA REVISI INDEKS:** Aturan final pengembangan adalah NDVI>0,4 DAN FAI>0,003, dipelajari dari Cirata 2025; threshold dipelajari ulang dari latih setiap bagian untuk validasi. Sebelum morfologi, keramba yang ikut positif turun 161/175 ke 25/175, sementara gulma terlewat naik 0/150 ke 5/150. Ini hasil pada label sementara, bukan ambang universal. Area putih 2026 kini 0 piksel sinyal aturan baru, sebelumnya 1.571 piksel hijau sesudah opening; jernih/keruh tetap belum terverifikasi.
+- **FAKTA REVIEW OTOMATIS:** Skor <0,70, selisih skor <0,15, fitur di luar envelope latih atau B/C berbeda menandai perlu review. Cakupan C pada validasi sementara menjadi 465/722 (64,4%); recall gulma terhadap seluruh rujukan sementara 0,88. Piksel review tidak disembunyikan dari penyebut recall. Konservatisme ini belum membuktikan akurasi final dan dapat menahan gulma yang benar.
+- **FAKTA PENGHAMBAT:** Skenario domain kandidat + dukungan jendela penuh menyisakan hanya satu piksel keruh. Satu bagian tidak dapat dilatih empat kelas; hasil gabungan yang tersedia tidak mencakup keruh dan tidak dilaporkan sebagai macro-F1 empat kelas. Domain belum diterima.
+- **FAKTA KELUARAN:** Berkas model/konfigurasi/hasil/peta yang sama diperbarui. TIFF prediksi 10 band mempertahankan baseline B/C dan menambah kandidat terpilih, keluaran review serta alasan review; flag domain/objek tetap. TIFF PCD 7 band mempertahankan diagnosis lama dan menambah aturan latih, kandidat gulma ML dan alarm didukung (255 berarti review/tidak teramati). PNG domain/PCD membedakan sinyal lama, kandidat revisi, dan mode review. Tidak ada bounding box keramba.
+- **FAKTA REVIEW DAN RUJUKAN:** Label/domain aktif tidak diganti. Usulan 75 piksel dan calon titik tetap belum dikonfirmasi karena blur. Penelusuran publik ESA, Planet, Unpad, BRIN/Satu Data dan KKP dicatat pada latest_review di catatan sumber; belum ada rujukan berpeta dan bertanggal sesuai yang diterima sebagai label baru. Pemutakhiran OAM lewat web gagal diakses, sehingga snapshot lama tidak dianggap hasil pencarian baru.
+- **ASUMSI:** Tekstur membantu pemisahan dan usulan model membantu review. Skor pada label sementara pilihan spektral belum membuktikan manfaat pada label independen.
+- **PERLU VERIFIKASI:** Keputusan pengguna atas lembar usulan; rujukan independen bertanggal; batas genangan; kelas keruh/keramba; glint; kecukupan sampel uji. Tidak ada klaim toksin, keamanan air atau peringatan dampak yang tervalidasi.
 
-## Status Saat Ini
+## Tujuan dan batas pekerjaan
 
-- **Target Utama [FAKTA / TERVERIFIKASI]:** Deteksi dan pemantauan alga/gulma (khususnya eceng gondok terapung) di waduk kaskade Citarum untuk mendukung sistem peringatan dini. Empat kelas keluaran operasional dikunci: `0: Air Relatif Jernih`, `1: Air Keruh`, `2: Alga/Gulma`, `3: Keramba (KJA)`, serta kode `99: Ambigu/Tidak Teramati` (dikeluarkan dari penyebut evaluasi).
-- **Ketersediaan Data Ilmiah [FAKTA / TERVERIFIKASI]:** Stack citra satelit ilmiah 7-band Float32 (*Surface Reflectance* B2, B3, B4, B8, B11, B12 + SCL pada resolusi spasial 10 m `EPSG:32748`) telah dibangun dan tersimpan di folder `data/scientific_rasters/`:
-  - `cirata_20250505_sr_stack.tif` (1667 × 1447 piksel) & berkas tampilan PNG (RGB, False Color NIR).
-  - `saguling_20250724_sr_stack.tif` (1226 × 1555 piksel) & berkas tampilan PNG.
-  - `jatiluhur_20250905_sr_stack.tif` (1336 × 1557 piksel) & berkas tampilan PNG.
-  - `cirata_20260622_sr_stack.tif` (1667 × 1447 piksel) & berkas tampilan PNG + SWIR.
-- **Keselarasan Kurikulum PCD [FAKTA / TERVERIFIKASI]:** Berkas materi kuliah PCD POLBAN (Dr. Priyanto Hidayatullah) telah diperiksa. Pembelajaran di kelas telah mencapai **Topik 11 (Kontur)**. Seluruh operasi PCD yang digunakan dalam Tubes ini dipetakan secara resmi ke Bab 3, 4, 5, 6, 8, 9, 10, 11, dan Bab 13 (Tekstur GLCM sebagai nilai tambah eksplorasi mandiri tingkat lanjut).
-- **Rekomendasi Pemilihan Tahun [FAKTA / TERVERIFIKASI]:** Tahun utama seleksi dikunci pada **2025**, dengan **Waduk Cirata** sebagai waduk pengembangan (latih/validasi) serta **Saguling** dan **Jatiluhur** sebagai waduk uji transfer spasial independen (*spatial transferability*). Citra 22 Juni 2026 berfungsi sebagai data percontohan awal (*pilot study*).
-- **Status Pipeline Kode [FAKTA / TERVERIFIKASI]:** Kode riil [coba.py](coba.py) telah teruji secara *end-to-end* dengan pustaka `rasterio 1.5.2`, `shapely 2.2.0`, modul ekstraksi fitur B (8 dimensi) dan C (14 dimensi), serta penanganan *Paired Block Bootstrap* 2.000 iterasi.
+- Target utama adalah deteksi alga/gulma. Air relatif jernih, air keruh dan keramba menjadi kelas pembeda. Kode 0, 1, 2, 3; 99 berarti ambigu/tidak teramati. Jernih optik belum berarti aman diminum.
+- Pra-tubes mencakup penyiapan data dan operasi PCD pada empat pengamatan. ML sudah dikerjakan sebagai eksperimen eksploratif tahap tubes. Cirata 2025 pengembangan, Saguling/Jatiluhur calon uji transfer, Cirata 2026 percontohan. Belum ada uji akurasi transfer dengan label independen.
+- Keputusan pengguna terbaru adalah memisahkan bagian petak campuran per piksel bila dapat dirujuk. Bagian yang belum pasti diberi 99. Gulma di sekitar keramba tetap target utama bila identitasnya terkonfirmasi.
 
----
+## Fondasi pra-tubes yang selesai sampai 13 November 2026
 
-## Riwayat Pekerjaan dan Keputusan yang Berlaku
+| Pekerjaan | Hasil yang berlaku |
+|---|---|
+| Topik, referensi dan rancangan | Tujuan empat kelas serta rancangan tercatat di konteks, protokol dan spesifikasi. A/Pu tetap tambahan karena definisi indeks ketiga belum lengkap. |
+| Penelusuran data | Penelusuran awal 2023–2026 mencakup 310 entri dan 24 potongan RGB. Empat pengamatan terpilih tersimpan. Rujukan independen bertanggal belum lengkap. |
+| Dataset dan folder [FAKTA] | Tepat empat TIFF 7-band Float32 di dataset/citra_satelit. Urutan B2, B3, B4, B8, B11, B12, SCL; grid 10 m EPSG:32748. SWIR/SCL asal 20 m. Label di dataset/label_sampel; hasil turunan terpisah. |
+| Cakupan dataset diperbaiki [FAKTA] | Kotak lama hanya mencakup 99,34% poligon utama OSM Cirata, 84,02% Saguling, 60,22% Jatiluhur. Empat crop diunduh ulang ke berkas yang sama dengan tanggal/ID produk tetap. Grid baru mencakup seluruh poligon peta kandidat dan konteks sekitar. Ukuran baru ada di tabel. Ini cakupan poligon peta, bukan bukti seluruh genangan aktual sudah terpetakan. Bukti di hasil/pemeriksaan_data/perluasan_cakupan.json. |
+| Kalibrasi dan integritas [FAKTA] | COG sumber sudah dikurangi 1000 DN dari JP2, sehingga dipakai SR = COG_DN x 0,0001. Audit diulang pada grid baru, 216 nilai COG dan 8 pasangan merah/NIR COG–JP2, semuanya lulus. Band 10 m pada overlap cocok dengan galat maksimum < 0,0000002 dan SCL overlap identik. SWIR diresampling ulang. Bukti sumber dan audit overlap ada di hasil/pemeriksaan_data dan metadata. |
+| Batas kartografis [FAKTA SUMBER] | Relasi OSM Cirata 551779, Saguling 296847, Jatiluhur 6495627. Konteks perairan barat 20311038 berbagi batas sekitar 76,73 m dengan Cirata dan disertakan sebagai konteks inlet. Penemuannya dipicu audit cakupan label, kemudian kriteria keterhubungan dicatat. Snapshot sumber, versi, waktu edit, atribusi dan geometri tersimpan di dataset/batas_waduk. Waktu edit OSM bukan tanggal pengukuran garis air. |
+| Mask domain kandidat [FAKTA KODE] | Empat TIFF di hasil/mask_waduk, masing-masing 3 band 0/1: dalam poligon, interior 20 m, zona tepian ±20 m. Pulau/lubang daratan dipertahankan. Zona 20 m adalah pilihan operasional, bukan angka akurasi batas yang terukur. Mask SCL 6 lama sudah diganti di lokasi yang sama. Domain belum dikunci. |
+| Mask kualitas dan indeks [FAKTA] | Empat mask kualitas dua mode serta NDVI/FAI empat band dibuat ulang pada grid baru. Indeks tetap mencakup ROI termasuk daratan, karena batas OSM masih berkonflik dengan genangan yang terlihat. Domain dipisahkan untuk review. Mask ketat, diagnostik dan buffer awan 20 m tetap sama. SCL belum mendeteksi glint. |
+| Tampilan dan lembar inspeksi [FAKTA] | Dua belas PNG RGB/NIR/SWIR, empat ringkasan citra, perbandingan domain, peta lokasi 32 petak, lembar 32/16 petak dan pembesaran G02/G04/K01 diperbarui pada grid baru. Tampilan menggunakan peregangan; detail sumber tetap 10/20 m. |
+| Label campuran per piksel [FAKTA AUDIT] | G02/G04/K01 ditinjau sebagai 75 piksel. Bukti RGB/NIR/SWIR saat ini belum menetapkan kelas pasti per piksel, sehingga review operasional 99 dicatat. Usulan class_id, geometri dan konfirmasi pengguna dipertahankan. Pembaca label menerapkan review piksel berdasarkan koordinat fisik, bukan baris/kolom lama. Tidak ada label empat kelas baru yang diklaim terkonfirmasi. |
+| Label dan statistik [FAKTA] | Petak 2025 tetap 32 x 25 = 800 piksel. Setelah review prioritas, 725 masih membawa label usulan dan 75 ambigu, sebelum mask/domain. Rincian 200 jernih, 200 keruh, 150 gulma, 175 keramba, 75 ambigu. Ini belum 725 ground truth final. mean_ndvi/mean_fai memakai indeks ketat yang diperbarui, FAI dalam satuan reflektansi. |
+| Pemeriksaan teknis [FAKTA] | Audit sumber, overlap, grid, mask, zona tepian, indeks seluruh piksel, geometri/usulan label dan penerapan 75 review ambigu lulus. Pengulangan alur tidak mengubah hash TIFF masukan. Tidak ada pelatihan ML. Bukti di verifikasi_domain_label.json dan pemeriksaan_hasil_pra_tubes.json. |
 
-| Pekerjaan / Pertanyaan | Status | Hasil yang Berlaku dan Bukti |
-|---|:---:|---|
-| **Penyelarasan Materi Kuliah PCD** | [FAKTA] | Materi resmi perkuliahan Dr. Priyanto Hidayatullah (`C:\Users\Lenovo\OneDrive - Politeknik Negeri Bandung\Materi Farhan Fauzan\Semester 5\PCD`) mencakup Bab 1 s.d. 14. Materi yang telah diajarkan di kelas adalah Bab 1–11 (terakhir Kontur). Seluruh operasi Tubes mencakup materi Bab 3 s.d. 11, ditambah Bab 13 Tekstur GLCM sebagai nilai tambah. |
-| **Klarifikasi NDWI vs MNDWI vs NDVI/FAI** | [FAKTA] | Menjawab tugas praktikum GEE mahasiswa sebelumnya (`[GEE2026_3B_D4_2024]_ModulGEE_059_060.docx`): NDWI (McFeeters) dan MNDWI (Xu) digunakan untuk **Water Masking** (memotong batas daratan). Sedangkan untuk **mendeteksi alga/gulma di atas substrat perairan** digunakan aljabar **NDVI** dan **FAI** bersama 6 band reflektansi SR dan tekstur GLCM. |
-| **Pembeda Vegetasi Darat vs Alga Air di False Color** | [FAKTA] | Pada False Color (B8-B4-B3), klorofil darat dan alga air sama-sama memantulkan NIR sehingga berwarna merah. Pembedaan dilakukan melalui 3 pilar: (1) *Water Masking* biner (MNDWI > 0 & SCL == 6) yang menyingkirkan daratan di awal, (2) Respon Band 11 (SWIR) dan formula FAI baseline yang memanfaatkan penyerapan total SWIR oleh air, dan (3) Karakteristik spasial/temporal tutupan terapung. |
-| **Dimensi dan Format Piksel Citra Satelit** | [FAKTA] | Format bujur sangkar kaku (seperti 1000 × 1000) hanya wajib pada arsitektur CNN klasik tertentu. Pada PCD Penginderaan Jauh berbasis piksel, citra diproses per piksel ($N \times D$). Dimensi geografis alami masing-masing waduk dipertahankan utuh untuk menjaga integritas danau, dengan syarat mutlak resolusi spasial seragam ($10{,}0\text{ m} \times 10{,}0\text{ m}$) dan proyeksi `EPSG:32748`. |
-| **Kecukupan Ukuran Dataset (Sampling Ground Truth)** | [FAKTA] | Percontohan 16 petak kemarin hanyalah uji kelayakan awal (*pilot*). Untuk dataset utama 2025, strategi diperluas menjadi **8–10 poligon independen per kelas di Cirata 2025** (menghasilkan total **~3.200–4.000 piksel berlabel**) ditambah sampel uji di Saguling dan Jatiluhur. Skema ini memenuhi standar statistik tanpa membebani verifikasi manusia. |
-| **Konsensus Percontohan Cirata 2026 (16 Petak)** | [FAKTA] | Pembacaan visual independen dua penilai menghasilkan kesepakatan awal 12/16 (75,0%, Cohen's Kappa = 0,636). Diskusi rekonsiliasi menetapkan konsensus 100%: 4 Air (`P01, P03, P10, P12`), 6 Gulma (`P02, P04, P07, P09, P13, P15`), dan 6 Ambigu/Keramba (`P05, P06, P08, P11, P14, P16`). Aturan dominansi (>70%) petak 5 × 5 dikunci di `reference_observations.json`. |
-| **Penanganan Berkas GeoTIFF Ilmiah** | [FAKTA] | Berkas `.tif` adalah GeoTIFF 7-band Float32 yang membutuhkan software GIS / Python sehingga tidak dapat dibuka oleh Windows Photos bawaan. Untuk keperluan inspeksi visual oleh manusia, telah disediakan berkas pendamping format PNG 8-bit standar (`*_rgb_tampilan.png`, `*_falsecolor_tampilan.png`, `*_swir_tampilan.png`). |
-| **Pemisahan Model B vs Model C** | [ASUMSI] | Model B mengandalkan 8 fitur spektral ($B2, B3, B4, B8, B11, B12, \text{NDVI}, \text{FAI}$). Model C menambahkan 6 fitur tekstur spasial GLCM Band 8 (Kontras, Disimilaritas, Homogenitas, Energi, Korelasi, ASM). Asumsi bahwa GLCM mampu menekan alarm palsu keramba diuji menggunakan *Paired Block Bootstrap* 2.000 iterasi. |
+## Cakupan domain kandidat
 
----
+Jumlah piksel di bawah berasal dari rasterisasi batas OSM beserta konteks inlet, bukan pengukuran luas genangan aktual. Persentase ketat memakai penyebut piksel **di dalam kandidat domain**, berbeda dengan persentase ROI pada ringkasan umum.
 
-## Katalog Operasi PCD yang Diterapkan dalam Tugas Besar
+| Waduk | Tanggal | Baris x kolom TIFF | Piksel dalam kandidat domain | Lolos kualitas ketat di domain |
+|---|---|---:|---:|---:|
+| Cirata | 2025-05-05 | 1683 x 1578 | 564,883 | 99.46% |
+| Cirata | 2026-06-22 | 1683 x 1578 | 564,883 | 97.78% |
+| Jatiluhur | 2025-09-05 | 2185 x 2036 | 713,061 | 99.80% |
+| Saguling | 2025-07-24 | 1449 x 2252 | 357,080 | 100.00% |
 
-Seluruh tahapan teknis pada [coba.py](coba.py) bersumber langsung dari teori Pengolahan Citra Digital:
+## Temuan terbuka yang memengaruhi tahap selanjutnya
 
-1. **Representasi & I/O Citra Multi-Kanal (Materi Bab 3):**
-   - Konversi data raster multi-band menjadi matriks NumPy ($H \times W \times C$) presisi Float32.
-   - Penjajaran grid spasial band 20 m ke grid 10 m pada sistem proyeksi UTM 48S (`EPSG:32748`).
-2. **Operasi Titik & Aljabar Citra / Band Math (Materi Bab 4):**
-   - Skalasi radiometrik linier: $\text{SR} = (\text{DN} \times 0{,}0001) - 0{,}1$.
-   - Rasio kanal spektral ternormalisasi: $\text{NDVI} = \frac{B8 - B4}{B8 + B4}$ dan $\text{MNDWI} = \frac{B3 - B11}{B3 + B11}$.
-   - Interpolasi garis dasar 3-kanal: $\text{FAI} = B8 - [B4 + (B11 - B4) \times 0{,}179894]$.
-   - Operasi logika Boolean (`AND`, `OR`, `NOT`) untuk seleksi kualitas amatan.
-3. **Peningkatan Kualitas Citra & Operasi Histogram (Materi Bab 5 & 8):**
-   - Peregangan kontras (*Contrast Stretching*) linier persentil 1%–99% ke rentang 8-bit $[0, 255]$ untuk menghasilkan visualisasi alami dan inframerah jernih.
-4. **Segmentasi Citra & Morfologi Spasial (Materi Bab 9):**
-   - Pengambangan biner (*Binary Thresholding*): $\text{MNDWI} > 0 \land \text{SCL} == 6$ untuk *Water Masking*.
-   - Morfologi dilasi biner (*Spatial Buffering*): Pelebaran masker awan/bayangan 2 piksel (radius 20 m) untuk meniadakan gangguan hamburan di pinggiran awan (*adjacency effect*).
-   - Rasterisasi vektor (*Vector-to-Raster Burn-in*): Konversi poligon GeoJSON ke kisi piksel diskret.
-5. **Operasi Ketetanggaan Spasial & Ekstraksi Tekstur Orde Kedua (Materi Bab 6 & 13):**
-   - Filter jendela spasial lokal (*moving window* $5 \times 5$ piksel / $50\text{ m} \times 50\text{ m}$) pada kanal Band 8 NIR.
-   - Kuantisasi derajat keabuan (16 level diskret) tanpa kebocoran data (*anti-leakage*).
-   - Ekstraksi 6 fitur tekstur Haralick GLCM: *Contrast, Dissimilarity, Homogeneity, Energy, Correlation, ASM*.
-6. **Deteksi Tepi & Ekstraksi Kontur (Materi Bab 10 & 11):**
-   - Pelacakan batas (*boundary following*) garis pantai waduk untuk mencegah pencampuran darat-air.
-   - Ekstraksi kontur klaster hamparan gulma untuk delineasi spasial dan estimasi luas tutupan (Hektar).
-7. **Klasifikasi Citra Multikanal & Evaluasi Pola (Pattern Recognition):**
-   - Pembentukan vektor fitur spektral-tekstur (8 dimensi vs 14 dimensi).
-   - Klasifikasi multikelas terbimbing (*Multinomial Logistic Regression L2* / *Random Forest*).
-   - Evaluasi matriks konfusi $4 \times 4$, Precision, Recall, F1-Score, dan uji signifikansi statistik *Paired Block Bootstrap* (2.000 iterasi).
+1. **Domain belum final.** Pada 32 petak Cirata 2025, kandidat batas mencakup 621/800 piksel dan mengeluarkan 179/800. Air keruh hanya 58/200 piksel di dalamnya; G02 13/25, G04 0/25. Citra menunjukkan perairan di sejumlah lokasi di luar peta. Ini konflik cakupan/tanggal yang belum menentukan apakah peta atau label salah. Batas tidak diperbesar dengan buffer untuk mengejar label.
+2. **Label prioritas belum selesai.** 75 piksel G02/G04/K01 berstatus ambigu untuk empat kelas. Masih diperlukan rujukan dan peninjau kedua untuk menerima kelas yang jelas. Perbedaan jernih/keruh serta vegetasi darat/terapung tidak ditetapkan hanya dari warna atau indeks.
+3. **Percontohan 2026.** Ada 16 petak, 400 piksel; 396 berada di domain kandidat dan 4 di luar. Kesepakatan interpretasi awal 12/16, kappa 0,636364; rekonsiliasi tercatat 4 air, 6 dugaan gulma, 6 ambigu. Ini belum validasi eksternal. Geometri geografis dipakai untuk penempatan pada grid baru.
+4. **Uji akhir belum layak.** Label Saguling/Jatiluhur belum tersedia. Domain yang mengeluarkan hampir seluruh sampel keruh belum dapat dipakai untuk evaluasi empat kelas. Skor ML eksploratif terdahulu tidak berlaku sebagai hasil akhir dan tidak dihitung ulang pada pra-tubes.
+5. **Gangguan dan objek lain.** Glint belum diberi flag/dikoreksi. Awan tebal tetap tidak teramati. Pola panel surya terapung atau objek di luar empat kelas tidak dipaksa menjadi keramba; memerlukan flag/pengecualian yang dapat dirujuk.
 
----
+## Pekerjaan yang masih memerlukan penyelesaian
 
-## Status Eksekusi Terkini (Dimutakhirkan: 12 November 2026)
+1. Periksa/digitasi batas genangan per tanggal dari citra asli RGB/NIR/SWIR dan konteks OSM. Dahulukan perairan barat Cirata dan tepian yang berkonflik; catat bagian batas yang jelas dan yang belum pasti. Batas tidak mengikuti prediksi atau diperbesar untuk mengejar label. Periksa kecukupan dukungan tekstur dan sampel keruh sebelum menentukan mask akhir.
+2. Buat/periksa label visual per piksel pada bagian yang dapat diinterpretasi, tanpa overlay hasil klasifikasi dan tanpa menjadikan indeks sebagai jawaban kelas. Catat lokasi, tanggal, dasar interpretasi, peninjau AI/manusia dan ketidakpastian. G02/G04/K01 tetap 99 bila detail sumber tidak cukup. Tambahkan kandidat dari kelompok keruh yang lebih beragam serta calon uji Saguling/Jatiluhur; tetap perlukan penilaian kedua untuk memperkuat label evaluasi. Pertahankan potensi bias sampel awal dan pisahkan label visual dari verifikasi lapangan.
+3. Tetapkan sampel pengembangan dan evaluasi menurut lokasi/kelompok sebelum pelatihan ulang. Kasus audit yang dipilih karena kesalahan tetap data pengembangan. Kunci konfigurasi sebelum menerapkan pada sampel evaluasi baru; jangan menyetel model dari hasil Saguling/Jatiluhur. Jika label/domain berubah, hitung ulang eksperimen dan jelaskan perubahan penyebut serta keterbandingan dengan hasil lama.
+4. Rapikan fungsi/perintah pemrosesan GeoTIFF baru: periksa kanal, reflektansi, CRS/grid dan nodata; bentuk mask/fitur yang sama; terapkan model terkunci; ekspor empat kelas, status review dan overlay berkoordinat. Pertahankan nama berkas acuan saat memperbarui hasil. Dukungan screenshot/RGB tidak termasuk cakupan.
+5. Perbarui laporan dengan matriks kebingungan, precision/recall/F1, salah deteksi keramba/keruh menjadi gulma serta cakupan review. Periksa sinyal lama, aturan latih dan keluaran review secara terpisah. Penilaian dari label visual AI harus disebut demikian; klaim akurasi independen menunggu rujukan dan desain evaluasi yang layak. Bagian belum teramati/ambigu tetap dicatat, dan keterbatasan domain/label tidak ditutupi oleh skor pada bagian diterima saja.
 
-* [x] **Langkah 1 (Water Masking Cirata 2025):** SELESAI. Berhasil mengunci 520.421 piksel air waduk dan mengekspor `cirata_20250505_water_mask.tif` serta tampilan komposit `cirata_20250505_water_mask_tampilan.png`.
-* [x] **Langkah 2 (Dataset 32 Petak Sampel Terverifikasi 100% Danau):** SELESAI & DIVERIFIKASI.
-  - 8 Petak Air Bersih (`W01`–`W08`), 8 Petak Air Keruh (`T01`–`T08`), 8 Petak Gulma (`G01`–`G08`), dan 8 Petak Keramba KJA (`K01`–`K08`).
-  - Telah diekspor ke GeoJSON (`data/annotations/cirata_20250505_petak_kandidat.geojson` & `hasil_analisis/02_penelitian_utama_cirata_2025/dataset_sampel_32petak/`), peta sebaran, dan lembar inspeksi resolusi tinggi.
-  - Pengujian awal di `coba.py`: Model C (Spektral + GLCM) mencapai **F1-Score Alga = 0,980** dengan tingkat False Positive 0,0%.
-* [ ] **Langkah 3 (Peta Klasifikasi Tematik 4 Warna Seluruh Danau):** Siap dieksekusi.
-* [ ] **Langkah 4 (Laporan Evaluasi & Estimasi Luas Tutupan Hektar):** Siap dieksekusi.
-* [ ] **Langkah 5 (Uji Inferensi Waduk Saguling & Jatiluhur):** Tahap akhir evaluasi generalisasi spasial.
+## Cara melanjutkan dan bertukar progres
 
----
-
-## Rencana Operasional Berikutnya
-
-1. **Langkah 1 (Water Masking 2025) [FAKTA/KODE]:**
-   - Menjalankan fungsi segmentasi biner MNDWI > 0 dan SCL pada `cirata_20250505_sr_stack.tif` untuk mengunci cermin air waduk dan mengeliminasi seluruh daratan secara otomatis.
-2. **Langkah 2 (Ekstraksi Poligon Sampel Berlabel 2025) [ASUMSI/VERIFIKASI]:**
-   - Mengambil 8–10 calon kotak poligon independen per kelas (total ~32–40 poligon, ~3.200–4.000 piksel) di Cirata 2025.
-   - Menyiapkan lembar inspeksi visual beresolusi tinggi (format PNG jernih) untuk ditinjau dan disetujui bersama pengguna sebelum dikunci.
-3. **Langkah 3 (Pelatihan Model & Uji Bootstrap B vs C) [KODE]:**
-   - Membagi blok poligon Cirata secara spasial: 50% latih vs 50% validasi.
-   - Melatih Model B (Spektral) dan Model C (Spektral + Tekstur GLCM).
-   - Mengukur F1 Alga/Gulma, False Positive Keramba/Air Keruh, dan Paired Block Bootstrap 2.000 iterasi ($p < 0{,}05$).
-4. **Langkah 4 (Uji Transfer Spasial Lintas Waduk) [KODE]:**
-   - Menguji model terlatih pada citra Saguling (24 Juli 2025) dan Jatiluhur (5 September 2025) untuk mengukur generalisasi model di luar waduk pelatihan.
-5. **Langkah 5 (Peta Tematik & Estimasi Luas Tutupan) [LAPORAN]:**
-   - Menghasilkan peta klasifikasi 4 warna di atas waduk (Biru, Cokelat, Hijau/Merah, Oranye).
-   - Menghitung luas tutupan eceng gondok dalam satuan Hektar (Ha) untuk disajikan dalam laporan akhir Tubes PCD.
+Jalankan python pipeline_pcd.py, python -m scripts.periksa_hasil_pra_tubes dan python -m scripts.periksa_domain_label dari folder utama dengan lingkungan yang dijelaskan di README. Pengolahan lokal tidak mengunduh ulang citra. Gunakan satu versi PROGRES/KONTEKS bersama. Saat folder terpisah, sertakan kode, label dan empat TIFF terbaru; dokumen konteks saja tidak memindahkan data. Update keputusan yang masih berlaku dan hapus/ganti informasi yang sudah usang.

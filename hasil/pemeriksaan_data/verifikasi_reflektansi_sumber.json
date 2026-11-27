@@ -1,0 +1,736 @@
+{
+  "checked_at_utc": "2026-11-13T02:09:43.423375+00:00",
+  "scenes": {
+    "cirata_20250505": {
+      "product_id": "S2A_48MYT_20250505_1_L2A",
+      "points": [
+        {
+          "row": 420,
+          "col": 394,
+          "x_utm": 751385.0,
+          "y_utm": 9256935.0,
+          "cog_dn": [
+            273,
+            306,
+            243,
+            213,
+            269,
+            210
+          ]
+        },
+        {
+          "row": 420,
+          "col": 789,
+          "x_utm": 755335.0,
+          "y_utm": 9256935.0,
+          "cog_dn": [
+            288,
+            498,
+            908,
+            2240,
+            1711,
+            1023
+          ]
+        },
+        {
+          "row": 420,
+          "col": 1183,
+          "x_utm": 759275.0,
+          "y_utm": 9256935.0,
+          "cog_dn": [
+            714,
+            1164,
+            1172,
+            1632,
+            701,
+            420
+          ]
+        },
+        {
+          "row": 841,
+          "col": 394,
+          "x_utm": 751385.0,
+          "y_utm": 9252725.0,
+          "cog_dn": [
+            255,
+            306,
+            167,
+            121,
+            78,
+            55
+          ]
+        },
+        {
+          "row": 841,
+          "col": 789,
+          "x_utm": 755335.0,
+          "y_utm": 9252725.0,
+          "cog_dn": [
+            193,
+            420,
+            192,
+            3408,
+            1598,
+            663
+          ]
+        },
+        {
+          "row": 841,
+          "col": 1183,
+          "x_utm": 759275.0,
+          "y_utm": 9252725.0,
+          "cog_dn": [
+            248,
+            558,
+            247,
+            3619,
+            1257,
+            485
+          ]
+        },
+        {
+          "row": 1262,
+          "col": 394,
+          "x_utm": 751385.0,
+          "y_utm": 9248515.0,
+          "cog_dn": [
+            498,
+            628,
+            696,
+            975,
+            1068,
+            637
+          ]
+        },
+        {
+          "row": 1262,
+          "col": 789,
+          "x_utm": 755335.0,
+          "y_utm": 9248515.0,
+          "cog_dn": [
+            324,
+            598,
+            525,
+            2578,
+            1925,
+            1057
+          ]
+        },
+        {
+          "row": 1262,
+          "col": 1183,
+          "x_utm": 759275.0,
+          "y_utm": 9248515.0,
+          "cog_dn": [
+            372,
+            460,
+            290,
+            2322,
+            1357,
+            622
+          ]
+        }
+      ],
+      "cog_urls": {
+        "blue": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/M/YT/2025/5/S2A_48MYT_20250505_1_L2A/B02.tif",
+        "green": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/M/YT/2025/5/S2A_48MYT_20250505_1_L2A/B03.tif",
+        "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/M/YT/2025/5/S2A_48MYT_20250505_1_L2A/B04.tif",
+        "nir": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/M/YT/2025/5/S2A_48MYT_20250505_1_L2A/B08.tif",
+        "swir16": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/M/YT/2025/5/S2A_48MYT_20250505_1_L2A/B11.tif",
+        "swir22": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/M/YT/2025/5/S2A_48MYT_20250505_1_L2A/B12.tif"
+      },
+      "grid": {
+        "shape": [
+          1683,
+          1578
+        ],
+        "transform": [
+          10.0,
+          0.0,
+          747440.0,
+          0.0,
+          -10.0,
+          9261140.0
+        ],
+        "crs": "EPSG:32748"
+      },
+      "jp2_samples": [
+        {
+          "band": "red",
+          "jp2_dn": 1192,
+          "cog_dn": 192,
+          "jp2_minus_cog": 1000,
+          "url": "https://sentinel-s2-l2a.s3.amazonaws.com/tiles/48/M/YT/2025/5/5/1/R10m/B04.jp2",
+          "row": 841,
+          "col": 789
+        },
+        {
+          "band": "nir",
+          "jp2_dn": 4408,
+          "cog_dn": 3408,
+          "jp2_minus_cog": 1000,
+          "url": "https://sentinel-s2-l2a.s3.amazonaws.com/tiles/48/M/YT/2025/5/5/1/R10m/B08.jp2",
+          "row": 841,
+          "col": 789
+        }
+      ],
+      "item_boa_offset_applied": true,
+      "conclusion": "COG sudah dikurangi 1000 DN; SR = COG * 0.0001"
+    },
+    "cirata_20260622": {
+      "product_id": "S2B_48MYT_20260622_0_L2A",
+      "points": [
+        {
+          "row": 420,
+          "col": 394,
+          "x_utm": 751385.0,
+          "y_utm": 9256935.0,
+          "cog_dn": [
+            606,
+            556,
+            429,
+            501,
+            308,
+            244
+          ]
+        },
+        {
+          "row": 420,
+          "col": 789,
+          "x_utm": 755335.0,
+          "y_utm": 9256935.0,
+          "cog_dn": [
+            587,
+            681,
+            753,
+            2321,
+            1610,
+            1007
+          ]
+        },
+        {
+          "row": 420,
+          "col": 1183,
+          "x_utm": 759275.0,
+          "y_utm": 9256935.0,
+          "cog_dn": [
+            618,
+            795,
+            500,
+            3161,
+            1548,
+            801
+          ]
+        },
+        {
+          "row": 841,
+          "col": 394,
+          "x_utm": 751385.0,
+          "y_utm": 9252725.0,
+          "cog_dn": [
+            562,
+            562,
+            399,
+            384,
+            124,
+            79
+          ]
+        },
+        {
+          "row": 841,
+          "col": 789,
+          "x_utm": 755335.0,
+          "y_utm": 9252725.0,
+          "cog_dn": [
+            595,
+            730,
+            411,
+            3090,
+            1475,
+            683
+          ]
+        },
+        {
+          "row": 841,
+          "col": 1183,
+          "x_utm": 759275.0,
+          "y_utm": 9252725.0,
+          "cog_dn": [
+            664,
+            781,
+            487,
+            3191,
+            1315,
+            600
+          ]
+        },
+        {
+          "row": 1262,
+          "col": 394,
+          "x_utm": 751385.0,
+          "y_utm": 9248515.0,
+          "cog_dn": [
+            571,
+            646,
+            436,
+            2410,
+            1335,
+            749
+          ]
+        },
+        {
+          "row": 1262,
+          "col": 789,
+          "x_utm": 755335.0,
+          "y_utm": 9248515.0,
+          "cog_dn": [
+            587,
+            709,
+            447,
+            3208,
+            1554,
+            809
+          ]
+        },
+        {
+          "row": 1262,
+          "col": 1183,
+          "x_utm": 759275.0,
+          "y_utm": 9248515.0,
+          "cog_dn": [
+            706,
+            776,
+            511,
+            2174,
+            1150,
+            529
+          ]
+        }
+      ],
+      "cog_urls": {
+        "blue": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/M/YT/2026/6/S2B_48MYT_20260622_0_L2A/B02.tif",
+        "green": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/M/YT/2026/6/S2B_48MYT_20260622_0_L2A/B03.tif",
+        "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/M/YT/2026/6/S2B_48MYT_20260622_0_L2A/B04.tif",
+        "nir": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/M/YT/2026/6/S2B_48MYT_20260622_0_L2A/B08.tif",
+        "swir16": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/M/YT/2026/6/S2B_48MYT_20260622_0_L2A/B11.tif",
+        "swir22": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/M/YT/2026/6/S2B_48MYT_20260622_0_L2A/B12.tif"
+      },
+      "grid": {
+        "shape": [
+          1683,
+          1578
+        ],
+        "transform": [
+          10.0,
+          0.0,
+          747440.0,
+          0.0,
+          -10.0,
+          9261140.0
+        ],
+        "crs": "EPSG:32748"
+      },
+      "jp2_samples": [
+        {
+          "band": "red",
+          "jp2_dn": 1411,
+          "cog_dn": 411,
+          "jp2_minus_cog": 1000,
+          "url": "https://sentinel-s2-l2a.s3.amazonaws.com/tiles/48/M/YT/2026/6/22/0/R10m/B04.jp2",
+          "row": 841,
+          "col": 789
+        },
+        {
+          "band": "nir",
+          "jp2_dn": 4090,
+          "cog_dn": 3090,
+          "jp2_minus_cog": 1000,
+          "url": "https://sentinel-s2-l2a.s3.amazonaws.com/tiles/48/M/YT/2026/6/22/0/R10m/B08.jp2",
+          "row": 841,
+          "col": 789
+        }
+      ],
+      "item_boa_offset_applied": true,
+      "conclusion": "COG sudah dikurangi 1000 DN; SR = COG * 0.0001"
+    },
+    "jatiluhur_20250905": {
+      "product_id": "S2B_48MYT_20250905_0_L2A",
+      "points": [
+        {
+          "row": 546,
+          "col": 509,
+          "x_utm": 756935.0,
+          "y_utm": 9277785.0,
+          "cog_dn": [
+            585,
+            534,
+            423,
+            402,
+            284,
+            241
+          ]
+        },
+        {
+          "row": 546,
+          "col": 1018,
+          "x_utm": 762025.0,
+          "y_utm": 9277785.0,
+          "cog_dn": [
+            570,
+            504,
+            366,
+            296,
+            107,
+            89
+          ]
+        },
+        {
+          "row": 546,
+          "col": 1527,
+          "x_utm": 767115.0,
+          "y_utm": 9277785.0,
+          "cog_dn": [
+            739,
+            914,
+            862,
+            2722,
+            2276,
+            1921
+          ]
+        },
+        {
+          "row": 1092,
+          "col": 509,
+          "x_utm": 756935.0,
+          "y_utm": 9272325.0,
+          "cog_dn": [
+            684,
+            969,
+            858,
+            2705,
+            2778,
+            1745
+          ]
+        },
+        {
+          "row": 1092,
+          "col": 1018,
+          "x_utm": 762025.0,
+          "y_utm": 9272325.0,
+          "cog_dn": [
+            417,
+            588,
+            373,
+            3329,
+            1881,
+            1075
+          ]
+        },
+        {
+          "row": 1092,
+          "col": 1527,
+          "x_utm": 767115.0,
+          "y_utm": 9272325.0,
+          "cog_dn": [
+            552,
+            687,
+            434,
+            3804,
+            1969,
+            935
+          ]
+        },
+        {
+          "row": 1638,
+          "col": 509,
+          "x_utm": 756935.0,
+          "y_utm": 9266865.0,
+          "cog_dn": [
+            522,
+            683,
+            382,
+            3172,
+            1807,
+            910
+          ]
+        },
+        {
+          "row": 1638,
+          "col": 1018,
+          "x_utm": 762025.0,
+          "y_utm": 9266865.0,
+          "cog_dn": [
+            566,
+            698,
+            480,
+            3086,
+            1905,
+            956
+          ]
+        },
+        {
+          "row": 1638,
+          "col": 1527,
+          "x_utm": 767115.0,
+          "y_utm": 9266865.0,
+          "cog_dn": [
+            1338,
+            1388,
+            1246,
+            2546,
+            2004,
+            1389
+          ]
+        }
+      ],
+      "cog_urls": {
+        "blue": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/M/YT/2025/9/S2B_48MYT_20250905_0_L2A/B02.tif",
+        "green": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/M/YT/2025/9/S2B_48MYT_20250905_0_L2A/B03.tif",
+        "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/M/YT/2025/9/S2B_48MYT_20250905_0_L2A/B04.tif",
+        "nir": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/M/YT/2025/9/S2B_48MYT_20250905_0_L2A/B08.tif",
+        "swir16": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/M/YT/2025/9/S2B_48MYT_20250905_0_L2A/B11.tif",
+        "swir22": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/M/YT/2025/9/S2B_48MYT_20250905_0_L2A/B12.tif"
+      },
+      "grid": {
+        "shape": [
+          2185,
+          2036
+        ],
+        "transform": [
+          10.0,
+          0.0,
+          751840.0,
+          0.0,
+          -10.0,
+          9283250.0
+        ],
+        "crs": "EPSG:32748"
+      },
+      "jp2_samples": [
+        {
+          "band": "red",
+          "jp2_dn": 1373,
+          "cog_dn": 373,
+          "jp2_minus_cog": 1000,
+          "url": "https://sentinel-s2-l2a.s3.amazonaws.com/tiles/48/M/YT/2025/9/5/0/R10m/B04.jp2",
+          "row": 1092,
+          "col": 1018
+        },
+        {
+          "band": "nir",
+          "jp2_dn": 4329,
+          "cog_dn": 3329,
+          "jp2_minus_cog": 1000,
+          "url": "https://sentinel-s2-l2a.s3.amazonaws.com/tiles/48/M/YT/2025/9/5/0/R10m/B08.jp2",
+          "row": 1092,
+          "col": 1018
+        }
+      ],
+      "item_boa_offset_applied": true,
+      "conclusion": "COG sudah dikurangi 1000 DN; SR = COG * 0.0001"
+    },
+    "saguling_20250724": {
+      "product_id": "S2A_48MYT_20250724_1_L2A",
+      "points": [
+        {
+          "row": 362,
+          "col": 563,
+          "x_utm": 762995.0,
+          "y_utm": 9237645.0,
+          "cog_dn": [
+            283,
+            466,
+            312,
+            2591,
+            1768,
+            1052
+          ]
+        },
+        {
+          "row": 362,
+          "col": 1126,
+          "x_utm": 768625.0,
+          "y_utm": 9237645.0,
+          "cog_dn": [
+            440,
+            702,
+            517,
+            3059,
+            2330,
+            1419
+          ]
+        },
+        {
+          "row": 362,
+          "col": 1689,
+          "x_utm": 774255.0,
+          "y_utm": 9237645.0,
+          "cog_dn": [
+            457,
+            431,
+            345,
+            334,
+            174,
+            131
+          ]
+        },
+        {
+          "row": 724,
+          "col": 563,
+          "x_utm": 762995.0,
+          "y_utm": 9234025.0,
+          "cog_dn": [
+            626,
+            858,
+            958,
+            2348,
+            1602,
+            1030
+          ]
+        },
+        {
+          "row": 724,
+          "col": 1126,
+          "x_utm": 768625.0,
+          "y_utm": 9234025.0,
+          "cog_dn": [
+            197,
+            258,
+            162,
+            54,
+            74,
+            60
+          ]
+        },
+        {
+          "row": 724,
+          "col": 1689,
+          "x_utm": 774255.0,
+          "y_utm": 9234025.0,
+          "cog_dn": [
+            298,
+            364,
+            302,
+            450,
+            148,
+            121
+          ]
+        },
+        {
+          "row": 1086,
+          "col": 563,
+          "x_utm": 762995.0,
+          "y_utm": 9230405.0,
+          "cog_dn": [
+            368,
+            477,
+            278,
+            2660,
+            1663,
+            729
+          ]
+        },
+        {
+          "row": 1086,
+          "col": 1126,
+          "x_utm": 768625.0,
+          "y_utm": 9230405.0,
+          "cog_dn": [
+            256,
+            438,
+            249,
+            2918,
+            1749,
+            900
+          ]
+        },
+        {
+          "row": 1086,
+          "col": 1689,
+          "x_utm": 774255.0,
+          "y_utm": 9230405.0,
+          "cog_dn": [
+            116,
+            264,
+            115,
+            2900,
+            1408,
+            558
+          ]
+        }
+      ],
+      "cog_urls": {
+        "blue": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/M/YT/2025/7/S2A_48MYT_20250724_1_L2A/B02.tif",
+        "green": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/M/YT/2025/7/S2A_48MYT_20250724_1_L2A/B03.tif",
+        "red": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/M/YT/2025/7/S2A_48MYT_20250724_1_L2A/B04.tif",
+        "nir": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/M/YT/2025/7/S2A_48MYT_20250724_1_L2A/B08.tif",
+        "swir16": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/M/YT/2025/7/S2A_48MYT_20250724_1_L2A/B11.tif",
+        "swir22": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/48/M/YT/2025/7/S2A_48MYT_20250724_1_L2A/B12.tif"
+      },
+      "grid": {
+        "shape": [
+          1449,
+          2252
+        ],
+        "transform": [
+          10.0,
+          0.0,
+          757360.0,
+          0.0,
+          -10.0,
+          9241270.0
+        ],
+        "crs": "EPSG:32748"
+      },
+      "jp2_samples": [
+        {
+          "band": "red",
+          "jp2_dn": 1162,
+          "cog_dn": 162,
+          "jp2_minus_cog": 1000,
+          "url": "https://sentinel-s2-l2a.s3.amazonaws.com/tiles/48/M/YT/2025/7/24/1/R10m/B04.jp2",
+          "row": 724,
+          "col": 1126
+        },
+        {
+          "band": "nir",
+          "jp2_dn": 1054,
+          "cog_dn": 54,
+          "jp2_minus_cog": 1000,
+          "url": "https://sentinel-s2-l2a.s3.amazonaws.com/tiles/48/M/YT/2025/7/24/1/R10m/B08.jp2",
+          "row": 724,
+          "col": 1126
+        }
+      ],
+      "item_boa_offset_applied": true,
+      "conclusion": "COG sudah dikurangi 1000 DN; SR = COG * 0.0001"
+    }
+  },
+  "local_validation": {
+    "cirata_20250505": {
+      "status": "pass",
+      "n_band_samples": 54,
+      "max_abs_error_sr": 1.282691952653181e-08,
+      "max_abs_error_if_add_0_1": 0.10000001482963561
+    },
+    "cirata_20260622": {
+      "status": "pass",
+      "n_band_samples": 54,
+      "max_abs_error_sr": 1.4543533322086688e-08,
+      "max_abs_error_if_add_0_1": 0.10000001034736633
+    },
+    "jatiluhur_20250905": {
+      "status": "pass",
+      "n_band_samples": 54,
+      "max_abs_error_sr": 1.2302398710861695e-08,
+      "max_abs_error_if_add_0_1": 0.10000001502037048
+    },
+    "saguling_20250724": {
+      "status": "pass",
+      "n_band_samples": 54,
+      "max_abs_error_sr": 9.870529171784881e-09,
+      "max_abs_error_if_add_0_1": 0.10000001072883605
+    }
+  },
+  "local_checked_at_utc": "2026-11-27T05:50:02.006203+00:00"
+}

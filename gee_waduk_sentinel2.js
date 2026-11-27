@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * SKRIP GOOGLE EARTH ENGINE (GEE) — SESUAI PROTOKOL v2.7 & SPESIFIKASI v1.8
+ * SKRIP GOOGLE EARTH ENGINE (GEE) — SESUAI PROTOKOL v2.8 & SPESIFIKASI v1.9
  * Tugas Besar Pengolahan Citra Digital (PCD)
  *
  * Target 4 Kelas:
@@ -14,14 +14,14 @@
  *   - Saguling  : S2 2025-07-24                 (Rujukan GE: 25 Juli 2025)
  *   - Jatiluhur : S2 2025-09-05                 (Rujukan GE: 5 September 2025)
  *
- * Ketentuan Spesifikasi Tahap 2 v1.8 yang Diterapkan:
+ * Ketentuan Spesifikasi Tahap 2 v1.9 yang Diterapkan:
  *   1. Produk: COPERNICUS/S2_SR_HARMONIZED, konversi SR = DN * 0.0001 (sekali).
  *   2. Enam band SR: B2, B3, B4, B8 (10 m asli) + B11, B12 (20 m -> 10 m bilinear).
  *   3. Band kualitas: SCL (20 m -> 10 m nearest-neighbor).
  *   4. Mengekspor data PRA-MASK (dengan nodata = -9999) beserta band SCL,
  *      flag Mode Ketat, dan flag Mode Diagnostik agar bayangan/cirrus (SCL 3/10)
  *      dan buffer 20 m tidak hilang permanen.
- *   5. Menambahkan konteks buffer 100 m di luar ROI kajian untuk jendela GLCM.
+ *   5. ROI diperluas untuk memuat poligon peta dan konteks minimal 100 m.
  * ============================================================================
  */
 
@@ -30,17 +30,17 @@
 // ----------------------------------------------------------------------------
 var CANDIDATES_2025 = {
   'Cirata': {
-    roi: ee.Geometry.Rectangle([107.25, -6.83, 107.38, -6.68]),
+    roi: ee.Geometry.Rectangle([107.2389779701088, -6.830708902817259, 107.38080098628394, -6.679365304560519]),
     targetDate: '2025-05-05', // Alternatif: '2025-05-08' (GE rujukan: 2025-05-14)
     geRefDate: '2025-05-14'
   },
   'Saguling': {
-    roi: ee.Geometry.Rectangle([107.33, -6.97, 107.47, -6.86]),
+    roi: ee.Geometry.Rectangle([107.32939854786936, -6.9883810839589575, 107.53239043333006, -6.858504451589584]),
     targetDate: '2025-07-24', // GE rujukan: 2025-07-25
     geRefDate: '2025-07-25'
   },
   'Jatiluhur': {
-    roi: ee.Geometry.Rectangle([107.32, -6.60, 107.46, -6.48]),
+    roi: ee.Geometry.Rectangle([107.2780577625735, -6.675879320682946, 107.46103923983478, -6.479323788199829]),
     targetDate: '2025-09-05', // GE rujukan: 2025-09-05
     geRefDate: '2025-09-05'
   }
@@ -50,8 +50,8 @@ var CANDIDATES_2025 = {
 var ACTIVE_RESERVOIR = 'Cirata';
 var cfg = CANDIDATES_2025[ACTIVE_RESERVOIR];
 
-// Tambahkan buffer konteks 100 m sesuai Spesifikasi Tahap 2 Bagian 5
-var roiBuffered = cfg.roi.buffer(100).bounds();
+// ROI mencakup poligon peta dan konteks minimal 100 m; diperbarui 13 November 2026.
+var roiBuffered = cfg.roi; // ROI sudah diperluas dan memuat konteks batas OSM.
 
 // ----------------------------------------------------------------------------
 // 2. AMBIL CITRA SENTINEL-2 PER TANGGAL AKUISISI
@@ -61,10 +61,11 @@ var endDate   = startDate.advance(1, 'day');
 
 var s2Col = ee.ImageCollection('COPERNICUS/S2_SR_HARMONIZED')
   .filterBounds(roiBuffered)
-  .filterDate(startDate, endDate);
+  .filterDate(startDate, endDate)
+  .filter(ee.Filter.eq('MGRS_TILE', '48MYT'));
 
 print('=== WADUK:', ACTIVE_RESERVOIR, '| Tanggal Target:', cfg.targetDate, '===');
-print('Tanggal Rujukan Historis Google Earth:', cfg.geRefDate);
+print('Tanggal slider Google Earth, bukan tanggal akuisisi label terverifikasi:', cfg.geRefDate);
 print('Granula ditemukan pada tanggal target:', s2Col);
 
 var rawImg = ee.Image(s2Col.first());

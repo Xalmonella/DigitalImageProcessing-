@@ -1,0 +1,59 @@
+{
+  "scope": "data integrity, not class accuracy",
+  "observations": [
+    {
+      "prefix": "cirata_20250505",
+      "status": "pass",
+      "tiff_sha256": "2df8372a1408012e241711fc9ee5eff876a0de309871b2c5180ee41df3c80870",
+      "maximum_index_storage_error": 2.9802275980372883e-08,
+      "checks": [
+        "source_samples",
+        "grid",
+        "SCL_and_nodata_integrity",
+        "quality_modes",
+        "all_pixels_index_formula_and_nodata"
+      ]
+    },
+    {
+      "prefix": "cirata_20260622",
+      "status": "pass",
+      "tiff_sha256": "25b31479918a08e53dc7b0c9c8744c6b2a6572e71172e653a03e580b8ba9252d",
+      "maximum_index_storage_error": 2.9802302514703172e-08,
+      "checks": [
+        "source_samples",
+        "grid",
+        "SCL_and_nodata_integrity",
+        "quality_modes",
+        "all_pixels_index_formula_and_nodata"
+      ]
+    },
+    {
+      "prefix": "jatiluhur_20250905",
+      "status": "pass",
+      "tiff_sha256": "48b42085f03069e27452c7d680a411d45fd88dff922d8dbde8c155e6a3f1029e",
+      "maximum_index_storage_error": 2.9802322387695312e-08,
+      "checks": [
+        "source_samples",
+        "grid",
+        "SCL_and_nodata_integrity",
+        "quality_modes",
+        "all_pixels_index_formula_and_nodata"
+      ]
+    },
+    {
+      "prefix": "saguling_20250724",
+      "status": "pass",
+      "tiff_sha256": "7f2411431233bbbed81b061d86c6da7f5c3348ec452c004a659a08d71bbd989d",
+      "maximum_index_storage_error": 2.9802322387695312e-08,
+      "checks": [
+        "source_samples",
+        "grid",
+        "SCL_and_nodata_integrity",
+        "quality_modes",
+        "all_pixels_index_formula_and_nodata"
+      ]
+    }
+  ],
+  "sample_index_attributes": "pass",
+  "preserved_label_geometry_review_sha256": "131185a5e77844eb9c4f4f404c106b5e24130fae88159d4cf4a141670ab0d6db"
+}

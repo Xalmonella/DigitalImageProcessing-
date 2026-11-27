@@ -1,0 +1,7 @@
+{
+  "scope": "numerics, mask handling, split integrity; not independent class accuracy",
+  "tests_run": 18,
+  "failures": 0,
+  "errors": 0,
+  "passed": true
+}

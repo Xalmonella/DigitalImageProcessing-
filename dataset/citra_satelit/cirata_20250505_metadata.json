@@ -1,0 +1,63 @@
+{
+  "reservoir": "Cirata",
+  "target_date": "2025-05-05",
+  "product_id": "S2A_48MYT_20250505_1_L2A",
+  "bbox_lonlat": [
+    107.2389779701088,
+    -6.830708902817259,
+    107.38080098628394,
+    -6.679365304560519
+  ],
+  "crs": "EPSG:32748",
+  "resolution_m": 10,
+  "dimensions": [
+    1683,
+    1578
+  ],
+  "bands": [
+    "B2",
+    "B3",
+    "B4",
+    "B8",
+    "B11",
+    "B12",
+    "SCL"
+  ],
+  "scale_applied": true,
+  "scale_formula": "rho = COG_DN * 0.0001 (DN 0 masked; BOA offset already applied in COG)",
+  "resampling": {
+    "SWIR": "bilinear",
+    "SCL": "nearest"
+  },
+  "nodata": -9999.0,
+  "quality_status": "calibrated_expanded_roi_domain_candidate_labels_pending",
+  "quality_note": "Reflektansi mengikuti audit COG/JP2. Domain kartografis kandidat dan label campuran belum final.",
+  "reflectance_correction": {
+    "method": "Built from audited COG DN * 0.0001",
+    "source_evidence": "hasil/pemeriksaan_data/verifikasi_reflektansi_sumber.json",
+    "corrected_at_utc": "2026-11-13T02:07:42.409486+00:00"
+  },
+  "overlap_grid_validation": {
+    "old_shape": [
+      1667,
+      1447
+    ],
+    "new_shape": [
+      1683,
+      1578
+    ],
+    "ten_m_band_max_abs_error_sr": 1.1920928955078125e-07,
+    "SCL_overlap_unchanged": true,
+    "note": "SWIR diresampling ulang; pemeriksaan sumber memakai grid baru."
+  },
+  "affine_transform": [
+    10.0,
+    0.0,
+    747440.0,
+    0.0,
+    -10.0,
+    9261140.0
+  ],
+  "acquisition_datetime_utc": "2025-05-05T03:20:07.546000Z",
+  "roi_definition": "OSM polygon plus 100 m context, union with previous ROI"
+}
