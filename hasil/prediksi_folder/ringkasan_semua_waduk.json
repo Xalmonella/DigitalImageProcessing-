@@ -1,0 +1,185 @@
+{
+  "total_files": 4,
+  "results": [
+    {
+      "input_file": "cirata_20250505_multiband.tif",
+      "shape_hw": [
+        1683,
+        1578
+      ],
+      "pixel_size_m": [
+        10.0,
+        10.0
+      ],
+      "pixel_area_ha": 0.01,
+      "scale_auto_converted_from_dn": false,
+      "has_scl_band": true,
+      "auto_reservoir_pixels": 606770,
+      "auto_reservoir_hectares": 6067.7,
+      "classified_pixels": 551058,
+      "classified_hectares": 5510.58,
+      "spectral_in_cirata_envelope_pct": 88.39,
+      "classes": {
+        "0": {
+          "name": "Air Bersih (Relatif Jernih)",
+          "pixels": 155021,
+          "hectares": 1550.21,
+          "pct_of_classified_water": 28.13
+        },
+        "1": {
+          "name": "Air Keruh",
+          "pixels": 8569,
+          "hectares": 85.69,
+          "pct_of_classified_water": 1.56
+        },
+        "2": {
+          "name": "Alga/Gulma",
+          "pixels": 101187,
+          "hectares": 1011.87,
+          "pct_of_classified_water": 18.36
+        },
+        "3": {
+          "name": "Keramba (KJA)",
+          "pixels": 286281,
+          "hectares": 2862.81,
+          "pct_of_classified_water": 51.95
+        }
+      }
+    },
+    {
+      "input_file": "cirata_20260622_multiband.tif",
+      "shape_hw": [
+        1683,
+        1578
+      ],
+      "pixel_size_m": [
+        10.0,
+        10.0
+      ],
+      "pixel_area_ha": 0.01,
+      "scale_auto_converted_from_dn": false,
+      "has_scl_band": true,
+      "auto_reservoir_pixels": 577599,
+      "auto_reservoir_hectares": 5775.99,
+      "classified_pixels": 536541,
+      "classified_hectares": 5365.41,
+      "spectral_in_cirata_envelope_pct": 100.0,
+      "classes": {
+        "0": {
+          "name": "Air Bersih (Relatif Jernih)",
+          "pixels": 255777,
+          "hectares": 2557.77,
+          "pct_of_classified_water": 47.67
+        },
+        "1": {
+          "name": "Air Keruh",
+          "pixels": 367,
+          "hectares": 3.67,
+          "pct_of_classified_water": 0.07
+        },
+        "2": {
+          "name": "Alga/Gulma",
+          "pixels": 55039,
+          "hectares": 550.39,
+          "pct_of_classified_water": 10.26
+        },
+        "3": {
+          "name": "Keramba (KJA)",
+          "pixels": 225358,
+          "hectares": 2253.58,
+          "pct_of_classified_water": 42.0
+        }
+      }
+    },
+    {
+      "input_file": "jatiluhur_20250905_multiband.tif",
+      "shape_hw": [
+        2185,
+        2036
+      ],
+      "pixel_size_m": [
+        10.0,
+        10.0
+      ],
+      "pixel_area_ha": 0.01,
+      "scale_auto_converted_from_dn": false,
+      "has_scl_band": true,
+      "auto_reservoir_pixels": 794898,
+      "auto_reservoir_hectares": 7948.98,
+      "classified_pixels": 753468,
+      "classified_hectares": 7534.68,
+      "spectral_in_cirata_envelope_pct": 99.98,
+      "classes": {
+        "0": {
+          "name": "Air Bersih (Relatif Jernih)",
+          "pixels": 563621,
+          "hectares": 5636.21,
+          "pct_of_classified_water": 74.8
+        },
+        "1": {
+          "name": "Air Keruh",
+          "pixels": 14,
+          "hectares": 0.14,
+          "pct_of_classified_water": 0.0
+        },
+        "2": {
+          "name": "Alga/Gulma",
+          "pixels": 11232,
+          "hectares": 112.32,
+          "pct_of_classified_water": 1.49
+        },
+        "3": {
+          "name": "Keramba (KJA)",
+          "pixels": 178601,
+          "hectares": 1786.01,
+          "pct_of_classified_water": 23.7
+        }
+      }
+    },
+    {
+      "input_file": "saguling_20250724_multiband.tif",
+      "shape_hw": [
+        1449,
+        2252
+      ],
+      "pixel_size_m": [
+        10.0,
+        10.0
+      ],
+      "pixel_area_ha": 0.01,
+      "scale_auto_converted_from_dn": false,
+      "has_scl_band": true,
+      "auto_reservoir_pixels": 431987,
+      "auto_reservoir_hectares": 4319.87,
+      "classified_pixels": 345305,
+      "classified_hectares": 3453.05,
+      "spectral_in_cirata_envelope_pct": 99.59,
+      "classes": {
+        "0": {
+          "name": "Air Bersih (Relatif Jernih)",
+          "pixels": 125561,
+          "hectares": 1255.61,
+          "pct_of_classified_water": 36.36
+        },
+        "1": {
+          "name": "Air Keruh",
+          "pixels": 38476,
+          "hectares": 384.76,
+          "pct_of_classified_water": 11.14
+        },
+        "2": {
+          "name": "Alga/Gulma",
+          "pixels": 11195,
+          "hectares": 111.95,
+          "pct_of_classified_water": 3.24
+        },
+        "3": {
+          "name": "Keramba (KJA)",
+          "pixels": 170073,
+          "hectares": 1700.73,
+          "pct_of_classified_water": 49.25
+        }
+      }
+    }
+  ]
+}

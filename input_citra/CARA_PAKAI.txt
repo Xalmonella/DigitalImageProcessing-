@@ -1,0 +1,10 @@
+CARA MENGGUNAKAN PREDIKSI OTOMATIS WADUK INDONESIA
+====================================================
+
+1. Masukkan file citra satelit Sentinel-2 format GeoTIFF (.tif / .tiff) ke folder ini (`input_citra/`).
+   - Syarat minimum: 6 band Surface Reflectance berurutan [B2, B3, B4, B8, B11, B12]
+     (dan opsional band ke-7 SCL untuk masking awan).
+2. Buka terminal di folder utama `Tubes`, lalu jalankan:
+   python -m scripts.prediksi_folder
+3. Hasil analisis (peta PNG, GeoTIFF 4 kelas, dan laporan luas Hektar per waduk)
+   otomatis tersimpan di folder `hasil/prediksi_folder/`.

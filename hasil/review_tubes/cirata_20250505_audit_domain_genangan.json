@@ -1,0 +1,11 @@
+{
+  "prefix": "cirata_20250505",
+  "osm_inside_pixels": 564883,
+  "osm_interior_pixels": 525799,
+  "water_signal_inside_osm_pixels": 244656,
+  "water_signal_outside_osm_pixels": 25347,
+  "inlet_south_water_outside_osm_pixels": 7964,
+  "scl6_inside_osm_pixels": 403657,
+  "scl6_outside_osm_pixels": 19047,
+  "note": "water_signal = mask_kualitas_ketat & (MNDWI > 0.15) & (B8 < 0.08). Menunjukkan genangan/alur sungai aktual di luar batas OSM."
+}
