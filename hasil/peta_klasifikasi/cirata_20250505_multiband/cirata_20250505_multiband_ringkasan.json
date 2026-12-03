@@ -1,0 +1,38 @@
+{
+  "berkas": "cirata_20250505_multiband.tif",
+  "ukuran_piksel": [
+    1683,
+    1578
+  ],
+  "luas_per_piksel_ha": 0.01,
+  "konversi_dn_otomatis": false,
+  "luas_domain_waduk_ha": 6067.7,
+  "luas_terklasifikasi_ha": 5497.77,
+  "luas_sun_glint_ha": 1.76,
+  "kelas": {
+    "0": {
+      "nama": "Air Bersih",
+      "piksel": 158057,
+      "luas_ha": 1580.57,
+      "persen": 28.75
+    },
+    "1": {
+      "nama": "Air Keruh",
+      "piksel": 8719,
+      "luas_ha": 87.19,
+      "persen": 1.59
+    },
+    "2": {
+      "nama": "Alga/Gulma",
+      "piksel": 101725,
+      "luas_ha": 1017.25,
+      "persen": 18.5
+    },
+    "3": {
+      "nama": "Keramba (KJA)",
+      "piksel": 281276,
+      "luas_ha": 2812.76,
+      "persen": 51.16
+    }
+  }
+}

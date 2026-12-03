@@ -1,0 +1,38 @@
+{
+  "berkas": "limboto_20260919_cc2.tif",
+  "ukuran_piksel": [
+    774,
+    1113
+  ],
+  "luas_per_piksel_ha": 0.01,
+  "konversi_dn_otomatis": false,
+  "luas_domain_waduk_ha": 1970.5,
+  "luas_terklasifikasi_ha": 1857.18,
+  "luas_sun_glint_ha": 1.18,
+  "kelas": {
+    "0": {
+      "nama": "Air Bersih",
+      "piksel": 130192,
+      "luas_ha": 1301.92,
+      "persen": 70.1
+    },
+    "1": {
+      "nama": "Air Keruh",
+      "piksel": 39127,
+      "luas_ha": 391.27,
+      "persen": 21.07
+    },
+    "2": {
+      "nama": "Alga/Gulma",
+      "piksel": 1814,
+      "luas_ha": 18.14,
+      "persen": 0.98
+    },
+    "3": {
+      "nama": "Keramba (KJA)",
+      "piksel": 14585,
+      "luas_ha": 145.85,
+      "persen": 7.85
+    }
+  }
+}

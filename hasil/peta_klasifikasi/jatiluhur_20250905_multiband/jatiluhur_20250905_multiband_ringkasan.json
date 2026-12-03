@@ -1,0 +1,38 @@
+{
+  "berkas": "jatiluhur_20250905_multiband.tif",
+  "ukuran_piksel": [
+    2185,
+    2036
+  ],
+  "luas_per_piksel_ha": 0.01,
+  "konversi_dn_otomatis": false,
+  "luas_domain_waduk_ha": 7948.98,
+  "luas_terklasifikasi_ha": 7415.79,
+  "luas_sun_glint_ha": 62.93,
+  "kelas": {
+    "0": {
+      "nama": "Air Bersih",
+      "piksel": 561744,
+      "luas_ha": 5617.44,
+      "persen": 75.75
+    },
+    "1": {
+      "nama": "Air Keruh",
+      "piksel": 16,
+      "luas_ha": 0.16,
+      "persen": 0.0
+    },
+    "2": {
+      "nama": "Alga/Gulma",
+      "piksel": 11159,
+      "luas_ha": 111.59,
+      "persen": 1.5
+    },
+    "3": {
+      "nama": "Keramba (KJA)",
+      "piksel": 168660,
+      "luas_ha": 1686.6,
+      "persen": 22.74
+    }
+  }
+}

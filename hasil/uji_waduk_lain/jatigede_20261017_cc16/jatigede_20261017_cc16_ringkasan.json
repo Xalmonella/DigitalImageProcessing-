@@ -1,0 +1,38 @@
+{
+  "berkas": "jatigede_20261017_cc16.tif",
+  "ukuran_piksel": [
+    1116,
+    1115
+  ],
+  "luas_per_piksel_ha": 0.01,
+  "konversi_dn_otomatis": false,
+  "luas_domain_waduk_ha": 1898.58,
+  "luas_terklasifikasi_ha": 1500.41,
+  "luas_sun_glint_ha": 85.0,
+  "kelas": {
+    "0": {
+      "nama": "Air Bersih",
+      "piksel": 46924,
+      "luas_ha": 469.24,
+      "persen": 31.27
+    },
+    "1": {
+      "nama": "Air Keruh",
+      "piksel": 83980,
+      "luas_ha": 839.8,
+      "persen": 55.97
+    },
+    "2": {
+      "nama": "Alga/Gulma",
+      "piksel": 2,
+      "luas_ha": 0.02,
+      "persen": 0.0
+    },
+    "3": {
+      "nama": "Keramba (KJA)",
+      "piksel": 19135,
+      "luas_ha": 191.35,
+      "persen": 12.75
+    }
+  }
+}

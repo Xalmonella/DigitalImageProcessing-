@@ -1,0 +1,38 @@
+{
+  "berkas": "gajahmungkur_20261014_cc0.tif",
+  "ukuran_piksel": [
+    1328,
+    1434
+  ],
+  "luas_per_piksel_ha": 0.01,
+  "konversi_dn_otomatis": false,
+  "luas_domain_waduk_ha": 2589.63,
+  "luas_terklasifikasi_ha": 1971.23,
+  "luas_sun_glint_ha": 260.65,
+  "kelas": {
+    "0": {
+      "nama": "Air Bersih",
+      "piksel": 119573,
+      "luas_ha": 1195.73,
+      "persen": 60.66
+    },
+    "1": {
+      "nama": "Air Keruh",
+      "piksel": 66508,
+      "luas_ha": 665.08,
+      "persen": 33.74
+    },
+    "2": {
+      "nama": "Alga/Gulma",
+      "piksel": 0,
+      "luas_ha": 0.0,
+      "persen": 0.0
+    },
+    "3": {
+      "nama": "Keramba (KJA)",
+      "piksel": 11042,
+      "luas_ha": 110.42,
+      "persen": 5.6
+    }
+  }
+}

@@ -4,7 +4,7 @@ __pycache__/
 *$py.class
 
 # Temporary environments and build dependencies
-tmp/pemeriksaan_citra/python_deps/
+tmp/
 .venv/
 venv/
 ENV/

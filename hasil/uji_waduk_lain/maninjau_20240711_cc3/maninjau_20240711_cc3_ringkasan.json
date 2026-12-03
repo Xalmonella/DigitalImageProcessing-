@@ -1,0 +1,38 @@
+{
+  "berkas": "maninjau_20240711_cc3.tif",
+  "ukuran_piksel": [
+    1549,
+    1115
+  ],
+  "luas_per_piksel_ha": 0.01,
+  "konversi_dn_otomatis": false,
+  "luas_domain_waduk_ha": 9500.28,
+  "luas_terklasifikasi_ha": 9302.07,
+  "luas_sun_glint_ha": 0.01,
+  "kelas": {
+    "0": {
+      "nama": "Air Bersih",
+      "piksel": 903432,
+      "luas_ha": 9034.32,
+      "persen": 97.12
+    },
+    "1": {
+      "nama": "Air Keruh",
+      "piksel": 13,
+      "luas_ha": 0.13,
+      "persen": 0.0
+    },
+    "2": {
+      "nama": "Alga/Gulma",
+      "piksel": 1220,
+      "luas_ha": 12.2,
+      "persen": 0.13
+    },
+    "3": {
+      "nama": "Keramba (KJA)",
+      "piksel": 25542,
+      "luas_ha": 255.42,
+      "persen": 2.75
+    }
+  }
+}

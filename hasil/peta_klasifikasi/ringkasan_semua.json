@@ -1,0 +1,157 @@
+{
+  "jumlah_citra": 4,
+  "hasil": [
+    {
+      "berkas": "cirata_20250505_multiband.tif",
+      "ukuran_piksel": [
+        1683,
+        1578
+      ],
+      "luas_per_piksel_ha": 0.01,
+      "konversi_dn_otomatis": false,
+      "luas_domain_waduk_ha": 6067.7,
+      "luas_terklasifikasi_ha": 5497.77,
+      "luas_sun_glint_ha": 1.76,
+      "kelas": {
+        "0": {
+          "nama": "Air Bersih",
+          "piksel": 158057,
+          "luas_ha": 1580.57,
+          "persen": 28.75
+        },
+        "1": {
+          "nama": "Air Keruh",
+          "piksel": 8719,
+          "luas_ha": 87.19,
+          "persen": 1.59
+        },
+        "2": {
+          "nama": "Alga/Gulma",
+          "piksel": 101725,
+          "luas_ha": 1017.25,
+          "persen": 18.5
+        },
+        "3": {
+          "nama": "Keramba (KJA)",
+          "piksel": 281276,
+          "luas_ha": 2812.76,
+          "persen": 51.16
+        }
+      }
+    },
+    {
+      "berkas": "cirata_20260622_multiband.tif",
+      "ukuran_piksel": [
+        1683,
+        1578
+      ],
+      "luas_per_piksel_ha": 0.01,
+      "konversi_dn_otomatis": false,
+      "luas_domain_waduk_ha": 5775.99,
+      "luas_terklasifikasi_ha": 5276.68,
+      "luas_sun_glint_ha": 11.16,
+      "kelas": {
+        "0": {
+          "nama": "Air Bersih",
+          "piksel": 256290,
+          "luas_ha": 2562.9,
+          "persen": 48.57
+        },
+        "1": {
+          "nama": "Air Keruh",
+          "piksel": 383,
+          "luas_ha": 3.83,
+          "persen": 0.07
+        },
+        "2": {
+          "nama": "Alga/Gulma",
+          "piksel": 54905,
+          "luas_ha": 549.05,
+          "persen": 10.41
+        },
+        "3": {
+          "nama": "Keramba (KJA)",
+          "piksel": 216090,
+          "luas_ha": 2160.9,
+          "persen": 40.95
+        }
+      }
+    },
+    {
+      "berkas": "jatiluhur_20250905_multiband.tif",
+      "ukuran_piksel": [
+        2185,
+        2036
+      ],
+      "luas_per_piksel_ha": 0.01,
+      "konversi_dn_otomatis": false,
+      "luas_domain_waduk_ha": 7948.98,
+      "luas_terklasifikasi_ha": 7415.79,
+      "luas_sun_glint_ha": 62.93,
+      "kelas": {
+        "0": {
+          "nama": "Air Bersih",
+          "piksel": 561744,
+          "luas_ha": 5617.44,
+          "persen": 75.75
+        },
+        "1": {
+          "nama": "Air Keruh",
+          "piksel": 16,
+          "luas_ha": 0.16,
+          "persen": 0.0
+        },
+        "2": {
+          "nama": "Alga/Gulma",
+          "piksel": 11159,
+          "luas_ha": 111.59,
+          "persen": 1.5
+        },
+        "3": {
+          "nama": "Keramba (KJA)",
+          "piksel": 168660,
+          "luas_ha": 1686.6,
+          "persen": 22.74
+        }
+      }
+    },
+    {
+      "berkas": "saguling_20250724_multiband.tif",
+      "ukuran_piksel": [
+        1449,
+        2252
+      ],
+      "luas_per_piksel_ha": 0.01,
+      "konversi_dn_otomatis": false,
+      "luas_domain_waduk_ha": 4319.87,
+      "luas_terklasifikasi_ha": 3440.4,
+      "luas_sun_glint_ha": 1.21,
+      "kelas": {
+        "0": {
+          "nama": "Air Bersih",
+          "piksel": 128361,
+          "luas_ha": 1283.61,
+          "persen": 37.31
+        },
+        "1": {
+          "nama": "Air Keruh",
+          "piksel": 37635,
+          "luas_ha": 376.35,
+          "persen": 10.94
+        },
+        "2": {
+          "nama": "Alga/Gulma",
+          "piksel": 11443,
+          "luas_ha": 114.43,
+          "persen": 3.33
+        },
+        "3": {
+          "nama": "Keramba (KJA)",
+          "piksel": 166601,
+          "luas_ha": 1666.01,
+          "persen": 48.42
+        }
+      }
+    }
+  ]
+}

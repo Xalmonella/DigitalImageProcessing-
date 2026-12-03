@@ -1,0 +1,38 @@
+{
+  "berkas": "sutami_20260802_cc17.tif",
+  "ukuran_piksel": [
+    779,
+    996
+  ],
+  "luas_per_piksel_ha": 0.01,
+  "konversi_dn_otomatis": false,
+  "luas_domain_waduk_ha": 1483.73,
+  "luas_terklasifikasi_ha": 1266.79,
+  "luas_sun_glint_ha": 0.17,
+  "kelas": {
+    "0": {
+      "nama": "Air Bersih",
+      "piksel": 46662,
+      "luas_ha": 466.62,
+      "persen": 36.83
+    },
+    "1": {
+      "nama": "Air Keruh",
+      "piksel": 51843,
+      "luas_ha": 518.43,
+      "persen": 40.92
+    },
+    "2": {
+      "nama": "Alga/Gulma",
+      "piksel": 660,
+      "luas_ha": 6.6,
+      "persen": 0.52
+    },
+    "3": {
+      "nama": "Keramba (KJA)",
+      "piksel": 27514,
+      "luas_ha": 275.14,
+      "persen": 21.72
+    }
+  }
+}
