@@ -34,10 +34,13 @@
         374
       ]
     ],
+    "overall_accuracy": 0.9287,
+    "kappa": 0.888,
     "macro_f1": 0.8848,
     "precision_alga": 0.9987,
     "recall_alga": 0.9906,
     "f1_alga": 0.9946,
+    "bersih_ke_kja": "120/813",
     "keruh_ke_alga": "0/184",
     "keramba_ke_alga": "2/381",
     "jumlah_sampel": 2875
@@ -69,10 +72,13 @@
         356
       ]
     ],
+    "overall_accuracy": 0.9534,
+    "kappa": 0.9259,
     "macro_f1": 0.9255,
     "precision_alga": 0.986,
     "recall_alga": 0.99,
     "f1_alga": 0.988,
+    "bersih_ke_kja": "60/813",
     "keruh_ke_alga": "0/184",
     "keramba_ke_alga": "21/381",
     "jumlah_sampel": 2875
@@ -104,10 +110,13 @@
         370
       ]
     ],
+    "overall_accuracy": 0.9412,
+    "kappa": 0.9074,
     "macro_f1": 0.9188,
     "precision_alga": 0.996,
     "recall_alga": 0.992,
     "f1_alga": 0.994,
+    "bersih_ke_kja": "131/813",
     "keruh_ke_alga": "0/184",
     "keramba_ke_alga": "6/381",
     "jumlah_sampel": 2875
@@ -139,10 +148,13 @@
         349
       ]
     ],
+    "overall_accuracy": 0.9496,
+    "kappa": 0.9198,
     "macro_f1": 0.925,
     "precision_alga": 0.9815,
     "recall_alga": 0.99,
     "f1_alga": 0.9857,
+    "bersih_ke_kja": "73/813",
     "keruh_ke_alga": "0/184",
     "keramba_ke_alga": "28/381",
     "jumlah_sampel": 2875
@@ -175,10 +187,13 @@
           50
         ]
       ],
+      "overall_accuracy": 0.9554,
+      "kappa": 0.9402,
       "macro_f1": 0.9581,
       "precision_alga": 1.0,
       "recall_alga": 1.0,
       "f1_alga": 1.0,
+      "bersih_ke_kja": "6/74",
       "keruh_ke_alga": "0/50",
       "keramba_ke_alga": "0/50",
       "jumlah_sampel": 224
@@ -210,10 +225,13 @@
           74
         ]
       ],
+      "overall_accuracy": 0.9963,
+      "kappa": 0.9938,
       "macro_f1": 0.9966,
       "precision_alga": 1.0,
       "recall_alga": 1.0,
       "f1_alga": 1.0,
+      "bersih_ke_kja": "0/147",
       "keruh_ke_alga": "0/0",
       "keramba_ke_alga": "0/75",
       "jumlah_sampel": 272
@@ -247,10 +265,13 @@
           50
         ]
       ],
+      "overall_accuracy": 0.933,
+      "kappa": 0.9104,
       "macro_f1": 0.9372,
       "precision_alga": 1.0,
       "recall_alga": 1.0,
       "f1_alga": 1.0,
+      "bersih_ke_kja": "5/74",
       "keruh_ke_alga": "0/50",
       "keramba_ke_alga": "0/50",
       "jumlah_sampel": 224
@@ -282,13 +303,849 @@
           75
         ]
       ],
+      "overall_accuracy": 1.0,
+      "kappa": 1.0,
       "macro_f1": 1.0,
       "precision_alga": 1.0,
       "recall_alga": 1.0,
       "f1_alga": 1.0,
+      "bersih_ke_kja": "0/147",
       "keruh_ke_alga": "0/0",
       "keramba_ke_alga": "0/75",
       "jumlah_sampel": 272
+    }
+  },
+  "perbandingan_classifier": {
+    "Random Forest": {
+      "spatial_cv": {
+        "confusion_matrix": [
+          [
+            729,
+            11,
+            0,
+            73
+          ],
+          [
+            11,
+            170,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            1482,
+            15
+          ],
+          [
+            2,
+            2,
+            28,
+            349
+          ]
+        ],
+        "overall_accuracy": 0.9496,
+        "kappa": 0.9198,
+        "macro_f1": 0.925,
+        "precision_alga": 0.9815,
+        "recall_alga": 0.99,
+        "f1_alga": 0.9857,
+        "bersih_ke_kja": "73/813",
+        "keruh_ke_alga": "0/184",
+        "keramba_ke_alga": "28/381",
+        "jumlah_sampel": 2875
+      },
+      "loro_saguling": {
+        "confusion_matrix": [
+          [
+            60,
+            9,
+            0,
+            5
+          ],
+          [
+            1,
+            49,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            50,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            50
+          ]
+        ],
+        "overall_accuracy": 0.933,
+        "kappa": 0.9104,
+        "macro_f1": 0.9372,
+        "precision_alga": 1.0,
+        "recall_alga": 1.0,
+        "f1_alga": 1.0,
+        "bersih_ke_kja": "5/74",
+        "keruh_ke_alga": "0/50",
+        "keramba_ke_alga": "0/50",
+        "jumlah_sampel": 224
+      },
+      "loro_jatiluhur": {
+        "confusion_matrix": [
+          [
+            147,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            50,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            75
+          ]
+        ],
+        "overall_accuracy": 1.0,
+        "kappa": 1.0,
+        "macro_f1": 1.0,
+        "precision_alga": 1.0,
+        "recall_alga": 1.0,
+        "f1_alga": 1.0,
+        "bersih_ke_kja": "0/147",
+        "keruh_ke_alga": "0/0",
+        "keramba_ke_alga": "0/75",
+        "jumlah_sampel": 272
+      },
+      "waktu_latih_4fold_detik": 4.504,
+      "waktu_prediksi_4fold_ms": 59.65
+    },
+    "SVM (RBF)": {
+      "spatial_cv": {
+        "confusion_matrix": [
+          [
+            769,
+            9,
+            0,
+            35
+          ],
+          [
+            9,
+            172,
+            0,
+            3
+          ],
+          [
+            10,
+            0,
+            1462,
+            25
+          ],
+          [
+            5,
+            1,
+            50,
+            325
+          ]
+        ],
+        "overall_accuracy": 0.9489,
+        "kappa": 0.9184,
+        "macro_f1": 0.9286,
+        "precision_alga": 0.9669,
+        "recall_alga": 0.9766,
+        "f1_alga": 0.9718,
+        "bersih_ke_kja": "35/813",
+        "keruh_ke_alga": "0/184",
+        "keramba_ke_alga": "50/381",
+        "jumlah_sampel": 2875
+      },
+      "loro_saguling": {
+        "confusion_matrix": [
+          [
+            62,
+            5,
+            0,
+            7
+          ],
+          [
+            0,
+            50,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            50,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            50
+          ]
+        ],
+        "overall_accuracy": 0.9464,
+        "kappa": 0.9283,
+        "macro_f1": 0.9497,
+        "precision_alga": 1.0,
+        "recall_alga": 1.0,
+        "f1_alga": 1.0,
+        "bersih_ke_kja": "7/74",
+        "keruh_ke_alga": "0/50",
+        "keramba_ke_alga": "0/50",
+        "jumlah_sampel": 224
+      },
+      "loro_jatiluhur": {
+        "confusion_matrix": [
+          [
+            147,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            50,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            75
+          ]
+        ],
+        "overall_accuracy": 1.0,
+        "kappa": 1.0,
+        "macro_f1": 1.0,
+        "precision_alga": 1.0,
+        "recall_alga": 1.0,
+        "f1_alga": 1.0,
+        "bersih_ke_kja": "0/147",
+        "keruh_ke_alga": "0/0",
+        "keramba_ke_alga": "0/75",
+        "jumlah_sampel": 272
+      },
+      "waktu_latih_4fold_detik": 0.184,
+      "waktu_prediksi_4fold_ms": 46.0
+    },
+    "MLP": {
+      "spatial_cv": {
+        "confusion_matrix": [
+          [
+            709,
+            34,
+            0,
+            70
+          ],
+          [
+            17,
+            161,
+            0,
+            6
+          ],
+          [
+            0,
+            0,
+            1477,
+            20
+          ],
+          [
+            5,
+            2,
+            56,
+            318
+          ]
+        ],
+        "overall_accuracy": 0.927,
+        "kappa": 0.8835,
+        "macro_f1": 0.8846,
+        "precision_alga": 0.9635,
+        "recall_alga": 0.9866,
+        "f1_alga": 0.9749,
+        "bersih_ke_kja": "70/813",
+        "keruh_ke_alga": "0/184",
+        "keramba_ke_alga": "56/381",
+        "jumlah_sampel": 2875
+      },
+      "loro_saguling": {
+        "confusion_matrix": [
+          [
+            59,
+            5,
+            0,
+            10
+          ],
+          [
+            0,
+            50,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            50,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            50
+          ]
+        ],
+        "overall_accuracy": 0.933,
+        "kappa": 0.9105,
+        "macro_f1": 0.9372,
+        "precision_alga": 1.0,
+        "recall_alga": 1.0,
+        "f1_alga": 1.0,
+        "bersih_ke_kja": "10/74",
+        "keruh_ke_alga": "0/50",
+        "keramba_ke_alga": "0/50",
+        "jumlah_sampel": 224
+      },
+      "loro_jatiluhur": {
+        "confusion_matrix": [
+          [
+            147,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            50,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            75
+          ]
+        ],
+        "overall_accuracy": 1.0,
+        "kappa": 1.0,
+        "macro_f1": 1.0,
+        "precision_alga": 1.0,
+        "recall_alga": 1.0,
+        "f1_alga": 1.0,
+        "bersih_ke_kja": "0/147",
+        "keruh_ke_alga": "0/0",
+        "keramba_ke_alga": "0/75",
+        "jumlah_sampel": 272
+      },
+      "waktu_latih_4fold_detik": 17.514,
+      "waktu_prediksi_4fold_ms": 7.43
+    },
+    "Decision Tree (CART)": {
+      "spatial_cv": {
+        "confusion_matrix": [
+          [
+            658,
+            16,
+            0,
+            139
+          ],
+          [
+            0,
+            180,
+            0,
+            4
+          ],
+          [
+            0,
+            0,
+            1481,
+            16
+          ],
+          [
+            6,
+            0,
+            4,
+            371
+          ]
+        ],
+        "overall_accuracy": 0.9357,
+        "kappa": 0.899,
+        "macro_f1": 0.9115,
+        "precision_alga": 0.9973,
+        "recall_alga": 0.9893,
+        "f1_alga": 0.9933,
+        "bersih_ke_kja": "139/813",
+        "keruh_ke_alga": "0/184",
+        "keramba_ke_alga": "4/381",
+        "jumlah_sampel": 2875
+      },
+      "loro_saguling": {
+        "confusion_matrix": [
+          [
+            53,
+            16,
+            0,
+            5
+          ],
+          [
+            0,
+            50,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            50,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            50
+          ]
+        ],
+        "overall_accuracy": 0.9062,
+        "kappa": 0.8752,
+        "macro_f1": 0.9123,
+        "precision_alga": 1.0,
+        "recall_alga": 1.0,
+        "f1_alga": 1.0,
+        "bersih_ke_kja": "5/74",
+        "keruh_ke_alga": "0/50",
+        "keramba_ke_alga": "0/50",
+        "jumlah_sampel": 224
+      },
+      "loro_jatiluhur": {
+        "confusion_matrix": [
+          [
+            147,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            50,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            74
+          ]
+        ],
+        "overall_accuracy": 0.9963,
+        "kappa": 0.9938,
+        "macro_f1": 0.9966,
+        "precision_alga": 1.0,
+        "recall_alga": 1.0,
+        "f1_alga": 1.0,
+        "bersih_ke_kja": "0/147",
+        "keruh_ke_alga": "0/0",
+        "keramba_ke_alga": "0/75",
+        "jumlah_sampel": 272
+      },
+      "waktu_latih_4fold_detik": 0.125,
+      "waktu_prediksi_4fold_ms": 1.89
+    },
+    "k-NN (k=5)": {
+      "spatial_cv": {
+        "confusion_matrix": [
+          [
+            729,
+            17,
+            0,
+            67
+          ],
+          [
+            18,
+            162,
+            0,
+            4
+          ],
+          [
+            0,
+            0,
+            1461,
+            36
+          ],
+          [
+            11,
+            1,
+            38,
+            331
+          ]
+        ],
+        "overall_accuracy": 0.9332,
+        "kappa": 0.894,
+        "macro_f1": 0.9004,
+        "precision_alga": 0.9746,
+        "recall_alga": 0.976,
+        "f1_alga": 0.9753,
+        "bersih_ke_kja": "67/813",
+        "keruh_ke_alga": "0/184",
+        "keramba_ke_alga": "38/381",
+        "jumlah_sampel": 2875
+      },
+      "loro_saguling": {
+        "confusion_matrix": [
+          [
+            67,
+            0,
+            0,
+            7
+          ],
+          [
+            1,
+            49,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            50,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            50
+          ]
+        ],
+        "overall_accuracy": 0.9643,
+        "kappa": 0.952,
+        "macro_f1": 0.967,
+        "precision_alga": 1.0,
+        "recall_alga": 1.0,
+        "f1_alga": 1.0,
+        "bersih_ke_kja": "7/74",
+        "keruh_ke_alga": "0/50",
+        "keramba_ke_alga": "0/50",
+        "jumlah_sampel": 224
+      },
+      "loro_jatiluhur": {
+        "confusion_matrix": [
+          [
+            147,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            49,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            75
+          ]
+        ],
+        "overall_accuracy": 0.9963,
+        "kappa": 0.9938,
+        "macro_f1": 0.9944,
+        "precision_alga": 1.0,
+        "recall_alga": 0.98,
+        "f1_alga": 0.9899,
+        "bersih_ke_kja": "0/147",
+        "keruh_ke_alga": "0/0",
+        "keramba_ke_alga": "0/75",
+        "jumlah_sampel": 272
+      },
+      "waktu_latih_4fold_detik": 0.015,
+      "waktu_prediksi_4fold_ms": 291.97
+    }
+  },
+  "studi_parameter_glcm": {
+    "jumlah_sampel_identik": 2867,
+    "ukuran_jendela": {
+      "3x3": {
+        "confusion_matrix": [
+          [
+            720,
+            10,
+            0,
+            83
+          ],
+          [
+            20,
+            160,
+            0,
+            4
+          ],
+          [
+            0,
+            0,
+            1482,
+            15
+          ],
+          [
+            5,
+            1,
+            12,
+            355
+          ]
+        ],
+        "overall_accuracy": 0.9477,
+        "kappa": 0.9169,
+        "macro_f1": 0.918,
+        "precision_alga": 0.992,
+        "recall_alga": 0.99,
+        "f1_alga": 0.991,
+        "bersih_ke_kja": "83/813",
+        "keruh_ke_alga": "0/184",
+        "keramba_ke_alga": "12/373",
+        "jumlah_sampel": 2867,
+        "waktu_komputasi_detik": 2.149
+      },
+      "5x5": {
+        "confusion_matrix": [
+          [
+            725,
+            28,
+            0,
+            60
+          ],
+          [
+            20,
+            161,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            1482,
+            15
+          ],
+          [
+            2,
+            2,
+            19,
+            350
+          ]
+        ],
+        "overall_accuracy": 0.948,
+        "kappa": 0.9174,
+        "macro_f1": 0.9127,
+        "precision_alga": 0.9873,
+        "recall_alga": 0.99,
+        "f1_alga": 0.9887,
+        "bersih_ke_kja": "60/813",
+        "keruh_ke_alga": "0/184",
+        "keramba_ke_alga": "19/373",
+        "jumlah_sampel": 2867,
+        "waktu_komputasi_detik": 1.947
+      },
+      "7x7": {
+        "confusion_matrix": [
+          [
+            720,
+            39,
+            0,
+            54
+          ],
+          [
+            25,
+            157,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            1482,
+            15
+          ],
+          [
+            6,
+            2,
+            11,
+            354
+          ]
+        ],
+        "overall_accuracy": 0.9463,
+        "kappa": 0.9148,
+        "macro_f1": 0.9053,
+        "precision_alga": 0.9926,
+        "recall_alga": 0.99,
+        "f1_alga": 0.9913,
+        "bersih_ke_kja": "54/813",
+        "keruh_ke_alga": "0/184",
+        "keramba_ke_alga": "11/373",
+        "jumlah_sampel": 2867,
+        "waktu_komputasi_detik": 1.964
+      }
+    },
+    "level_kuantisasi": {
+      "8 level": {
+        "confusion_matrix": [
+          [
+            748,
+            15,
+            0,
+            50
+          ],
+          [
+            20,
+            161,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            1482,
+            15
+          ],
+          [
+            2,
+            2,
+            18,
+            351
+          ]
+        ],
+        "overall_accuracy": 0.9564,
+        "kappa": 0.9305,
+        "macro_f1": 0.9275,
+        "precision_alga": 0.988,
+        "recall_alga": 0.99,
+        "f1_alga": 0.989,
+        "bersih_ke_kja": "50/813",
+        "keruh_ke_alga": "0/184",
+        "keramba_ke_alga": "18/373",
+        "jumlah_sampel": 2867,
+        "waktu_komputasi_detik": 1.858
+      },
+      "16 level": {
+        "confusion_matrix": [
+          [
+            725,
+            28,
+            0,
+            60
+          ],
+          [
+            20,
+            161,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            1482,
+            15
+          ],
+          [
+            2,
+            2,
+            19,
+            350
+          ]
+        ],
+        "overall_accuracy": 0.948,
+        "kappa": 0.9174,
+        "macro_f1": 0.9127,
+        "precision_alga": 0.9873,
+        "recall_alga": 0.99,
+        "f1_alga": 0.9887,
+        "bersih_ke_kja": "60/813",
+        "keruh_ke_alga": "0/184",
+        "keramba_ke_alga": "19/373",
+        "jumlah_sampel": 2867,
+        "waktu_komputasi_detik": 2.257
+      },
+      "32 level": {
+        "confusion_matrix": [
+          [
+            739,
+            6,
+            0,
+            68
+          ],
+          [
+            20,
+            161,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            1482,
+            15
+          ],
+          [
+            4,
+            2,
+            20,
+            347
+          ]
+        ],
+        "overall_accuracy": 0.9519,
+        "kappa": 0.9233,
+        "macro_f1": 0.9248,
+        "precision_alga": 0.9867,
+        "recall_alga": 0.99,
+        "f1_alga": 0.9883,
+        "bersih_ke_kja": "68/813",
+        "keruh_ke_alga": "0/184",
+        "keramba_ke_alga": "20/373",
+        "jumlah_sampel": 2867,
+        "waktu_komputasi_detik": 1.995
+      }
     }
   },
   "feature_importances": {

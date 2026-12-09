@@ -195,25 +195,27 @@ def hitung_tekstur_glcm_b8(
     lo: float,
     hi: float,
     levels: int = 16,
+    window: int = 5,
 ) -> Tuple[np.ndarray, np.ndarray]:
-    """Menghitung 4 fitur GLCM (jendela 5x5, jarak 1, horizontal+vertikal) + 2 kontras lokal B8 (vektorisasi NumPy)."""
+    """Menghitung 4 fitur GLCM (jarak 1, horizontal+vertikal) + 2 kontras lokal B8 (vektorisasi NumPy)."""
     h, w = b8.shape
+    rad = window // 2
     out = np.full((h, w, 6), np.nan, dtype=np.float64)
     ok_out = np.zeros((h, w), dtype=bool)
-    if h < 5 or w < 5:
+    if h < window or w < window:
         return out, ok_out
 
     rentang = max(hi - lo, EPS_DENOM)
     q_b8 = np.clip(((b8 - lo) / rentang) * (levels - 1), 0, levels - 1)
     q_int = np.where(mask & np.isfinite(b8), np.rint(q_b8), -1).astype(np.float64)
 
-    win_m = np.lib.stride_tricks.sliding_window_view(mask, (5, 5))
+    win_m = np.lib.stride_tricks.sliding_window_view(mask, (window, window))
     valid_c = np.all(win_m, axis=(-2, -1))
     if not valid_c.any():
         return out, ok_out
 
-    win_q = np.lib.stride_tricks.sliding_window_view(q_int, (5, 5))[valid_c]
-    win_r = np.lib.stride_tricks.sliding_window_view(b8, (5, 5))[valid_c]
+    win_q = np.lib.stride_tricks.sliding_window_view(q_int, (window, window))[valid_c]
+    win_r = np.lib.stride_tricks.sliding_window_view(b8, (window, window))[valid_c]
 
     diff_h = np.abs(win_q[:, :, :-1] - win_q[:, :, 1:]).reshape(len(win_q), -1)
     diff_v = np.abs(win_q[:, :-1, :] - win_q[:, 1:, :]).reshape(len(win_q), -1)
@@ -226,7 +228,7 @@ def hitung_tekstur_glcm_b8(
     std_raw = np.std(win_r, axis=(-2, -1))
     rng_raw = np.max(win_r, axis=(-2, -1)) - np.min(win_r, axis=(-2, -1))
 
-    ok_out[2:-2, 2:-2] = valid_c
+    ok_out[rad:-rad, rad:-rad] = valid_c
     out[ok_out] = np.column_stack([contrast, dissimilarity, homogeneity, std_q, std_raw, rng_raw])
     return out, ok_out
 
@@ -236,17 +238,20 @@ def ekstrak_fitur_patch(
     mask_patch: np.ndarray,
     lo: float,
     hi: float,
+    levels: int = 16,
+    window: int = 5,
 ) -> Tuple[np.ndarray, bool]:
-    """Ekstraksi 16 fitur (10 spektral + 6 tekstur) pada piksel tengah patch 5x5."""
+    """Ekstraksi 16 fitur (10 spektral + 6 tekstur) pada piksel tengah patch berukuran window x window."""
+    c = sr_patch.shape[0] // 2
     if not np.all(mask_patch):
         return np.full(16, np.nan), False
     spec, ok_s = ekstrak_fitur_spektral(sr_patch, mask_patch)
-    if not ok_s[2, 2]:
+    if not ok_s[c, c]:
         return np.full(16, np.nan), False
-    tex, ok_t = hitung_tekstur_glcm_b8(sr_patch[..., 3], mask_patch, lo, hi)
-    if not ok_t[2, 2]:
+    tex, ok_t = hitung_tekstur_glcm_b8(sr_patch[..., 3], mask_patch, lo, hi, levels=levels, window=window)
+    if not ok_t[c, c]:
         return np.full(16, np.nan), False
-    vec = np.concatenate([spec[2, 2], tex[2, 2]])
+    vec = np.concatenate([spec[c, c], tex[c, c]])
     return vec, bool(np.all(np.isfinite(vec)))
 
 
