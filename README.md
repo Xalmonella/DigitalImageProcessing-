@@ -13,6 +13,9 @@ Tubes/
 │   ├── latih_dan_evaluasi.py  # Pelatihan Random Forest (Tanpa GLCM vs Dengan GLCM), Spatial CV, LORO & grafik
 │   ├── prediksi_waduk.py      # Pemetaan otomatis folder input_citra/*.tif menjadi peta 4 kelas & luas Hektar
 │   └── unduh_sentinel2.py     # Utilitas pengunduhan citra Sentinel-2 L2A (7 band GeoTIFF) via STAC API
+├── app.py                     # Entrypoint antarmuka web lokal Streamlit
+├── app_ui/                    # Paket modular UI Streamlit (config, services, views)
+├── run_app.ps1                # Skrip peluncur cepat Streamlit di Windows PowerShell
 ├── dataset/
 │   ├── citra_satelit/         # 4 citra GeoTIFF 7-band (Cirata 2025 & 2026, Saguling 2025, Jatiluhur 2025)
 │   └── sampel_anotasi/        # Poligon sampel 4 kelas format GeoJSON untuk keempat citra
@@ -69,3 +72,13 @@ python -m src.prediksi_waduk --input dataset/citra_satelit --output hasil/peta_k
 ```powershell
 python -m src.unduh_sentinel2 --nama jatigede --bbox 108.05 -6.95 108.15 -6.85 --mulai 2026-01-01 --akhir 2026-10-31
 ```
+
+### 4. Menjalankan Antarmuka Uji Coba Lokal (Streamlit)
+```powershell
+.\run_app.ps1
+```
+Atau jalankan langsung dari virtual environment Windows (`venv`):
+```powershell
+.\venv\Scripts\python.exe -m streamlit run app.py
+```
+Aplikasi dapat diakses di `http://localhost:8501` untuk menguji prediksi GeoTIFF lokal/unggulan, menelusuri galeri hasil, melihat metrik evaluasi model, dan mengunduh citra Sentinel-2 baru. Panduan lengkap arsitektur, manajemen berkas, dan cara pakai tiap halaman tersedia di [`STREAMLIT_README.md`](STREAMLIT_README.md).

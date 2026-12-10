@@ -20,3 +20,6 @@ desktop.ini
 # Input citra GeoTIFF besar yang dimasukkan pengguna secara lokal
 input_citra/*.tif
 input_citra/*.tiff
+
+# Keluaran sesi pengujian lokal Streamlit (unggah & prediksi sementara)
+hasil/streamlit_runs/
