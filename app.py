@@ -30,35 +30,30 @@ pages = [
         icon=":material/home:",
         url_path="beranda",
         default=True,
-        help="Ringkasan proyek, status model/dataset, legenda 4 kelas, dan panduan alur pengujian lokal.",
     ),
     st.Page(
         render_prediksi,
         title="Prediksi Interaktif",
         icon=":material/analytics:",
         url_path="prediksi",
-        help="Uji model Random Forest + GLCM pada citra GeoTIFF lokal atau unggah berkas .tif baru.",
     ),
     st.Page(
         render_galeri_hasil,
         title="Galeri Hasil",
         icon=":material/photo_library:",
         url_path="galeri",
-        help="Telusuri peta klasifikasi dan statistik luas dari 4 citra utama, 20 citra uji waduk lain, dan sesi lokal.",
     ),
     st.Page(
         render_evaluasi_model,
         title="Evaluasi Model",
         icon=":material/monitoring:",
         url_path="evaluasi",
-        help="Tinjau metrik Spatial CV, LORO, confusion matrix, feature importance, dan sebaran poligon sampel.",
     ),
     st.Page(
         render_unduh_citra,
         title="Unduh Citra Sentinel-2",
         icon=":material/cloud_download:",
         url_path="unduh",
-        help="Cari dan unduh citra Sentinel-2 L2A 7-band via AWS Earth Search STAC API langsung ke input_citra/.",
     ),
 ]
 
