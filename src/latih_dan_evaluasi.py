@@ -402,7 +402,7 @@ def plot_hasil_evaluasi(ringkasan: dict, importances: np.ndarray) -> None:
     plt.savefig(OUT_EVAL / "confusion_matrix_perbandingan.png", bbox_inches="tight")
     plt.close(fig)
 
-    # 2. Bar Chart Perbandingan Macro-F1 (Tanpa GLCM vs Dengan GLCM, Mean ± SD)
+    # 2. Dot Plot Perbandingan Macro-F1 (Tanpa GLCM vs Dengan GLCM, Mean ± SD, legenda di luar plot)
     skenario = ["Spatial CV\n(Tanpa Aug)", "Spatial CV\n(Dgn Augmentasi)", "Uji LORO\nJatiluhur", "Uji LORO\nSaguling"]
     src_b = [
         ringkasan["cv_tanpa_aug_tanpa_glcm"],
@@ -422,21 +422,32 @@ def plot_hasil_evaluasi(ringkasan: dict, importances: np.ndarray) -> None:
     err_c = [s["macro_f1_std"] for s in src_c]
 
     x = np.arange(len(skenario))
-    w = 0.34
-    fig, ax = plt.subplots(figsize=(9.8, 5.3), dpi=160)
-    b1 = ax.bar(x - w / 2, skor_b, w, yerr=err_b, capsize=3.5, label="Tanpa GLCM (10 Fitur Spektral)", color="#64748b", error_kw={"lw": 1.1})
-    b2 = ax.bar(x + w / 2, skor_c, w, yerr=err_c, capsize=3.5, label="Dengan GLCM + Tekstur (16 Fitur)", color="#1e5fbe", error_kw={"lw": 1.1})
-    ax.set_ylim(0.80, 1.05)
-    ax.set_ylabel("Macro F1-Score (Mean ± SD)", fontsize=10)
-    ax.set_title(f"Pengaruh Fitur Tekstur GLCM terhadap Akurasi Klasifikasi ({N_RUNS} Run)", fontsize=12, fontweight="bold")
+    dx = 0.14
+    fig, ax = plt.subplots(figsize=(9.6, 5.2), dpi=180)
+    ax.errorbar(
+        x - dx, skor_b, yerr=err_b, fmt="o", markersize=8.5, capsize=5, elinewidth=1.6, capthick=1.4,
+        color="#64748b", markeredgecolor="white", markeredgewidth=0.8,
+        label="Tanpa GLCM (10 Fitur Spektral)",
+    )
+    ax.errorbar(
+        x + dx, skor_c, yerr=err_c, fmt="s", markersize=8.5, capsize=5, elinewidth=1.6, capthick=1.4,
+        color="#1e5fbe", markeredgecolor="white", markeredgewidth=0.8,
+        label="Dengan GLCM + Tekstur (16 Fitur)",
+    )
+    for i in range(len(skenario)):
+        ax.text(x[i] - dx, skor_b[i] + err_b[i] + 0.008, f"{skor_b[i]:.4f}", ha="center", va="bottom", fontsize=8.5, fontweight="bold", color="#334155")
+        ax.text(x[i] + dx, skor_c[i] + err_c[i] + 0.008, f"{skor_c[i]:.4f}", ha="center", va="bottom", fontsize=8.5, fontweight="bold", color="#1e3a8a")
+
+    ax.set_xlim(-0.55, len(skenario) - 0.45)
+    ax.set_ylim(0.84, 1.04)
+    ax.set_ylabel("Macro F1-Score (Mean ± SD)", fontsize=10.5)
+    ax.set_title(f"Perbandingan Macro-F1: Tanpa GLCM vs Dengan GLCM ({N_RUNS} Seed)", fontsize=12, fontweight="bold", pad=36)
     ax.set_xticks(x)
-    ax.set_xticklabels(skenario, fontsize=9.5)
-    ax.grid(axis="y", linestyle="--", alpha=0.4)
-    ax.legend(loc="lower right", frameon=True)
-    for bars, errs in ((b1, err_b), (b2, err_c)):
-        for bar, sd in zip(bars, errs):
-            h = bar.get_height()
-            ax.text(bar.get_x() + bar.get_width() / 2, h + sd + 0.006, f"{h:.4f}", ha="center", va="bottom", fontsize=8.3, fontweight="bold")
+    ax.set_xticklabels(skenario, fontsize=9.8)
+    ax.grid(axis="y", linestyle="--", alpha=0.45)
+    ax.spines["top"].set_visible(False)
+    ax.spines["right"].set_visible(False)
+    ax.legend(loc="upper center", bbox_to_anchor=(0.5, 1.11), ncol=2, frameon=True, facecolor="white", edgecolor="#cbd5e1", fontsize=9.5)
     plt.tight_layout()
     plt.savefig(OUT_EVAL / "perbandingan_glcm_vs_nonglcm.png", bbox_inches="tight")
     plt.close(fig)
